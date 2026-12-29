@@ -90,20 +90,25 @@ def main():
         rel = p.relative_to(a.disc)
         if p.is_file() and not p.samefile(build.DISC / rel):
             changed.append(rel.as_posix())
-    if set(changed) != {build.CPK_PATH, "PS3_GAME/USRDIR/EBOOT.BIN"}:
+    program_path = "PS3_GAME/USRDIR/EBOOT.BIN"
+    with_program = program_path in changed or eboot.STOCK_ELF.exists()
+    if set(changed) != {build.CPK_PATH} | ({program_path} if with_program else set()):
         problems.append(f"unexpected changed disc files: {changed}")
 
     messages = json.loads((build.ROOT / "work/translation/en/eboot.json").read_text("utf-8"))
-    program = (a.disc / "PS3_GAME/USRDIR/EBOOT.BIN").read_bytes()
-    stock_self = eboot.STOCK_SELF.read_bytes()
-    base = eboot.SELF_HEADER.unpack_from(program)[5]
-    if program[base:] != eboot.restore_version(eboot.patch(eboot.STOCK_ELF.read_bytes(), messages), stock_self):
-        problems.append("program differs from stock plus messages")
-    for key, text in messages.items():
-        at = base + int(key, 16)
-        if program[at:program.index(b"\0", at)].decode("utf-8") != text:
-            problems.append(f"program message {key} does not read back")
-    report["EBOOT.BIN messages"] = {"translated": len(messages)}
+    if with_program:
+        program = (a.disc / program_path).read_bytes()
+        stock_self = eboot.STOCK_SELF.read_bytes()
+        base = eboot.SELF_HEADER.unpack_from(program)[5]
+        if program[base:] != eboot.restore_version(eboot.patch(eboot.STOCK_ELF.read_bytes(), messages), stock_self):
+            problems.append("program differs from stock plus messages")
+        for key, text in messages.items():
+            at = base + int(key, 16)
+            if program[at:program.index(b"\0", at)].decode("utf-8") != text:
+                problems.append(f"program message {key} does not read back")
+        report["EBOOT.BIN messages"] = {"translated": len(messages)}
+    else:
+        print(f"EBOOT.BIN is the original: its {len(messages)} messages stay in Japanese (see TRANSLATING.md)")
 
     total = sum((Counter(c) for c in report.values()), Counter())
     for name, c in report.items():

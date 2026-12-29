@@ -30,7 +30,7 @@ The install and save messages are inside the program file. To include them, decr
 py -3.11 tools/eboot.py
 ```
 
-Without this step the build still works. Those 22 messages stay in Japanese, and `verify_build.py` reports the missing program.
+Without this step the build still works. Those 22 messages stay in Japanese, and `verify_build.py` says so.
 
 ## Find a line
 

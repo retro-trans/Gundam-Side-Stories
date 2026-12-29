@@ -4,6 +4,7 @@
 
 - Local build 0.1.1 under its release number. The patched image is the same, byte for byte.
 - The patch is a full patch from the original BLJS10270 01.00 image.
+- `verify_build.py` also checks a build made without the program step. Before, it stopped with an error.
 
 ## 0.1.1 (local test build, released as 0.8.0)
 

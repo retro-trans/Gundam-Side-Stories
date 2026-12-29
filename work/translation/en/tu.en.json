@@ -1,0 +1,342 @@
+{
+ "0": [
+  "00df85805a",
+  "Test 1"
+ ],
+ "1": [
+  "c10b2a7511",
+  "Test 2 ABCDEFGHIJ"
+ ],
+ "2": [
+  "820499264b",
+  "Test 3 ABCDEFG"
+ ],
+ "3": [
+  "6c23b8d417",
+  "Expanded."
+ ],
+ "4": [
+  "fa6a3052a4",
+  "Embed test ≫ [$test4] ≪"
+ ],
+ "5": [
+  "2a413be4c9",
+  "No-embed test ≫ [test4] ≪"
+ ],
+ "6": [
+  "c744eba634",
+  "No-embed test 2 ≫ [$test4 ≪"
+ ],
+ "7": [
+  "d555e37f37",
+  "12345678901234567890"
+ ],
+ "8": [
+  "250c968120",
+  "Thank you for coming."
+ ],
+ "9": [
+  "13c9f6372f",
+  "My name is Maureen Kitamura, and I'll be supporting you in this exercise."
+ ],
+ "10": [
+  "93e4465c8f",
+  "This time, I'll guide you through the basics of piloting an MS."
+ ],
+ "11": [
+  "1eacb33f60",
+  "This exercise has a time limit, too, so let's get started right away."
+ ],
+ "12": [
+  "80537f1ec2",
+  "[Walk]\n Tilt @i(35) slightly."
+ ],
+ "13": [
+  "b8ce5e8a54",
+  "[Run]\n Tilt @i(35) all the way."
+ ],
+ "14": [
+  "687009447a",
+  "[Boost]\n @i(16) while tilting @i(35)"
+ ],
+ "15": [
+  "712b39a113",
+  "[Evade]\n Quickly press @i(16) twice while tilting @i(35)."
+ ],
+ "16": [
+  "63d9ff3876",
+  "Evade is useful when you need to dodge an attack in a split second."
+ ],
+ "17": [
+  "995b5e6e35",
+  "However, it uses up a lot of your boost gauge, so don't overuse it."
+ ],
+ "18": [
+  "095017393e",
+  "[Jump]\n @i(33) or @i(16)"
+ ],
+ "19": [
+  "ae8bb76ac3",
+  "As long as you have some boost gauge left, you can jump again in midair."
+ ],
+ "20": [
+  "57131d5b30",
+  "[Dive]\n @i(37) while jumping"
+ ],
+ "21": [
+  "92548e795c",
+  "[Camera]\n @i(39)"
+ ],
+ "22": [
+  "cda1cf8af8",
+  "You can look around while locked on to an enemy. Make sure to always keep an eye on your surroundings. Next up..."
+ ],
+ "23": [
+  "33b3e06f26",
+  "[Switch Unit]\n @i(6)"
+ ],
+ "24": [
+  "6b3dc2cb0d",
+  "You can't use [Switch Unit] if your wingman is out of action or isn't taking part in the mission."
+ ],
+ "25": [
+  "c1672e45e4",
+  "Now, as a review, please move to the point I designate, the <Target Area>."
+ ],
+ "32": [
+  "2ad6e1e09e",
+  "[Boost]\n @i(16)"
+ ],
+ "33": [
+  "c4e63de79d",
+  "[Evade]\n Quickly press @i(16) twice."
+ ],
+ "36": [
+  "8c5f0d0d10",
+  "[Jump]\n @i(33)"
+ ],
+ "54": [
+  "dac593e3b6",
+  "[Jump]\n @i(32)"
+ ],
+ "56": [
+  "80ff2ba8bd",
+  "[Dive]\n @i(33) while jumping"
+ ],
+ "62": [
+  "f4ae9cfb82",
+  "You've reached the target point."
+ ],
+ "63": [
+  "98b662d1be",
+  "I'll now designate another <Target Area>. Please try moving there."
+ ],
+ "64": [
+  "9207da4473",
+  "You've reached the target point. You seem to have no trouble with movement."
+ ],
+ "65": [
+  "de293e650b",
+  "Next, let me explain attacking and defending."
+ ],
+ "66": [
+  "49018d8c09",
+  "[Lock On]\n @i(36)"
+ ],
+ "67": [
+  "ce315c0edd",
+  "[Switch Target]\nMove the camera with @i(39) to line up the sight in the center of the screen with the enemy you want to lock on to."
+ ],
+ "68": [
+  "72e568e479",
+  "Then press @i(36) to switch targets."
+ ],
+ "69": [
+  "993878a9ca",
+  "[Guard]\n @i(32)"
+ ],
+ "70": [
+  "4f66b7f733",
+  "[Shoot 1]\n @i(18)"
+ ],
+ "71": [
+  "3c809410ff",
+  "[Shoot 2]\n @i(17)"
+ ],
+ "72": [
+  "212d0648be",
+  "[Melee Attack]\n @i(19)"
+ ],
+ "73": [
+  "71836b96ce",
+  "Keep pressing the button to chain up to three melee attacks in a row."
+ ],
+ "74": [
+  "72f1659a4c",
+  "The number of attacks in a chain depends on the machine. You can also block melee attacks with [Guard]."
+ ],
+ "75": [
+  "55055c63d6",
+  "[Sniper Mode]\n @i(38)"
+ ],
+ "76": [
+  "4874d6e25c",
+  "It's only available when you're equipped with a cannon or sniper rifle type weapon."
+ ],
+ "77": [
+  "3cbe1f829c",
+  "[SP Attack]\nAn SP Attack is... a powerful attack that deals heavy damage to the enemy you're locked on to."
+ ],
+ "78": [
+  "380cc0d7a9",
+  "However, you can't use it unless you've built up a certain amount of AP."
+ ],
+ "79": [
+  "3d832682ae",
+  "There are two types of SP Attack: [SP Melee] and [SP Shoot]."
+ ],
+ "80": [
+  "5eee524f12",
+  "[SP Melee]\n @i(19) while holding @i(32)"
+ ],
+ "81": [
+  "5205c71474",
+  "Enemies may use [SP Melee], too. If they do, you can block the attack by guarding."
+ ],
+ "82": [
+  "5f20bbc6d2",
+  "Please note that [SP Melee] doesn't work on some machines, and that some machines can't use it."
+ ],
+ "83": [
+  "3539ea49ae",
+  "[SP Shoot 1]\n Hold @i(32) + @i(18) to charge,\n then release the button"
+ ],
+ "84": [
+  "641b30552d",
+  "[SP Shoot 2]\n Hold @i(32) + @i(17) to charge,\n then release the button"
+ ],
+ "85": [
+  "23886b4872",
+  "Some SP Shoots will multi-lock when you hold down the button."
+ ],
+ "86": [
+  "52c6401a16",
+  "With multi-lock, you keep locking on to enemies for as long as you hold the button, up to the maximum number of locks."
+ ],
+ "87": [
+  "4d3bf506be",
+  "When you release the button, you'll attack once for each lock."
+ ],
+ "88": [
+  "3436de70af",
+  "SP Attacks differ from machine to machine, so why not try out all kinds of them?"
+ ],
+ "90": [
+  "e37ad37250",
+  "[Lock On]\n @i(17)"
+ ],
+ "92": [
+  "fabf221e14",
+  "Then press @i(17) to switch targets."
+ ],
+ "94": [
+  "b457a2b6a9",
+  "[Shoot 1]\n @i(36)"
+ ],
+ "95": [
+  "35a9be551b",
+  "[Shoot 2]\n @i(18)"
+ ],
+ "107": [
+  "738aa2a570",
+  "[SP Shoot 1]\n Hold @i(32) + @i(36) to charge,\n then release the button"
+ ],
+ "108": [
+  "07fb376aff",
+  "[SP Shoot 2]\n Hold @i(32) + @i(18) to charge,\n then release the button"
+ ],
+ "117": [
+  "4ea5e0ca91",
+  "[Guard]\n @i(37)"
+ ],
+ "128": [
+  "56c1e7f88d",
+  "[SP Melee]\n @i(19) while holding @i(37)"
+ ],
+ "131": [
+  "b137e396ad",
+  "[SP Shoot 1]\n Hold @i(37) + @i(18) to charge,\n then release the button"
+ ],
+ "132": [
+  "a0006485be",
+  "[SP Shoot 2]\n Hold @i(37) + @i(17) to charge,\n then release the button"
+ ],
+ "137": [
+  "e2ecf8ae1b",
+  "[Support Attack]\n @i(2)"
+ ],
+ "138": [
+  "65d54b2041",
+  "While you're locked on to an enemy, this calls for a support attack from your wingmen. You need to have a wingman and a certain amount of AP to use it."
+ ],
+ "139": [
+  "89e7a8c7af",
+  "With some machines, you can use a [Special Ability] by pressing @i(1)."
+ ],
+ "140": [
+  "4cd48b440a",
+  "Right now, the RX-79BD-1, \"Blue Destiny Unit 1,\" can use its special ability, \"EXAM.\""
+ ],
+ "141": [
+  "2e4891e320",
+  "It may also use up AP, so choose your timing carefully."
+ ],
+ "142": [
+  "a8ac0bd397",
+  "Now, as a review, please wipe out the enemies."
+ ],
+ "143": [
+  "d22ffd04da",
+  "Enemy forces confirmed wiped out. Good work."
+ ],
+ "145": [
+  "65d72237fd",
+  "I'll be supporting you for this exercise, too."
+ ],
+ "146": [
+  "64d0cccd69",
+  "The controls in space are basically the same as on the ground. I'll only explain the ones that differ."
+ ],
+ "147": [
+  "3d4a084bcb",
+  "[Ascend]\n @i(33) or @i(16)"
+ ],
+ "148": [
+  "83b4143651",
+  "[Descend]\n @i(37)"
+ ],
+ "149": [
+  "9d37c7b07f",
+  "You can also ascend and descend while boosting."
+ ],
+ "150": [
+  "b18b6af82c",
+  "Those are the only two differences from the ground. They do say that practice makes perfect, so let's wipe out some enemies right away."
+ ],
+ "154": [
+  "776e1287db",
+  "[Ascend]\n @i(33)"
+ ],
+ "161": [
+  "3775009279",
+  "[Ascend]\n @i(32)"
+ ],
+ "162": [
+  "7f98ca96e8",
+  "[Descend]\n @i(33)"
+ ],
+ "165": [
+  "3fbfb2906b",
+  "Enemy forces confirmed wiped out. Good work."
+ ]
+}

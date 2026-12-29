@@ -1,0 +1,618 @@
+{
+ "0": [
+  "b37f500712",
+  "Red Leader, Ken, to all units. It's almost time."
+ ],
+ "1": [
+  "6452fe87ca",
+  "This is Red 2, Garsky. Ready when you are."
+ ],
+ "2": [
+  "bcba34c09a",
+  "Red 3, Jake, all set."
+ ],
+ "3": [
+  "269f2ffdf5",
+  "Red Zero, Yuki, to all units. The target is approaching. Please stay on anti-air alert."
+ ],
+ "4": [
+  "aff42aac00",
+  "We just need to thin them out a bit. Don't chase them too far. Red Team, moving out!"
+ ],
+ "5": [
+  "df190dfbf7",
+  "Captain! We're surrounded by an enemy tank unit!"
+ ],
+ "6": [
+  "35c6bc0c38",
+  "What!? What's going on?"
+ ],
+ "7": [
+  "82f4abe03f",
+  "Mere Federation tanks are no threat to a Zaku. We'll turn the tables on them!"
+ ],
+ "8": [
+  "22fa0c7e22",
+  "But... the enemy shows no sign of closing in."
+ ],
+ "9": [
+  "1e7fb700ce",
+  "Oh boy, I've got a bad feeling about this..."
+ ],
+ "10": [
+  "7da13045bf",
+  "There are more coming? Why didn't they change their route?"
+ ],
+ "11": [
+  "ebd5ced7b0",
+  "Captain! The Medea's dropping something! Please be careful!"
+ ],
+ "12": [
+  "91d4d1fa5c",
+  "Hey, hey... You're kidding, right?"
+ ],
+ "13": [
+  "09527140f9",
+  "I-is that a Federation MS...? So the rumors were true."
+ ],
+ "14": [
+  "f0d0a9d52d",
+  "I see. They leaked the information to lure us in as test subjects for this thing..."
+ ],
+ "15": [
+  "03b47248c1",
+  "You waited for the perfect moment to debut, but you picked the wrong opponents! Red Team, show those Federation suits what training does!"
+ ],
+ "16": [
+  "e522d0ca44",
+  "In the end, it's the pilot who brings out what an MS can do!"
+ ],
+ "17": [
+  "593d0e306a",
+  "Close the distance! These guys are still amateurs at close combat!"
+ ],
+ "18": [
+  "3cc78b1ae1",
+  "Even so... they're tough!"
+ ],
+ "19": [
+  "c1cdac2e02",
+  "Capturing one would make a nice gift."
+ ],
+ "20": [
+  "2466919cf8",
+  "The encircling unit is charging in, all but one tank."
+ ],
+ "21": [
+  "a0d4c9ffbc",
+  "We're being shelled from long range!"
+ ],
+ "22": [
+  "8038299d49",
+  "Dammit! So they'd rather destroy it than let us have it!"
+ ],
+ "23": [
+  "873b012882",
+  "No enemies in the vicinity. They seem to have withdrawn."
+ ],
+ "24": [
+  "93fa594c6f",
+  "So the Federation has finally sent in mobile suits, too... Red 2, how does it look?"
+ ],
+ "25": [
+  "5bc905bdc3",
+  "Yeah, it's no good. Between the self-destruct and the shelling, it's completely wrecked."
+ ],
+ "26": [
+  "e5a4f1b60e",
+  "To think the Federation built such a well-made MS..."
+ ],
+ "27": [
+  "b755ac6f5e",
+  "That rumor about the white one that killed Garma may not be a total lie, either, huh? We've got no choice. We'll give up on recovering these and head back."
+ ],
+ "28": [
+  "45a538138b",
+  "This looks like it's going to be one ugly slugfest."
+ ],
+ "29": [
+  "b880d5772c",
+  "The Federation's favorite, a battle of sheer numbers, huh...?"
+ ],
+ "30": [
+  "0fdc2d3a80",
+  "Can we even make it as far as the land battleship in the first place?"
+ ],
+ "31": [
+  "c3f4f0685d",
+  "The right move is to close in before we get caught up in the artillery fire! Let's go!"
+ ],
+ "32": [
+  "1a1c9b1f1f",
+  "Tch, they're letting us come closer before they shoot! Revil's every bit the big shot they say he is... Dodge!"
+ ],
+ "33": [
+  "5725e516c0",
+  "Red 3, this might be a long fight. Don't waste ammo, and don't burn your thrusters too much!"
+ ],
+ "34": [
+  "a01c0897f8",
+  "Dodge? How!? It's raining shells out here!"
+ ],
+ "35": [
+  "76256c01e1",
+  "Enemy bombers! Be careful!"
+ ],
+ "36": [
+  "cb4db6852e",
+  "If you go down, they'll swarm you! Keep your jumps to a minimum!"
+ ],
+ "37": [
+  "5e6f4fa2de",
+  "Command is telling all units to hold their positions and buy time."
+ ],
+ "38": [
+  "59a1de1744",
+  "What? Have they got some secret weapon up their sleeve?"
+ ],
+ "39": [
+  "c6b8b64900",
+  "Captain, I don't think we can take any more...!"
+ ],
+ "40": [
+  "71dc573eb8",
+  "What happened to our reinforcements!?"
+ ],
+ "41": [
+  "a65725a81b",
+  "The Zanzibar? It's lifting off! Captain, Commander M'Quve... has escaped, they say..."
+ ],
+ "42": [
+  "7e40f8eb11",
+  "That's absurd!! If we lose our commander at a time like this, the front will collapse!!"
+ ],
+ "43": [
+  "95ac337a40",
+  "Did he... abandon us?"
+ ],
+ "44": [
+  "1f668a6ef6",
+  "Don't stop moving! Captain, let's fall back!"
+ ],
+ "45": [
+  "b850925605",
+  "We're pulling back the defense line! Fall back and keep them in check!"
+ ],
+ "46": [
+  "f42c7516e4",
+  "With our lines pulled back and the defenses concentrated, it looks like the Federation's having trouble finding a way in."
+ ],
+ "47": [
+  "0df0e7ae85",
+  "Even so, it's only a matter of time before they attack again."
+ ],
+ "48": [
+  "f89e323598",
+  "What!? Has the Federation found this place already!?"
+ ],
+ "49": [
+  "dd6fde079b",
+  "This is the Ghoul Team. Do you intend to desert!?"
+ ],
+ "50": [
+  "6334a6557c",
+  "They're on our side!? Don't do anything stupid! Look at the situation! If we miss this chance, we'll never get out!"
+ ],
+ "51": [
+  "98bf4634c1",
+  "You... You're the Foreign Legion. So you people must be the ringleaders of this mass desertion."
+ ],
+ "52": [
+  "2b6d6ce7aa",
+  "This is a legitimate operation under the command of Colonel Douglas."
+ ],
+ "53": [
+  "e91cbcc056",
+  "The commander of a mere foreign legion has no such authority! Return to the front, or you will all be executed!"
+ ],
+ "54": [
+  "0c208e6c48",
+  "They're insane! Get that Gaw off the ground, now!"
+ ],
+ "55": [
+  "1c052d5da1",
+  "Defend the Gaw with your lives!"
+ ],
+ "56": [
+  "729cc0326e",
+  "Ghoul may have first-class equipment, but these guys are the worst!"
+ ],
+ "57": [
+  "939fd2002e",
+  "This is no time for us to be fighting our own side!"
+ ],
+ "58": [
+  "0945d3fb29",
+  "You mere foreign legionnaires dare resist us!?"
+ ],
+ "59": [
+  "0f681788a7",
+  "The Gaw has taken off! ...Captain! Federation forces are approaching!"
+ ],
+ "60": [
+  "fa8dbccef4",
+  "So Ghoul drew them here... Get the remaining units out as planned!"
+ ],
+ "61": [
+  "24ebf54d6c",
+  "So the traitors got away... Dealing with the Federation is their job. Ghoul Team, fall back!"
+ ],
+ "62": [
+  "da755204e7",
+  "Dammit! After acting so high and mighty, they run away from the Federation!?"
+ ],
+ "63": [
+  "3053b7da95",
+  "I can't believe there are people that rotten in Zeon..."
+ ],
+ "64": [
+  "cac3edc0e5",
+  "At least they're out of our way. Let's buy some time!"
+ ],
+ "65": [
+  "62824bc488",
+  "Looks like a recon unit. We can manage these!"
+ ],
+ "66": [
+  "31a1c87b59",
+  "Captain, please escape by the planned route before the Federation surrounds you!"
+ ],
+ "67": [
+  "b1f4e603ee",
+  "I'm sorry... both of you. It'll be tough to break through their encirclement now."
+ ],
+ "68": [
+  "9d8c833d11",
+  "Captain... Let's at least take the Federation bastards down with us."
+ ],
+ "69": [
+  "c462d6c64b",
+  "Not yet! We're going to make it!"
+ ],
+ "70": [
+  "b90e34c0a6",
+  "Colonel Douglas sent us to pick you up. Get in!"
+ ],
+ "71": [
+  "b4a61e52cb",
+  "We're saved! Let's go, both of you!"
+ ],
+ "72": [
+  "ddb24b6c58",
+  "Hold on tight!"
+ ],
+ "73": [
+  "fc876dc46e",
+  "It was a stroke of luck getting hold of this."
+ ],
+ "74": [
+  "e35bc2b3c6",
+  "My comrades are going back to space, and I won't let anyone stop them...! You're not getting through here!"
+ ],
+ "75": [
+  "901002721a",
+  "That's Zeon's next main MS for you, built for the decisive battle... With this, I can defend them to the end!"
+ ],
+ "76": [
+  "885b30062c",
+  "The HLV will be ready to launch shortly."
+ ],
+ "77": [
+  "9b31ec0ac4",
+  "Captain! One of our units is approaching."
+ ],
+ "78": [
+  "306673f22c",
+  "One of ours? Which unit?"
+ ],
+ "79": [
+  "014d3618c9",
+  "...Captain, the approaching unit is the Ghoul Team."
+ ],
+ "80": [
+  "fa37ca7d51",
+  "What!?"
+ ],
+ "81": [
+  "56a533debc",
+  "It looks like a Federation unit is chasing them."
+ ],
+ "82": [
+  "d941164f89",
+  "...That's the worst possible news."
+ ],
+ "83": [
+  "638c42b81e",
+  "That machine is mine! Get out of it at once and hand it over!"
+ ],
+ "84": [
+  "73c8cffa7d",
+  "What are you talking about? This was issued to me. The enemy's coming, too! At least let me send off the HLV, and then I'll hear you out..."
+ ],
+ "85": [
+  "f95f011d46",
+  "You mere foreign legionnaires! This is an order! If you disobey, we will destroy the HLV!"
+ ],
+ "86": [
+  "e5c87076e9",
+  "You're still saying that, in this situation...? You have no such authority!"
+ ],
+ "87": [
+  "0068b86a8d",
+  "Argh! Abort the HLV launch immediately! You will stay on the ground and fight to the bitter end!"
+ ],
+ "88": [
+  "98d703b990",
+  "What!? Don't be stupid! ...All right. I won't resist. Lower your gun."
+ ],
+ "89": [
+  "d9835c6e1d",
+  "Hahaha! That's better! But desertion is punishable by death in any case!!"
+ ],
+ "90": [
+  "199f2be331",
+  "I won't let youuu!!"
+ ],
+ "91": [
+  "502b2b951e",
+  "What!? Why is the Federation here!?"
+ ],
+ "92": [
+  "b2e96ff77d",
+  "You're the ones who are traitors."
+ ],
+ "93": [
+  "a142992054",
+  "I'm Second Lieutenant Ken Bederstadt. I'd like to know why you protected the HLV."
+ ],
+ "94": [
+  "db4e4d8ec3",
+  "I'm First Lieutenant Matt Healy. Our objective is to annihilate Ghoul. When they attacked the HLV, I decided it wasn't our target. I... just didn't want to shed any unnecessary blood."
+ ],
+ "95": [
+  "ede9bd05af",
+  "And that's why you did something so reckless?? I can hardly believe it... but thank you for saving our countrymen. So, Lieutenant. What now?"
+ ],
+ "96": [
+  "68d082da04",
+  "Please disarm and surrender."
+ ],
+ "97": [
+  "3432771d88",
+  "I can't do that. There's something we still have to do."
+ ],
+ "98": [
+  "912b33cd4c",
+  "I see... Then I'll let you go this time. Let's both withdraw."
+ ],
+ "99": [
+  "b1301ead2c",
+  "Wh-what?? ...Heh, hahahaha! You're a strange one. Understood. But the next time we meet on the battlefield, we'll have to fight, you know?"
+ ],
+ "100": [
+  "1e49edec73",
+  "If that happens, I'll just call on you to surrender again."
+ ],
+ "101": [
+  "4818c7196a",
+  "You're a failure as a soldier... but I don't dislike you."
+ ],
+ "102": [
+  "9991101597",
+  "Captain, enemy forces approaching!"
+ ],
+ "103": [
+  "f10062e5b2",
+  "All right. As planned, Red Team will ambush the enemy here and buy time."
+ ],
+ "104": [
+  "b47cf66a66",
+  "This might be our last battle."
+ ],
+ "105": [
+  "df3dcc6d41",
+  "Don't jinx us!"
+ ],
+ "106": [
+  "90cb996d72",
+  "No, I didn't mean it like that... Once we go into hiding, we'll be waiting for an uprising that could come at any time. We might not see the light of day for years, or even decades, right?"
+ ],
+ "107": [
+  "38cf765b0d",
+  "You could always settle down here, you know. Either way, as long as my family back home is safe, I can endure anything."
+ ],
+ "108": [
+  "6a861d127b",
+  "Captain, a new enemy unit is approaching! Three mobile suits."
+ ],
+ "109": [
+  "09a57b8f1d",
+  "How is the operation progressing?"
+ ],
+ "110": [
+  "0b306b2d5b",
+  "The escaping unit has safely met up with the transport unit. They'll be ready to leave within the hour."
+ ],
+ "111": [
+  "9d4e861829",
+  "All right. Just to be safe, let's hold them up for a while."
+ ],
+ "112": [
+  "2ad7c9dd60",
+  "This is First Lieutenant Matt Healy, Federation 3rd Independent Mechanized Mixed Unit. I don't want needless fighting. Please surrender."
+ ],
+ "113": [
+  "5db326988d",
+  "Second Lieutenant Ken Bederstadt, Principality of Zeon Forces, special volunteer corps, MS Special Unit."
+ ],
+ "114": [
+  "4990b406a6",
+  "It's been a while. But unfortunately, we have no intention of surrendering."
+ ],
+ "115": [
+  "a8e3006bda",
+  "You're the one from back then... Why!? Surely there's no longer any point in fighting?"
+ ],
+ "116": [
+  "523c671c28",
+  "A point in fighting, huh...? I can't think of any reason to tell you that!"
+ ],
+ "117": [
+  "2581e42a5e",
+  "Delta Team! We're going to knock some sense into that stubborn fool and stop him!"
+ ],
+ "118": [
+  "e5a3fe8de4",
+  "I knew it... he's strong! Can't you use that strength for something other than fighting!?"
+ ],
+ "119": [
+  "93c8ff2152",
+  "You're nothing but a pawn of that giant organization, the Federation. I won't let you deny my reason for fighting!"
+ ],
+ "120": [
+  "49e39fa3d8",
+  "Garsky, don't push it. Fall back for now!"
+ ],
+ "121": [
+  "f6f2067f61",
+  "Jake, fall back!"
+ ],
+ "122": [
+  "5b8536be5e",
+  "Captain, please fall back for now!"
+ ],
+ "123": [
+  "b116f8c5ae",
+  "Put down your sword. I can't hold back on the next strike!"
+ ],
+ "124": [
+  "0a29b15cf7",
+  "Hmph, that's more like it. Show me your full strength... Show me your resolve!"
+ ],
+ "125": [
+  "1717d1bb15",
+  "Captain! It's a cease-fire order!! The war's over!"
+ ],
+ "126": [
+  "b1b3ba0062",
+  "You... You were trying to stop from the very beginning, weren't you...?"
+ ],
+ "127": [
+  "44bc785859",
+  "I told you, I don't shed unnecessary blood, remember?"
+ ],
+ "128": [
+  "a3f793d491",
+  "Heh, you really are soft... My reason for fighting is to return to space with my comrades.\n\nNow that the Zabi family's dictatorship is over, our families, who were being held hostage, are safe. We will now disarm and surrender."
+ ],
+ "129": [
+  "6d510766d6",
+  "I see... It may take some time, but I promise we'll get you all home."
+ ],
+ "130": [
+  "93fb71416e",
+  "January 1, Universal Century 0080.\n\nOn this day, an armistice was signed between the Earth Federation Government and the Republic of Zeon."
+ ],
+ "131": [
+  "fe173aef08",
+  "Please review the operation details."
+ ],
+ "133": [
+  "23a820aa1c",
+  "What are you talking about? This was issued to me."
+ ],
+ "134": [
+  "bff281b520",
+  "The enemy's coming, too! At least let me send off the HLV, and then I'll hear you out..."
+ ],
+ "135": [
+  "dda60735a3",
+  "You mere foreign legionnaires!"
+ ],
+ "136": [
+  "6f3b19755a",
+  "This is an order! If you disobey, we will destroy the HLV!"
+ ],
+ "137": [
+  "8d43ea0701",
+  "You're still saying that, in this situation...? You have no such authority!"
+ ],
+ "139": [
+  "19f5865d46",
+  "What!? Don't be stupid!"
+ ],
+ "140": [
+  "6adedf0ee8",
+  "...All right. I won't resist. Lower your gun."
+ ],
+ "146": [
+  "9c4e630eba",
+  "I'm First Lieutenant Matt Healy. Our objective is to annihilate Ghoul."
+ ],
+ "147": [
+  "a244f72765",
+  "When they attacked the HLV, I decided it wasn't our target. I... just didn't want to shed any unnecessary blood."
+ ],
+ "148": [
+  "3290257a2b",
+  "And that's why you did something so reckless?? I can hardly believe it... but thank you for saving our countrymen."
+ ],
+ "149": [
+  "1517a1e1ea",
+  "So, Lieutenant. What now?"
+ ],
+ "152": [
+  "dbf018590e",
+  "I see..."
+ ],
+ "153": [
+  "9cbbfda083",
+  "Then I'll let you go this time. Let's both withdraw."
+ ],
+ "154": [
+  "2e7d257fc5",
+  "Wh-what?? ...Heh, hahahaha! You're a strange one."
+ ],
+ "155": [
+  "dce2b146bb",
+  "Understood. But the next time we meet on the battlefield, we'll have to fight, you know?"
+ ],
+ "162": [
+  "88ed588fb8",
+  "This is First Lieutenant Matt Healy of the Earth Federation Forces, 3rd Independent Mechanized Mixed Unit. I don't want any needless fighting. Please disarm and surrender."
+ ],
+ "163": [
+  "da4d55ad2c",
+  "Second Lieutenant Ken Bederstadt, Principality of Zeon Forces, special volunteer corps, MS Special Unit."
+ ],
+ "169": [
+  "acc15dda12",
+  "Larry, fall back for now!"
+ ],
+ "170": [
+  "e9dcb1e81a",
+  "Anish, fall back for now!"
+ ],
+ "174": [
+  "0f5564e614",
+  "Captain! It's a cease-fire order!! The war's over!"
+ ],
+ "177": [
+  "cab9826b92",
+  "Heh, you really are soft... My reason for fighting is to return to space with my comrades."
+ ],
+ "178": [
+  "6cacd40198",
+  "Now that the Zabi family's dictatorship is over, our families, who were being held hostage, are safe. We will now disarm and surrender."
+ ]
+}

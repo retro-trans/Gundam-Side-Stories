@@ -1,0 +1,862 @@
+{
+ "0": [
+  "fb98926d79",
+  "All units, report your status."
+ ],
+ "1": [
+  "f40344eef0",
+  "Nothing to report."
+ ],
+ "4": [
+  "7067834c8f",
+  "Sure is quiet..."
+ ],
+ "5": [
+  "7e211d245e",
+  "Yeah, they must not have noticed us yet."
+ ],
+ "6": [
+  "03704f500b",
+  "The enemy only has Type 61 tanks... Type 61 tanks can't take down an MS... If I do it just like the simulation..."
+ ],
+ "7": [
+  "3da70bfd69",
+  "Don't be so tense, rookie. Just do it like you did in training. But don't let your guard down just because they're Type 61 tanks. They may not be able to pierce our armor, but that doesn't mean we'll come away unscathed."
+ ],
+ "8": [
+  "c4b5ca6ca4",
+  "Aw, nothing to worry about, Second Lieutenant. Stay glued to our asses, and it'll be over before you know it."
+ ],
+ "9": [
+  "411169207f",
+  "Matt, I don't think you should coddle the rookies."
+ ],
+ "10": [
+  "31a0cc7441",
+  "Well, sure, but spooking a fledgling won't turn 'em into a real pilot, either."
+ ],
+ "11": [
+  "4301561514",
+  "That's enough idle chatter. Begin the operation."
+ ],
+ "12": [
+  "8c2032cbcc",
+  "Even Type 61s can take down an MS if they concentrate their fire. But we may not have enough to deal with three at once..."
+ ],
+ "13": [
+  "d27d84f6a7",
+  "A Zaku I from the engineers who dropped in ahead of us has been wrecked by Type 61 tanks!"
+ ],
+ "14": [
+  "98434a3129",
+  "No way! They can pierce an MS's armor!?"
+ ],
+ "15": [
+  "74a7485d48",
+  "I told you, don't let your guard down."
+ ],
+ "16": [
+  "b283ae5db8",
+  "The enemy's not half bad. Looks like they've got someone who knows what they're doing. Stay glued to our asses, kid."
+ ],
+ "17": [
+  "90d20e477a",
+  "R-roger!"
+ ],
+ "18": [
+  "226ec7f2c8",
+  "A watchtower has spotted us. Please destroy it before the enemy sounds the alarm."
+ ],
+ "19": [
+  "780bae636f",
+  "The enemy has sounded the alarm. The garrison may send reinforcements, so please be careful!"
+ ],
+ "20": [
+  "e6925c4e07",
+  "We've reached the control tower. Please secure it."
+ ],
+ "21": [
+  "1e32eaa8fe",
+  "The Medea is trying to take off."
+ ],
+ "22": [
+  "1e243ef8ec",
+  "Hurry and secure the control tower! If it comes to the worst, destroy the Medea!"
+ ],
+ "23": [
+  "4d8ed795b1",
+  "The control tower is secure!"
+ ],
+ "24": [
+  "19539708c1",
+  "Well done!"
+ ],
+ "25": [
+  "49b981b787",
+  "Final target sighted! Wh-what is this... Cross-checking data... It's... a Big Tray!"
+ ],
+ "26": [
+  "ad03b40b77",
+  "Good grief..."
+ ],
+ "27": [
+  "86b35fa72f",
+  "Honestly... That's some intelligence analysis. What was the intel division doing...? I wish they'd do their jobs properly."
+ ],
+ "28": [
+  "050e451343",
+  "Hmm..."
+ ],
+ "29": [
+  "ff7e11d9c9",
+  "Captain, we can't do it with the forces we have. We should retreat..."
+ ],
+ "30": [
+  "a10574e9d0",
+  "All units, continue the mission. We're taking out that Big Tray..."
+ ],
+ "31": [
+  "2132f6eba7",
+  "Captain!"
+ ],
+ "32": [
+  "92d0589287",
+  "...It's just a space battleship on land. Get in its blind spot, and there's nothing to it. Do it the same way you'd fight a ship! If we're going to beat them, it has to be now, before they're ready. We don't have the luxury of waiting for backup... Do it!"
+ ],
+ "33": [
+  "0796fcda7f",
+  "Roger!"
+ ],
+ "36": [
+  "0cc9fac496",
+  "The final target has been silenced. Major, there's a transmission from the enemy commander."
+ ],
+ "37": [
+  "efdb6ce13f",
+  "W-wait! Don't shoot, we surrender!"
+ ],
+ "38": [
+  "a79203a536",
+  "I accept the enemy's request to surrender."
+ ],
+ "39": [
+  "f052ab1b15",
+  "Roger. The remaining enemy forces have started to disarm. All teams, please guard the areas we've secured until the main force arrives."
+ ],
+ "40": [
+  "6dba18fa0d",
+  "If only headquarters had held out a little longer, I'd have had a chance to beat them... Still, they were a well-trained bunch."
+ ],
+ "41": [
+  "ac7f75ea87",
+  "All right. All teams, move in. I repeat, move in. The waterway has no cover, and it isn't very wide, either. Proceed with caution."
+ ],
+ "42": [
+  "e41c3593e4",
+  "Second Lieutenant Nikki Roberto, you got to shine in the last operation, so leave destroying the power plant to me."
+ ],
+ "43": [
+  "ce6203fea5",
+  "No, Second Lieutenant Charlotte Hepner. That should be decided by which of us can do it more reliably. I've got the experience, so I should..."
+ ],
+ "44": [
+  "3e001936dc",
+  "What? Don't underestimate me because I'm a woman! One or two real battles don't count as experience. I'll get the job done, just you watch!"
+ ],
+ "45": [
+  "5aeebf6a79",
+  "N-no, I didn't mean it like that..."
+ ],
+ "46": [
+  "b55e4c0f27",
+  "No fighting, you two. As far as I'm concerned, you're both just fledglings. Just focus on surviving, okay?"
+ ],
+ "47": [
+  "53c87d53ea",
+  "...Roger."
+ ],
+ "49": [
+  "f8e362e86f",
+  "I've destroyed the power facility! That should stop the gate from opening for a while. Please hurry and secure the area."
+ ],
+ "50": [
+  "ccc4b31eda",
+  "We're on it, you don't have to tell us, little lady. It's just that things have gotten a little tricky here... Buy us some more time."
+ ],
+ "51": [
+  "830fab5d10",
+  "I've destroyed the power facility! That should've stopped the gate from opening for a while."
+ ],
+ "52": [
+  "1ddfcbe6fc",
+  "Roger, leave this end to us. But it looks like it'll take a little longer. Buy us some time."
+ ],
+ "53": [
+  "6dbdaaefe9",
+  "You've destroyed the substation. That should delay the return of power even further. But don't overdo it with the facilities. Keep the damage to a minimum."
+ ],
+ "54": [
+  "2525817162",
+  "The power seems to be back. The countdown will resume. Hurry and secure the area."
+ ],
+ "55": [
+  "64da4e2466",
+  "Three minutes until the gate opens..."
+ ],
+ "56": [
+  "c7d01871a4",
+  "Two minutes until the gate opens..."
+ ],
+ "57": [
+  "856a39a104",
+  "One minute until the gate opens. What are you doing!? Hurry!"
+ ],
+ "58": [
+  "f0a3914c3c",
+  "Alert! Enemies have broken in! I repeat, enemies have broken in! All sections, to your stations!"
+ ],
+ "59": [
+  "2bdc909584",
+  "...What's the status of the submarines in dock?"
+ ],
+ "60": [
+  "9b0a4ced95",
+  "Sir! One of them has finished resupplying and is standing by with its crew aboard."
+ ],
+ "61": [
+  "9ef7f8f5fa",
+  "Good, we'll evacuate it. Second Lieutenant Agar, please get on board. Seeing you safely to Europe is also part of my mission."
+ ],
+ "62": [
+  "e5ac812987",
+  "I'm sorry about this... If only we could fight, too..."
+ ],
+ "63": [
+  "26f8f9f8e5",
+  "It can't be helped. These are orders. I suppose your own battlefield is waiting for you... Take care. Tell every unit to hold the enemy off at any cost until they hear otherwise. Message to the submarine crew: prepare to launch! Open the gate!"
+ ],
+ "64": [
+  "7ae3c749cf",
+  "The enemy's noticed us. They're trying to open the gate and get a submarine out. Take the dock in time and stop the launch."
+ ],
+ "65": [
+  "281e0040e8",
+  "If you destroy the power facility, you should be able to keep the gate from opening for a while."
+ ],
+ "66": [
+  "79203c0dd3",
+  "Dammit, one got away..."
+ ],
+ "67": [
+  "0e8688973d",
+  "A working submarine got away, but you did well. ...There's a transmission from the unit attacking the base. It seems they've secured both the surface facilities and the underground core. The dock in the other area has been secured, too."
+ ],
+ "68": [
+  "696aeca031",
+  "The dock in the other area... That was the Marchosias, wasn't it?"
+ ],
+ "69": [
+  "fe175b1cda",
+  "Yeah, some elite unit full of kids, I heard. They seem to be pretty good."
+ ],
+ "70": [
+  "77a37310ed",
+  "You two rookies did well, too. Good job."
+ ],
+ "71": [
+  "3a2b764d59",
+  "Second Lieutenant, aren't you praising them a bit too much?"
+ ],
+ "72": [
+  "daa3ab3133",
+  "I mean that if you don't take risks and you stay alive, that's a good job. ...For now, anyway."
+ ],
+ "73": [
+  "8fea4394e2",
+  "All units, move in. First, link up with our garrison. When we appear behind the enemy, use the confusion to break the encirclement."
+ ],
+ "74": [
+  "004c3c4c53",
+  "All right, fledglings! Stay glued to my ass! Don't fall behind, got it?"
+ ],
+ "75": [
+  "7ac4e4c4b1",
+  "Commander, enemy mobile suits from the south! They're threatening our rear. The units in the southern district are in disarray."
+ ],
+ "76": [
+  "1c2cc63dcd",
+  "Argh, thrown into disarray by a handful of mobile suits! Have the commanders in the south restore the chain of command, and concentrate their attacks on the mobile suits behind us."
+ ],
+ "77": [
+  "829bfab5fa",
+  "Link up with our allies while the enemy is in disarray."
+ ],
+ "78": [
+  "bda9bd5e49",
+  "We've linked up with the base garrison!"
+ ],
+ "80": [
+  "483a0390e3",
+  "We've linked up with the base garrison!"
+ ],
+ "81": [
+  "98cd7e82cd",
+  "All right, on to the second stage of the operation. Defend the base together with the garrison."
+ ],
+ "82": [
+  "65ead36b6a",
+  "You there, in the MS. This is Second Lieutenant Lou Roher of the Fenrir Corps. We're here to support you. We'll defend the north and east sides of the base. You take the west."
+ ],
+ "83": [
+  "303f75c912",
+  "This is Sergeant Manning. Roger. I'll take up position with Second Lieutenant Renchev!"
+ ],
+ "84": [
+  "a463322e29",
+  "The base garrison has been wiped out... It's only a matter of time before the base falls..."
+ ],
+ "85": [
+  "4c3f6afbe5",
+  "So we were too late... The operation has failed. All teams, cut your way out and retreat. Don't you die on me..."
+ ],
+ "86": [
+  "9f52d87b62",
+  "Attention, all teams. A Big Tray has entered the area."
+ ],
+ "87": [
+  "f9aa8bf89d",
+  "Oh...?"
+ ],
+ "88": [
+  "4b68119266",
+  "So the enemy's finally getting serious?"
+ ],
+ "89": [
+  "da3ce4d665",
+  "After taking loss after loss, they're running out of pieces to play. They had no choice but to come forward themselves."
+ ],
+ "90": [
+  "2470461aeb",
+  "Exactly. It's also the perfect chance to take out the enemy's headquarters and settle this. All units, take out the Big Tray!"
+ ],
+ "91": [
+  "56194df59b",
+  "This is Second Lieutenant Agar. Guncannon team, commencing attack. Now that we're here, these Zeon bastards are finished. Let's go!"
+ ],
+ "92": [
+  "9411df7866",
+  "The enemy's headquarters has been destroyed. They're in disarray and retreating!"
+ ],
+ "93": [
+  "4efc3843b6",
+  "The enemy's headquarters has been destroyed. They're in disarray and retreating!"
+ ],
+ "94": [
+  "d0c20ee75a",
+  "The enemy's headquarters has been destroyed. They've lost their nerve and they're retreating!"
+ ],
+ "95": [
+  "ef55df0cc0",
+  "All right, attention, all teams. Don't miss this chance, go after them! But don't chase them too far."
+ ],
+ "96": [
+  "c4547138cb",
+  "All right, every unit's in position. From what I can tell, the enemy's moving faster than expected. The hills we were supposed to defend have already fallen into their hands.\nFirst, we retake the hills with everything we've got."
+ ],
+ "97": [
+  "4c682dcc12",
+  "Roger. Second Lieutenant Renchev and Sergeant Manning will be Green Team. Nikki, I'm leaving Blue Team to you."
+ ],
+ "98": [
+  "0e97a49258",
+  "Leave it to me!"
+ ],
+ "99": [
+  "34e88026d8",
+  "All right, we've cleared the enemy from the hills. All teams, hold your current positions. Don't let the enemy near."
+ ],
+ "100": [
+  "0e3df34c96",
+  "This is bad, they're about to break through the defense line. Don't let the enemy get close!"
+ ],
+ "101": [
+  "c014eec5c4",
+  "What!? They've broken through the defense line!? ...All units, the operation has failed! Fall back, or you'll be surrounded!"
+ ],
+ "102": [
+  "026a98664d",
+  "Dammit! The enemy's getting better at this, too..."
+ ],
+ "103": [
+  "15abb2dc9b",
+  "What about our reinforcements...? Aren't the Black Tri-Stars here yet?"
+ ],
+ "104": [
+  "89d827bf69",
+  "No matter how many we take down, there's no end to them!"
+ ],
+ "105": [
+  "0b2c4c0cdb",
+  "I have even worse news. It seems the enemy's main force is heading this way. They must've lost patience over not being able to take the hills... Stop them at any cost. I know you can do it."
+ ],
+ "106": [
+  "6e51656cee",
+  "Attention, all units. We have orders to move. We will now head for the designated point."
+ ],
+ "107": [
+  "e4dd34269c",
+  "We're moving with no one to relieve us? If we leave, there's no way this place can hold!"
+ ],
+ "108": [
+  "a319302a70",
+  "I know that... But this order takes top priority. We have no choice but to obey..."
+ ],
+ "109": [
+  "24249bb683",
+  "No...! ...Dammit, roger."
+ ],
+ "110": [
+  "0de6a1509d",
+  "We will now begin the operation!"
+ ],
+ "111": [
+  "db5da6b2d5",
+  "All units, stay alert."
+ ],
+ "112": [
+  "1ca41fcbe1",
+  "Our allies are under attack. All units, eliminate the enemies attacking them!"
+ ],
+ "113": [
+  "bf8ca34829",
+  "Our allies are taking heavy losses. They'll be wiped out at this rate!"
+ ],
+ "114": [
+  "132bf1706b",
+  "Our allies have been wiped out... All units, withdraw. Dammit..."
+ ],
+ "115": [
+  "7e43456bdd",
+  "They've caught up with us... It's the enemy's pursuit force. Watch our allies' rear, too!"
+ ],
+ "116": [
+  "d70284dee4",
+  "That emblem... You're the ones who were in the Gobi, aren't you? So you're still alive... I'll be paying you back for that time."
+ ],
+ "117": [
+  "bd8cfcac50",
+  "All units, don't let a single one escape. Let an enemy go, and someday they'll be the death of you... Remember that, and crush every last one!"
+ ],
+ "118": [
+  "e141ee7191",
+  "I've confirmed that our allies have retreated. We've done all we can in this area. Let's head for the rendezvous point with the Jukon."
+ ],
+ "119": [
+  "4e394f2ad4",
+  "Roger. Captain... will they be able to retreat safely?"
+ ],
+ "120": [
+  "d80e2dff99",
+  "It won't be easy now that the front has collapsed. But I'm sure they'll give it everything they have to see it through."
+ ],
+ "121": [
+  "ed78bfafe4",
+  "Yes, you're right... And we'll do our best, too... won't we?"
+ ],
+ "122": [
+  "d92550e19b",
+  "Exactly. All units, make haste to the destination."
+ ],
+ "123": [
+  "8342febaa7",
+  "I've been issued a Dom... but is it really okay for me to use it? I think somebody else should have it."
+ ],
+ "124": [
+  "774e8e50ff",
+  "It was the captain's decision, but I think you're the right man for it."
+ ],
+ "125": [
+  "bca6b598ae",
+  "For old-timers like us, the machine we're used to is the best one. Besides, a young guy's more likely to survive if he's got it. Well, the captain decided you're the right man. Live up to his expectations, and then do even better."
+ ],
+ "126": [
+  "c4ef324f2f",
+  "If you can't handle it, just say the word. I'll take your place, okay?"
+ ],
+ "127": [
+  "3b3d5ec5d3",
+  "All units, advance while destroying the anti-air facilities. There should be an entrance to Jaburo somewhere in this area."
+ ],
+ "128": [
+  "49254d1982",
+  "We've arrived at Point Alpha. There's an enemy garrison."
+ ],
+ "129": [
+  "b3de22f7b1",
+  "All right, eliminate every obstacle."
+ ],
+ "130": [
+  "509f268f1b",
+  "Roger."
+ ],
+ "131": [
+  "5c1060028f",
+  "Enemies eliminated."
+ ],
+ "132": [
+  "53a442b30b",
+  "Good, well done."
+ ],
+ "133": [
+  "a61fead892",
+  "Please wait a moment! I'm picking up intermittent vibrations. This is... an elevator?"
+ ],
+ "134": [
+  "e0a1d89666",
+  "Enemy reinforcements?"
+ ],
+ "135": [
+  "0c0bf52aff",
+  "Probably, yes. In other words, we've found the entrance to the underground!"
+ ],
+ "136": [
+  "bb46832e7c",
+  "All right. Blue Team, eliminate the enemy reinforcements. Red and Green, gather at the designated point. Support Blue Team."
+ ],
+ "137": [
+  "6d9dfe9946",
+  "Enemy unit sighted. Here they come!"
+ ],
+ "138": [
+  "152bf83854",
+  "We've wiped out the enemy reinforcements!"
+ ],
+ "139": [
+  "b686ba4089",
+  "All right, Blue Team, secure the current area. Nikki, fire the signal flare."
+ ],
+ "140": [
+  "5f0c5c0d45",
+  "Well done, Nikki."
+ ],
+ "141": [
+  "b574876b90",
+  "No, it was the team that got me through."
+ ],
+ "142": [
+  "dcbb287545",
+  "Hmm... If you've come to think that way, then you're a real soldier now."
+ ],
+ "143": [
+  "fbba9da86b",
+  "No, I've still got a long way to go..."
+ ],
+ "144": [
+  "ae658e1ac5",
+  "Hold on to that feeling. Do that, and you should survive."
+ ],
+ "145": [
+  "11e35b8b36",
+  "Yes, sir!"
+ ],
+ "146": [
+  "0a4c812a71",
+  "All right, all units, move in! Move in!"
+ ],
+ "147": [
+  "ac062af848",
+  "We've reached the deepest level. It seems to be a dock. There's a space battleship here! The Trojan Horse...? No, it looks different."
+ ],
+ "148": [
+  "7648489810",
+  "Destroy the space battleship and the surrounding facilities completely. We paid a steep admission to get here, so we'd better get our money's worth."
+ ],
+ "149": [
+  "6a28ebb80e",
+  "Hahaha, no argument there. Roger!"
+ ],
+ "150": [
+  "7cf2ecb08a",
+  "Ngh...! What!? An enemy attack?"
+ ],
+ "151": [
+  "f1da681096",
+  "I'm picking up a strong heat source. This is... It looks like a Gundam type!"
+ ],
+ "152": [
+  "efd1711dc3",
+  "A new enemy model!?"
+ ],
+ "153": [
+  "b5c47837e0",
+  "You've made quite a mess, you Zeon bastards!"
+ ],
+ "154": [
+  "ff269f2be7",
+  "Hm? That emblem... So you people are still alive... Perfect. I'll pay you back... for everything you've done, all at once!"
+ ],
+ "155": [
+  "574a285db5",
+  "Wh-what!? Is the fire control system out of tune? Or is it the power core?"
+ ],
+ "156": [
+  "fa17117a0e",
+  "It looks like that new model isn't tuned properly. Even we can beat it now!"
+ ],
+ "157": [
+  "2158e69b90",
+  "You're right. We've come this far. Let's do everything we can."
+ ],
+ "158": [
+  "144c18162e",
+  "That's right. Let's crush whatever we can crush."
+ ],
+ "159": [
+  "61ecf50641",
+  "It may not be moving well, but it's a Gundam type. Don't be reckless!"
+ ],
+ "160": [
+  "fdd236ab8e",
+  "Dammit, so I can't use the cannons... But I'll do it anyway!"
+ ],
+ "161": [
+  "cbea4bb919",
+  "Dammit... If only the tuning had been finished in time, this would never have...!"
+ ],
+ "162": [
+  "147819a5d7",
+  "The new enemy MS has been destroyed."
+ ],
+ "163": [
+  "2692004922",
+  "All units, fall back. The battle doesn't seem to be going our way. We'll follow the other units and fall back, quickly... Dammit!"
+ ],
+ "164": [
+  "aef9ff1d72",
+  "Keep the enemy away at any cost until the HLV launches. Got it!?"
+ ],
+ "165": [
+  "8745982746",
+  "Enemy forces, incoming!"
+ ],
+ "166": [
+  "f1ca892cda",
+  "One minute until the HLV launches. The countdown is continuing."
+ ],
+ "167": [
+  "7317b1ca00",
+  "Thirty seconds to launch! Just a little longer!"
+ ],
+ "168": [
+  "9be12f7adb",
+  "The HLV is under attack. Give priority to eliminating the enemies targeting the HLV."
+ ],
+ "169": [
+  "05ef62dc4c",
+  "The HLV is taking heavy damage. Hurry and eliminate the enemy!"
+ ],
+ "170": [
+  "11d11a65fd",
+  "The HLV is on the verge of being wrecked. Any more damage, and it won't be able to launch. Defend it at any cost!"
+ ],
+ "171": [
+  "bc1728a692",
+  "The HLV has been destroyed... The operation has failed. Dammit... All units, retreat, now."
+ ],
+ "172": [
+  "6d3d83edd9",
+  "Red Team, engaging! It looks like the one we ran into in Jaburo."
+ ],
+ "173": [
+  "ee3f616e62",
+  "That Gundam type, huh? All units, be careful!"
+ ],
+ "174": [
+  "e192c49a17",
+  "This is Red Leader. My machine's wrecked. Sorry, I'm bailing out!"
+ ],
+ "175": [
+  "8cbab91ff1",
+  "This is Green Team. We're engaging that Gundam type! Second Lieutenant Renchev's been hit! He's bailed out!"
+ ],
+ "176": [
+  "1c1f8ad57a",
+  "Dammit, what is that thing...?"
+ ],
+ "177": [
+  "160b32ca2d",
+  "Lieutenant! Look out!"
+ ],
+ "178": [
+  "6b89a05517",
+  "Sergeaaaaant!!!!"
+ ],
+ "179": [
+  "bdb1724f26",
+  "Whoa, I'd appreciate it if you didn't kill me off just yet. But I can't fight on, so I'm bailing out."
+ ],
+ "180": [
+  "39172dc197",
+  "This time, I'm finishing you off, you Zeon bastards!"
+ ],
+ "181": [
+  "d130020bf4",
+  "Ngh, it looks like they've finished refitting it."
+ ],
+ "182": [
+  "47ac3b69f4",
+  "It can use its cannons, too, and it's stable! How are we supposed to fight it!?"
+ ],
+ "183": [
+  "e2cc8f0c16",
+  "Ngh, it looks like they've finished refitting it. It can use its cannons, too, and it's stable! How are we supposed to fight it!?"
+ ],
+ "184": [
+  "d86def301c",
+  "Dammit!"
+ ],
+ "185": [
+  "e1a87001ad",
+  "It's no use hiding!"
+ ],
+ "186": [
+  "2fe981ada0",
+  "Wh-what!?"
+ ],
+ "187": [
+  "56577c5bec",
+  "Wh-what!? A direct hit on the power unit!?"
+ ],
+ "188": [
+  "992361f42c",
+  "You won't take any more of my men!"
+ ],
+ "189": [
+  "2f1a1eb156",
+  "Captain, are you really all right? In your condition, piloting an MS is..."
+ ],
+ "190": [
+  "00a82ada8c",
+  "Don't worry, Nikki. My vision only goes when I accelerate suddenly. Besides, we need every bit of strength we can get right now. I had the engineers' Zaku I refitted, and it's come in handy..."
+ ],
+ "191": [
+  "8cc1b1a64c",
+  "B-beaten... twice...? R-ridiculous! Why... Whyyyyyy!?"
+ ],
+ "192": [
+  "493bfc7bbe",
+  "The enemy Gundam type has stopped functioning. There's still time until the HLV launches. All units, don't let your guard down."
+ ],
+ "193": [
+  "ec9e27870e",
+  "A Big Tray has broken in! Be careful!"
+ ],
+ "194": [
+  "5f04b107ac",
+  "What is this!?"
+ ],
+ "195": [
+  "5553310511",
+  "Is it a Big Tray-class battleship?"
+ ],
+ "196": [
+  "e5658cb225",
+  "All units, watch out for its main guns. Get around into its blind spot!"
+ ],
+ "197": [
+  "c1d3387245",
+  "Captain, we did it. We defended it to the end!"
+ ],
+ "198": [
+  "44cdd9ceeb",
+  "All right, mission complete. All teams, report your status."
+ ],
+ "199": [
+  "ddfb8f30ed",
+  "Red Team. We lost our machines, but everyone's safe."
+ ],
+ "200": [
+  "9394e84bf3",
+  "Green Team. Two machines wrecked. Mine is still moving, but it can't keep fighting."
+ ],
+ "201": [
+  "0f78641d11",
+  "Blue Team. Sergeant Matt's machine is wrecked. The pilot has bailed out."
+ ],
+ "202": [
+  "c5686e120f",
+  "So everyone's safe... You all did truly well."
+ ],
+ "203": [
+  "a1d8c69c22",
+  "What do we do now? I don't think it's possible to defend the base any longer..."
+ ],
+ "204": [
+  "39d1eb491b",
+  "Let me see... Surrender is one option, I suppose."
+ ],
+ "205": [
+  "2f135ce8e4",
+  "No...!"
+ ],
+ "206": [
+  "2b08c25bb7",
+  "Now, hear me out. Surrender may be an option, but it's also our job to fight on to the very end without giving up. Everyone, hurry to the underground dock. The Jukon should be standing by there. We'll abandon any machine that can't fight. As long as there's a battlefield and allies who need us, we'll keep fighting. That's who we are, the \"Midnight Fenrir Corps.\""
+ ],
+ "207": [
+  "6e27c972f3",
+  "Even so..."
+ ],
+ "208": [
+  "954119a4d1",
+  "What is it, Sergeant?"
+ ],
+ "209": [
+  "194ce52364",
+  "Oh, it's just those kids. I was wondering whether they made it up to space safely."
+ ],
+ "210": [
+  "17c41324b2",
+  "Kids...? Ah, you mean the Marchosias. They weren't in our sector, but they should've been on the last flight. They must've been defending it right up to the last minute, too. They're still young, so I hope they make it through safely..."
+ ],
+ "211": [
+  "9fe6732d26",
+  "Second Lieutenant Nikki... Listen to you now. All those battles must have made you grow up."
+ ],
+ "212": [
+  "c18c6b39e2",
+  "I can't stay a fledgling forever, you know."
+ ],
+ "213": [
+  "459f2b2e8c",
+  "Hahahaha! You've got that right!"
+ ],
+ "214": [
+  "0c8aca302d",
+  "Everyone, hurry to the dock. We're out of time!"
+ ],
+ "215": [
+  "2651ae8cc4",
+  "Everyone's here. Review the mission details on your own."
+ ],
+ "216": [
+  "0375455904",
+  "Also, a new pilot has been assigned to us as of this operation. That's all."
+ ],
+ "217": [
+  "25b12f456b",
+  "Also, Sergeant Major Lee Swagger has been assigned to us as of this operation. That's all."
+ ],
+ "218": [
+  "0380ae9cfc",
+  "Also, Sergeant Manning and Second Lieutenant Renchev have been assigned to us as of this operation. That's all."
+ ],
+ "219": [
+  "b6222219cd",
+  "Also, Second Lieutenant Sophie Fran and Second Lieutenant Sandra have been assigned to us as of this operation. That's all."
+ ],
+ "220": [
+  "861e261ffc",
+  "I've sighted a large ship."
+ ]
+}

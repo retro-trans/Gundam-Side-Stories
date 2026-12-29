@@ -1,0 +1,2762 @@
+{
+ "0": [
+  "00df85805a",
+  "Test 1"
+ ],
+ "1": [
+  "c10b2a7511",
+  "Test 2 ABCDEFGHIJ"
+ ],
+ "2": [
+  "820499264b",
+  "Test 3 ABCDEFG"
+ ],
+ "3": [
+  "6c23b8d417",
+  "Expanded."
+ ],
+ "4": [
+  "fa6a3052a4",
+  "Embed test ≫ [$test4] ≪"
+ ],
+ "5": [
+  "2a413be4c9",
+  "No-embed test ≫ [test4] ≪"
+ ],
+ "6": [
+  "c744eba634",
+  "No-embed test 2 ≫ [$test4 ≪"
+ ],
+ "9": [
+  "c92b4cda8b",
+  "Yes"
+ ],
+ "10": [
+  "f901585367",
+  "No"
+ ],
+ "11": [
+  "a91a8a6ac7",
+  "Skip"
+ ],
+ "12": [
+  "b9fa67abca",
+  "Select"
+ ],
+ "13": [
+  "60a1005be6",
+  "Back"
+ ],
+ "14": [
+  "0f8e5b4de9",
+  "OK"
+ ],
+ "15": [
+  "e572295bb2",
+  "Next"
+ ],
+ "17": [
+  "6200771137",
+  "Federation Soldier"
+ ],
+ "18": [
+  "5e022d002f",
+  "Zeon Soldier"
+ ],
+ "19": [
+  "4099fd9114",
+  "GM"
+ ],
+ "20": [
+  "f71ea1a796",
+  "GM"
+ ],
+ "21": [
+  "36739802af",
+  "GM (WD)"
+ ],
+ "22": [
+  "0ebd6966cf",
+  "GM (WD)"
+ ],
+ "23": [
+  "bddfc5ecf7",
+  "GM Cannon"
+ ],
+ "24": [
+  "64ff5e0343",
+  "GM Cannon"
+ ],
+ "25": [
+  "ffd07658a7",
+  "GM Cannon (WD)"
+ ],
+ "26": [
+  "7f6a67fa4a",
+  "GM Cannon (WD)"
+ ],
+ "27": [
+  "486154856b",
+  "GM Night Seeker II"
+ ],
+ "28": [
+  "85c0708053",
+  "GM Night Seeker II"
+ ],
+ "29": [
+  "adf47187e5",
+  "Ground Type GM"
+ ],
+ "30": [
+  "0e29f6eb0d",
+  "Ground Type GM"
+ ],
+ "31": [
+  "d8c2030b45",
+  "Ground Type GM (FR)"
+ ],
+ "32": [
+  "edc44a9f3a",
+  "Ground Type GM (FR)"
+ ],
+ "33": [
+  "13f8d50ba7",
+  "Ground Type GM (Wraith)"
+ ],
+ "34": [
+  "938fcbb5e9",
+  "Ground Type GM (Wraith)"
+ ],
+ "35": [
+  "b6ba5be139",
+  "Ground Type GM WR"
+ ],
+ "36": [
+  "8ddcedea55",
+  "Ground Type GM WR"
+ ],
+ "37": [
+  "ab3b21c758",
+  "Ground Type GM WR (Wraith)"
+ ],
+ "38": [
+  "7e15ca7e6a",
+  "Ground Type GM WR (Wraith)"
+ ],
+ "39": [
+  "cc55e3e707",
+  "Ground Type Gundam"
+ ],
+ "40": [
+  "cbf1a44c2a",
+  "Ground Type Gundam"
+ ],
+ "41": [
+  "7457b17132",
+  "Slave Wraith"
+ ],
+ "42": [
+  "e247751f0f",
+  "Slave Wraith"
+ ],
+ "43": [
+  "27f46ce098",
+  "Blue Destiny Unit 1"
+ ],
+ "44": [
+  "3f836edad2",
+  "Blue Destiny Unit 1"
+ ],
+ "45": [
+  "33991857bd",
+  "Blue Destiny Unit 2"
+ ],
+ "46": [
+  "ff412e9095",
+  "Blue Destiny Unit 2"
+ ],
+ "47": [
+  "132da47b29",
+  "Blue Destiny Unit 3"
+ ],
+ "48": [
+  "89bca2e982",
+  "Blue Destiny Unit 3"
+ ],
+ "49": [
+  "137c564b4a",
+  "Guntank"
+ ],
+ "50": [
+  "cfa3978526",
+  "Guntank"
+ ],
+ "51": [
+  "b1520c6a34",
+  "Guntank II"
+ ],
+ "52": [
+  "49b49dcf5c",
+  "Guntank II"
+ ],
+ "53": [
+  "fc0ece32de",
+  "Mass Production Guntank"
+ ],
+ "54": [
+  "19f4af106a",
+  "Mass Production Guntank"
+ ],
+ "55": [
+  "c0f5063c1a",
+  "Guncannon"
+ ],
+ "56": [
+  "d34083d5a3",
+  "Guncannon"
+ ],
+ "57": [
+  "e72ecd2a82",
+  "Guncannon Heavy Type D (MH)"
+ ],
+ "58": [
+  "a19f9e023a",
+  "Guncannon Heavy Type D (MH)"
+ ],
+ "59": [
+  "3d500d3d8d",
+  "Mass Production Guncannon"
+ ],
+ "60": [
+  "2a6e434f9c",
+  "Mass Production Guncannon"
+ ],
+ "61": [
+  "05cbc343c9",
+  "Mass Prod. Guncannon (WD)"
+ ],
+ "62": [
+  "b296b8c8a4",
+  "Mass Prod. Guncannon (WD)"
+ ],
+ "63": [
+  "8c44ce2d64",
+  "GM Striker"
+ ],
+ "64": [
+  "fe20e58392",
+  "GM Striker"
+ ],
+ "65": [
+  "497a9d1e8c",
+  "GM Sniper Custom"
+ ],
+ "66": [
+  "69c0571d63",
+  "GM Sniper Custom"
+ ],
+ "67": [
+  "c1744e7d07",
+  "Aqua GM"
+ ],
+ "68": [
+  "711dbceac4",
+  "Aqua GM"
+ ],
+ "69": [
+  "4a32da6ff5",
+  "Desert GM"
+ ],
+ "70": [
+  "b5aafb9356",
+  "Desert GM"
+ ],
+ "71": [
+  "518add2dfb",
+  "GM Command (Land)"
+ ],
+ "72": [
+  "6092295d9c",
+  "GM Command (Land)"
+ ],
+ "73": [
+  "2db436d3a7",
+  "GM Command (Early)"
+ ],
+ "74": [
+  "031f199642",
+  "GM Command (Early)"
+ ],
+ "75": [
+  "c3a24711b5",
+  "GM Command (Space)"
+ ],
+ "76": [
+  "3c902a31d2",
+  "GM Command (Space)"
+ ],
+ "77": [
+  "4d137f72fc",
+  "GM Cold Districts Type"
+ ],
+ "78": [
+  "ee20297877",
+  "GM Cold Districts Type"
+ ],
+ "79": [
+  "bbec7b728b",
+  "GM Sniper II"
+ ],
+ "80": [
+  "e31eda311d",
+  "GM Sniper II"
+ ],
+ "81": [
+  "8621c15413",
+  "GM SP II (WD Custom)"
+ ],
+ "82": [
+  "ef6f801f15",
+  "GM SP II (WD Custom)"
+ ],
+ "83": [
+  "d2bcd1eff4",
+  "GM SP II (WD)"
+ ],
+ "84": [
+  "83605f470a",
+  "GM SP II (WD)"
+ ],
+ "85": [
+  "2ed050640b",
+  "Gundam Pixy"
+ ],
+ "86": [
+  "4d75dcfdc0",
+  "Gundam Pixy"
+ ],
+ "87": [
+  "2276ca18ec",
+  "Pixy (FR)"
+ ],
+ "88": [
+  "92c1a0c875",
+  "Pixy (FR)"
+ ],
+ "89": [
+  "552dd70330",
+  "Gundam"
+ ],
+ "90": [
+  "b96cc2cec8",
+  "Gundam"
+ ],
+ "91": [
+  "b55e72ecd4",
+  "Gundam Unit 4"
+ ],
+ "92": [
+  "443dbb7d72",
+  "Gundam Unit 4"
+ ],
+ "93": [
+  "6a3941bc3d",
+  "Gundam Unit 5"
+ ],
+ "94": [
+  "157ff52c1c",
+  "Gundam Unit 5"
+ ],
+ "95": [
+  "cb7fe8d029",
+  "Gundam Unit 5 BST"
+ ],
+ "96": [
+  "755084c16c",
+  "Gundam Unit 5 BST"
+ ],
+ "97": [
+  "ba541810e8",
+  "Mudrock (Early Type)"
+ ],
+ "98": [
+  "fd42c68882",
+  "Mudrock (Early Type)"
+ ],
+ "99": [
+  "c1fd293f73",
+  "Mudrock"
+ ],
+ "100": [
+  "815f3c18bd",
+  "Mudrock"
+ ],
+ "101": [
+  "04e9ee8d4a",
+  "Ball"
+ ],
+ "102": [
+  "61ac4d8cc3",
+  "Ball"
+ ],
+ "103": [
+  "f2ac374771",
+  "Pale Rider (Land, Light)"
+ ],
+ "104": [
+  "ca51fde5e4",
+  "Pale Rider (Land, Light)"
+ ],
+ "105": [
+  "4dd41240cc",
+  "Pale Rider (Space)"
+ ],
+ "106": [
+  "47f8238eb8",
+  "Pale Rider (Space)"
+ ],
+ "107": [
+  "62b464f471",
+  "Pale Rider (Land, Heavy)"
+ ],
+ "108": [
+  "a2ddff79fb",
+  "Pale Rider (Land, Heavy)"
+ ],
+ "109": [
+  "3691c19d94",
+  "Zaku I (GS)"
+ ],
+ "110": [
+  "e0127f3fdd",
+  "Zaku I (GS)"
+ ],
+ "111": [
+  "ee2ae813f8",
+  "Zaku I Sniper Type"
+ ],
+ "112": [
+  "132e8ddeed",
+  "Zaku I Sniper Type"
+ ],
+ "113": [
+  "87b4ba121f",
+  "Zaku I Sniper Commander Type"
+ ],
+ "114": [
+  "96b505bf29",
+  "Zaku I Sniper Commander Type"
+ ],
+ "115": [
+  "8ec02c1e58",
+  "Zaku II"
+ ],
+ "116": [
+  "800cf820d4",
+  "Zaku II"
+ ],
+ "117": [
+  "b7d8561a60",
+  "Zaku II Heavy Arms"
+ ],
+ "118": [
+  "2534de1090",
+  "Zaku II Heavy Arms"
+ ],
+ "119": [
+  "9383fdbbec",
+  "Zaku II (Marchosias)"
+ ],
+ "120": [
+  "70a2a3c69f",
+  "Zaku II (Marchosias)"
+ ],
+ "121": [
+  "a967645873",
+  "Zaku II Heavy Arms (Marchosias)"
+ ],
+ "122": [
+  "f55c1116c2",
+  "Zaku II Heavy Arms (Marchosias)"
+ ],
+ "123": [
+  "4b33dfdd0c",
+  "Zaku II S Type"
+ ],
+ "124": [
+  "ef3ed65e09",
+  "Zaku II S Type"
+ ],
+ "125": [
+  "9287920e0c",
+  "Zaku II S Type (Marchosias)"
+ ],
+ "126": [
+  "aefd3bffc0",
+  "Zaku II S Type (Marchosias)"
+ ],
+ "127": [
+  "fe8030441f",
+  "Zaku Desert Type"
+ ],
+ "128": [
+  "ba4839ee9e",
+  "Zaku Desert Type"
+ ],
+ "129": [
+  "577a64d9c6",
+  "Zaku Cannon"
+ ],
+ "130": [
+  "e724a11bde",
+  "Zaku Cannon"
+ ],
+ "131": [
+  "f60dc238bd",
+  "Zaku Tank Bombardment Type"
+ ],
+ "132": [
+  "eb0255e88c",
+  "Zaku Tank Bombardment Type"
+ ],
+ "133": [
+  "04eae345a2",
+  "Zaku II Kai"
+ ],
+ "134": [
+  "1034c8362c",
+  "Zaku II Kai"
+ ],
+ "135": [
+  "2cca16767f",
+  "Zaku II Kai B"
+ ],
+ "136": [
+  "df5a67b9e0",
+  "Zaku II Kai B"
+ ],
+ "137": [
+  "6c6c73e8d5",
+  "Zaku II Kai B (LL)"
+ ],
+ "138": [
+  "9827fc86b4",
+  "Zaku II Kai B (LL)"
+ ],
+ "139": [
+  "4b15a7c302",
+  "High Mobility Land Zaku (VG)"
+ ],
+ "140": [
+  "764838135e",
+  "High Mobility Land Zaku (VG)"
+ ],
+ "141": [
+  "dd889db4d5",
+  "High Mobility Zaku II Custom (VG)"
+ ],
+ "142": [
+  "32c1cf7080",
+  "High Mobility Zaku II Custom (VG)"
+ ],
+ "143": [
+  "6be32b3843",
+  "Bishop (AR)"
+ ],
+ "144": [
+  "ad0dcf869b",
+  "Bishop (AR)"
+ ],
+ "145": [
+  "7a362d5ade",
+  "Gouf"
+ ],
+ "146": [
+  "bd7c5b70d8",
+  "Gouf"
+ ],
+ "147": [
+  "a58373034c",
+  "Gouf (Ghoul)"
+ ],
+ "148": [
+  "162bf20947",
+  "Gouf (Ghoul)"
+ ],
+ "149": [
+  "6035c4c244",
+  "Gouf (VD)"
+ ],
+ "150": [
+  "1ed989f8c6",
+  "Gouf (VD)"
+ ],
+ "151": [
+  "3275f343f3",
+  "Gouf Custom"
+ ],
+ "152": [
+  "d02633e568",
+  "Gouf Custom"
+ ],
+ "153": [
+  "d66b5767f8",
+  "Efreet"
+ ],
+ "154": [
+  "702d9279e5",
+  "Efreet"
+ ],
+ "155": [
+  "0a2657c1e1",
+  "Efreet (DS)"
+ ],
+ "156": [
+  "70a0de7031",
+  "Efreet (DS)"
+ ],
+ "157": [
+  "53a99aa757",
+  "Efreet Custom"
+ ],
+ "158": [
+  "7d93b6c121",
+  "Efreet Custom"
+ ],
+ "159": [
+  "77a95ca122",
+  "Dom"
+ ],
+ "160": [
+  "d67e0aecf2",
+  "Dom"
+ ],
+ "161": [
+  "8bd1f7ebb0",
+  "Dom (Ghoul)"
+ ],
+ "162": [
+  "d0edb1196e",
+  "Dom (Ghoul)"
+ ],
+ "163": [
+  "b673301a18",
+  "Dom Tropen"
+ ],
+ "164": [
+  "8fa05043ec",
+  "Dom Tropen"
+ ],
+ "165": [
+  "9e2fbdc21d",
+  "Dowadge"
+ ],
+ "166": [
+  "5a6256d0ef",
+  "Dowadge"
+ ],
+ "167": [
+  "a8a9671543",
+  "Rick Dom"
+ ],
+ "168": [
+  "897db52245",
+  "Rick Dom"
+ ],
+ "169": [
+  "de2289614d",
+  "Rick Dom (AG)"
+ ],
+ "170": [
+  "d2f0857d5d",
+  "Rick Dom (AG)"
+ ],
+ "171": [
+  "26de5f812e",
+  "Rick Dom II"
+ ],
+ "172": [
+  "81c856638d",
+  "Rick Dom II"
+ ],
+ "173": [
+  "b3e4e94d7a",
+  "Rick Dom II (GH)"
+ ],
+ "174": [
+  "79bea2fc08",
+  "Rick Dom II (GH)"
+ ],
+ "175": [
+  "7dd264078b",
+  "Gelgoog"
+ ],
+ "176": [
+  "06a36ce6a1",
+  "Gelgoog"
+ ],
+ "177": [
+  "21a075aa9e",
+  "Gelgoog Cannon"
+ ],
+ "178": [
+  "374520be39",
+  "Gelgoog Cannon"
+ ],
+ "179": [
+  "0274fd41bc",
+  "Ground Type Gelgoog Commander"
+ ],
+ "180": [
+  "fffc06c494",
+  "Ground Type Gelgoog Commander"
+ ],
+ "181": [
+  "554e600ca9",
+  "Ground Type Gelgoog (VD)"
+ ],
+ "182": [
+  "91418fd177",
+  "Ground Type Gelgoog (VD)"
+ ],
+ "183": [
+  "d8983beec3",
+  "High Mobility Gelgoog (JR)"
+ ],
+ "184": [
+  "74326f2a3b",
+  "High Mobility Gelgoog (JR)"
+ ],
+ "185": [
+  "fc2f79986e",
+  "High Mobility Gelgoog (VG)"
+ ],
+ "186": [
+  "0a36514b61",
+  "High Mobility Gelgoog (VG)"
+ ],
+ "187": [
+  "a2744d7ef6",
+  "Gelgoog J"
+ ],
+ "188": [
+  "34a0832a33",
+  "Gelgoog J"
+ ],
+ "189": [
+  "18afe2148c",
+  "Acguy"
+ ],
+ "190": [
+  "cea99745fb",
+  "Acguy"
+ ],
+ "191": [
+  "ad82137edf",
+  "Gogg"
+ ],
+ "192": [
+  "38e9496147",
+  "Gogg"
+ ],
+ "193": [
+  "72ecfc498d",
+  "Hygogg"
+ ],
+ "194": [
+  "75f347d9dd",
+  "Hygogg"
+ ],
+ "195": [
+  "46e550781e",
+  "Z'Gok"
+ ],
+ "196": [
+  "7b13a444be",
+  "Z'Gok"
+ ],
+ "197": [
+  "a90cb47e6a",
+  "Z'Gok E"
+ ],
+ "198": [
+  "6bd25cfa57",
+  "Z'Gok E"
+ ],
+ "199": [
+  "8f96aeefe1",
+  "Juaggu"
+ ],
+ "200": [
+  "6d20a55f3e",
+  "Juaggu"
+ ],
+ "201": [
+  "74889cef6c",
+  "Act Zaku Commander Type"
+ ],
+ "202": [
+  "a44d493254",
+  "Act Zaku Commander Type"
+ ],
+ "203": [
+  "062f718859",
+  "Galbaldy Alpha"
+ ],
+ "204": [
+  "439557398d",
+  "Galbaldy Alpha"
+ ],
+ "205": [
+  "e486b7bb55",
+  "BD Unit 2 (NS)"
+ ],
+ "206": [
+  "4a785ed8c6",
+  "BD Unit 2 (NS)"
+ ],
+ "207": [
+  "8653896aba",
+  "Zeong"
+ ],
+ "208": [
+  "4edac3ded3",
+  "Zeong"
+ ],
+ "209": [
+  "101b183ccf",
+  "Big Zam"
+ ],
+ "210": [
+  "f4f501a0eb",
+  "Big Zam"
+ ],
+ "211": [
+  "b2cc22f545",
+  "Rhinosaurus"
+ ],
+ "212": [
+  "f28bf1d5f2",
+  "Rhinosaurus"
+ ],
+ "213": [
+  "0e113aaad1",
+  "Zaku II & Skiure"
+ ],
+ "214": [
+  "4b1cd936c3",
+  "Zaku II & Skiure"
+ ],
+ "215": [
+  "d17b69539b",
+  "Todesritter"
+ ],
+ "216": [
+  "a61193001b",
+  "Todesritter"
+ ],
+ "217": [
+  "318c9de9c6",
+  "Zeta II (TK)"
+ ],
+ "218": [
+  "9b89e88eed",
+  "Zeta II (TK)"
+ ],
+ "219": [
+  "f4f409e2ea",
+  "Jegan"
+ ],
+ "220": [
+  "c0ae5d412d",
+  "Jegan"
+ ],
+ "221": [
+  "8f156ebe89",
+  "GM III"
+ ],
+ "222": [
+  "559efb616d",
+  "GM III"
+ ],
+ "223": [
+  "f843252866",
+  "Queen Mansa (AR)"
+ ],
+ "224": [
+  "1902a0d2f9",
+  "Queen Mansa (AR)"
+ ],
+ "225": [
+  "6bfb4391ff",
+  "Gaza-D"
+ ],
+ "226": [
+  "8ec95cc0a8",
+  "Gaza-D"
+ ],
+ "227": [
+  "8d923159a2",
+  "Doven Wolf"
+ ],
+ "228": [
+  "983aadbe4a",
+  "Doven Wolf"
+ ],
+ "229": [
+  "b4c1054bad",
+  "Geara Doga"
+ ],
+ "230": [
+  "9cf72aebfa",
+  "Geara Doga"
+ ],
+ "231": [
+  "e5b1a251f2",
+  "Geara Doga (VG)"
+ ],
+ "232": [
+  "291ad0f603",
+  "Geara Doga (VG)"
+ ],
+ "233": [
+  "fb2e368414",
+  "Efreet Schneid"
+ ],
+ "234": [
+  "5aa0784523",
+  "Efreet Schneid"
+ ],
+ "235": [
+  "bf73194195",
+  "Unicorn Gundam"
+ ],
+ "236": [
+  "5533eb7549",
+  "Unicorn Gundam"
+ ],
+ "237": [
+  "b1751586d2",
+  "Unicorn Gundam (DM)"
+ ],
+ "238": [
+  "49d0843b88",
+  "Unicorn Gundam (DM)"
+ ],
+ "491": [
+  "f296ac4313",
+  "Anita Julian"
+ ],
+ "492": [
+  "3e67ea713b",
+  "Anita"
+ ],
+ "493": [
+  "1c3de84e47",
+  "Leung Lee-Fei"
+ ],
+ "494": [
+  "3583d29291",
+  "Leung"
+ ],
+ "495": [
+  "d52a76f36a",
+  "Maximillian Berger"
+ ],
+ "496": [
+  "29594d9c17",
+  "Mike"
+ ],
+ "497": [
+  "a6c3e2998b",
+  "Vish Donahue"
+ ],
+ "498": [
+  "34d096443e",
+  "Vish"
+ ],
+ "499": [
+  "5d66137eb1",
+  "Master P. Rayer"
+ ],
+ "500": [
+  "5387a4dd3e",
+  "Rayer"
+ ],
+ "501": [
+  "a171aff118",
+  "Agar"
+ ],
+ "503": [
+  "f414dc10d2",
+  "Manning"
+ ],
+ "505": [
+  "a8e8f17943",
+  "Lou Roher"
+ ],
+ "507": [
+  "49249b8879",
+  "Nikki Roberto"
+ ],
+ "508": [
+  "8cfa15eb28",
+  "Nikki"
+ ],
+ "509": [
+  "0aee834733",
+  "Charlotte Hepner"
+ ],
+ "510": [
+  "9654f12890",
+  "Charlotte"
+ ],
+ "511": [
+  "0fac3809a4",
+  "Matt Austin"
+ ],
+ "512": [
+  "3e87278071",
+  "Matt"
+ ],
+ "513": [
+  "c1e995b20b",
+  "Gerrat Schmitzer"
+ ],
+ "514": [
+  "54310d91a0",
+  "Gerrat"
+ ],
+ "515": [
+  "03dfcf99d2",
+  "Johnny Ridden"
+ ],
+ "516": [
+  "43492aa618",
+  "J. Ridden"
+ ],
+ "517": [
+  "086578b071",
+  "Liberio Linke"
+ ],
+ "518": [
+  "3df539d307",
+  "Liberio"
+ ],
+ "519": [
+  "8e2091c1e8",
+  "Severo Oswald"
+ ],
+ "520": [
+  "a35554b54d",
+  "Severo"
+ ],
+ "521": [
+  "8c1349816d",
+  "Chloe Croce"
+ ],
+ "522": [
+  "9c746506af",
+  "Chloe"
+ ],
+ "523": [
+  "a57504868f",
+  "Dozle Zabi"
+ ],
+ "524": [
+  "ad01b82999",
+  "Dozle"
+ ],
+ "525": [
+  "5b96e1be81",
+  "Annerose Rosenheim"
+ ],
+ "526": [
+  "3775408f65",
+  "Annerose"
+ ],
+ "527": [
+  "926af8a12c",
+  "Annerose Rosenheim (Final Chapter)"
+ ],
+ "529": [
+  "87072303e5",
+  "Guy Helmut"
+ ],
+ "530": [
+  "17df4a8a77",
+  "Guy"
+ ],
+ "531": [
+  "b33c81dbf7",
+  "Albert Bell"
+ ],
+ "532": [
+  "5f113aa89b",
+  "Albert"
+ ],
+ "533": [
+  "01ba4e72b0",
+  "Anavel Gato"
+ ],
+ "534": [
+  "8b6d5a78b7",
+  "Gato"
+ ],
+ "535": [
+  "2fdb00b6a9",
+  "Doug Schneid"
+ ],
+ "536": [
+  "f018bf314e",
+  "Schneid"
+ ],
+ "537": [
+  "7729f08fd3",
+  "Vincent Gleissner"
+ ],
+ "538": [
+  "d940e661a9",
+  "Vincent"
+ ],
+ "539": [
+  "2e9c7d8bc0",
+  "Vincent Gleissner (Final Chapter)"
+ ],
+ "541": [
+  "26745dd55f",
+  "Edward Lee"
+ ],
+ "542": [
+  "0e6d0e1f83",
+  "Hire"
+ ],
+ "543": [
+  "f60e0d9cdf",
+  "Marvin Heriot"
+ ],
+ "544": [
+  "86c18cd032",
+  "Bomber"
+ ],
+ "545": [
+  "a096416753",
+  "Travis Kirkland"
+ ],
+ "546": [
+  "0adb6ecc69",
+  "Fixer"
+ ],
+ "547": [
+  "d4bcb70b9d",
+  "Travis Kirkland (Final Chapter)"
+ ],
+ "548": [
+  "bbaa02fa07",
+  "Travis"
+ ],
+ "549": [
+  "1c9e3395fe",
+  "Fred Reber"
+ ],
+ "550": [
+  "ea624d7a13",
+  "Ripper"
+ ],
+ "551": [
+  "2823a5581d",
+  "Fred Reber (Final Chapter)"
+ ],
+ "552": [
+  "b6cd398fb7",
+  "Reber"
+ ],
+ "553": [
+  "9d0b74321e",
+  "Doris Brandt"
+ ],
+ "554": [
+  "ce86d6f5d3",
+  "Diver"
+ ],
+ "555": [
+  "fce1539741",
+  "Henry Boon"
+ ],
+ "556": [
+  "c45094d335",
+  "Henry"
+ ],
+ "557": [
+  "37b9f73ca6",
+  "Bork Cry"
+ ],
+ "558": [
+  "c2bd13de7a",
+  "Bork"
+ ],
+ "559": [
+  "226cc3316d",
+  "Martin Hagar"
+ ],
+ "560": [
+  "40dd005bac",
+  "Martin"
+ ],
+ "561": [
+  "bf459ac21e",
+  "Saki Graham"
+ ],
+ "562": [
+  "9ea804e941",
+  "Saki"
+ ],
+ "563": [
+  "fe50d17458",
+  "Chlust Moses"
+ ],
+ "564": [
+  "4c240156cd",
+  "Chlust"
+ ],
+ "565": [
+  "ce1a26436c",
+  "Alph Kamura"
+ ],
+ "566": [
+  "555fe403d8",
+  "Alph"
+ ],
+ "567": [
+  "295f2ed1ac",
+  "Samana Furis"
+ ],
+ "568": [
+  "5ddb8d30a6",
+  "Samana"
+ ],
+ "569": [
+  "0a9b30fe5a",
+  "Yuu Kajima"
+ ],
+ "570": [
+  "5ceb1513b5",
+  "Yuu"
+ ],
+ "571": [
+  "2d13eb2b07",
+  "Marion Welch"
+ ],
+ "572": [
+  "c77761332c",
+  "Marion"
+ ],
+ "573": [
+  "397168e2ef",
+  "Philip Hughes"
+ ],
+ "574": [
+  "a4b1c4f7db",
+  "Philip"
+ ],
+ "575": [
+  "be2cfe6f5a",
+  "Maureen Kitamura"
+ ],
+ "576": [
+  "6191b4c121",
+  "Maureen"
+ ],
+ "577": [
+  "2d399f6cee",
+  "Nimbus Schterzen"
+ ],
+ "578": [
+  "be94948aca",
+  "Nimbus"
+ ],
+ "579": [
+  "d183c7f56f",
+  "Serge Lau"
+ ],
+ "580": [
+  "0f1da63a98",
+  "Lau"
+ ],
+ "581": [
+  "c0877c8e17",
+  "Tristan Trader"
+ ],
+ "582": [
+  "ff631d8ea3",
+  "Trader"
+ ],
+ "583": [
+  "7f4a4c3dbe",
+  "Miyu Takizawa"
+ ],
+ "584": [
+  "539a7c5c88",
+  "Miyu"
+ ],
+ "585": [
+  "aa4acd15ba",
+  "Luce Kassel"
+ ],
+ "586": [
+  "ffc944f2f2",
+  "Luce"
+ ],
+ "587": [
+  "96741779e0",
+  "Mallet Sanguine"
+ ],
+ "588": [
+  "670e2d6982",
+  "Mallet"
+ ],
+ "589": [
+  "4eabaad9f7",
+  "Ford Romfellow"
+ ],
+ "590": [
+  "ac0a38f4d7",
+  "Ford"
+ ],
+ "591": [
+  "d3a5282d37",
+  "Lilia Flaubert"
+ ],
+ "592": [
+  "4bec09d761",
+  "Lilia"
+ ],
+ "593": [
+  "755eb41d47",
+  "Yuiman Carlyle"
+ ],
+ "594": [
+  "d9e793920a",
+  "Yuiman"
+ ],
+ "595": [
+  "e482ac3904",
+  "Larry Radley"
+ ],
+ "596": [
+  "6ee9ed4c72",
+  "Larry"
+ ],
+ "597": [
+  "48db6cf483",
+  "Garsky Zinobiev"
+ ],
+ "598": [
+  "982f64e434",
+  "Garsky"
+ ],
+ "599": [
+  "6fcc0bb2d5",
+  "Yuki Nakasato"
+ ],
+ "600": [
+  "4c2389d90b",
+  "Yuki"
+ ],
+ "601": [
+  "31bfcd6e5c",
+  "Anish Roffman"
+ ],
+ "602": [
+  "70d610cc28",
+  "Anish"
+ ],
+ "603": [
+  "6ed06d754a",
+  "Claude"
+ ],
+ "605": [
+  "544f13474f",
+  "Jake Gunns"
+ ],
+ "606": [
+  "f8ebac0050",
+  "Jake"
+ ],
+ "607": [
+  "43db3067ec",
+  "Matt Healy"
+ ],
+ "609": [
+  "b1dcbf958c",
+  "Ken Bederstadt"
+ ],
+ "610": [
+  "7aea564a86",
+  "Ken"
+ ],
+ "611": [
+  "d462cc7b43",
+  "Noel Anderson"
+ ],
+ "612": [
+  "f2ac0a913d",
+  "Noel"
+ ],
+ "613": [
+  "c579dbbc83",
+  "Zeon Soldier (Regular)"
+ ],
+ "614": [
+  "5d07b8991d",
+  "Zeon Soldier"
+ ],
+ "615": [
+  "02ef23465a",
+  "Federation Soldier (Regular)"
+ ],
+ "616": [
+  "cdf44f9b2b",
+  "Federation Soldier (Veteran)"
+ ],
+ "617": [
+  "d0498461ac",
+  "Enemy Commander"
+ ],
+ "630": [
+  "6d99850bf3",
+  "MISSING LINK: Federation"
+ ],
+ "631": [
+  "f3caaf6e17",
+  "MISSING LINK: Zeon"
+ ],
+ "632": [
+  "03fa6aeb12",
+  "MISSING LINK Final Chapter: Pale Rider"
+ ],
+ "633": [
+  "ab24e0a978",
+  "MISSING LINK Final Chapter: Ripper"
+ ],
+ "635": [
+  "34a1e5cb50",
+  "THE BLUE DESTINY: Nimbus"
+ ],
+ "636": [
+  "e4066cfadc",
+  "Rise from the Ashes"
+ ],
+ "637": [
+  "d7bdc836ed",
+  "Encounters in Space"
+ ],
+ "638": [
+  "2856a6f052",
+  "Lost War Chronicles: Federation"
+ ],
+ "639": [
+  "1ba2daeadb",
+  "Lost War Chronicles: Zeon"
+ ],
+ "640": [
+  "db0af97642",
+  "Zeonic Front"
+ ],
+ "641": [
+  "eff9e3f702",
+  "A Prayer for the Dying"
+ ],
+ "642": [
+  "0c1dce49ca",
+  "VR Missions"
+ ],
+ "643": [
+  "fb3a3ef671",
+  "Tutorial"
+ ],
+ "644": [
+  "b8479954d6",
+  "The 20th Mechanized Mixed Unit"
+ ],
+ "645": [
+  "e750f133d0",
+  "Slave Wraith"
+ ],
+ "646": [
+  "462ba2a6cd",
+  "The Backstage Cleaners"
+ ],
+ "647": [
+  "a938eb9bda",
+  "The Truth Lies Hidden"
+ ],
+ "648": [
+  "be168afe02",
+  "Clash! Marchosias"
+ ],
+ "649": [
+  "e447ac8b26",
+  "A Find in Odessa"
+ ],
+ "650": [
+  "46f4311af3",
+  "Tomorrow It Could Be Me"
+ ],
+ "651": [
+  "1d85dcf1c7",
+  "A Golden Legend Begins"
+ ],
+ "652": [
+  "a48769810d",
+  "The Pale Rider Awakens"
+ ],
+ "653": [
+  "5250bc7f1e",
+  "The Fierce Battle of Jaburo"
+ ],
+ "654": [
+  "fb93fec836",
+  "The Severed Chain"
+ ],
+ "655": [
+  "9651b4cde7",
+  "Betrayal and Bonds"
+ ],
+ "656": [
+  "9ed2750e1b",
+  "Escape, Disguise, and Encounter"
+ ],
+ "657": [
+  "03a6b00c5c",
+  "The Ripper Never Looks Back"
+ ],
+ "658": [
+  "7dc54f831a",
+  "Money Talks, Even on the Styx"
+ ],
+ "659": [
+  "6bf3a867bf",
+  "The Blue God of Death Was Innocent"
+ ],
+ "660": [
+  "1e4b75bb30",
+  "Desires and Beliefs"
+ ],
+ "661": [
+  "0238bc39c7",
+  "The Shattered Grave"
+ ],
+ "662": [
+  "e860fb00c8",
+  "Marchosias, the Fallen Beast"
+ ],
+ "663": [
+  "d60c2be80b",
+  "Depths of Gravity, Endless Sky"
+ ],
+ "664": [
+  "11315926ec",
+  "Where This Battle Leads"
+ ],
+ "665": [
+  "433f55df98",
+  "The Efreet Stands in the Desert"
+ ],
+ "666": [
+  "9fdbbefbd0",
+  "A Mighty Foe, and Gears Gone Awry"
+ ],
+ "667": [
+  "5626013c13",
+  "The Severed Spider's Thread"
+ ],
+ "668": [
+  "fe5eb698c2",
+  "Beyond the Distant Heavens"
+ ],
+ "669": [
+  "3d0d1bafb0",
+  "Marchosias Regroups"
+ ],
+ "670": [
+  "d76888a26f",
+  "The Pale Rider Dances by Moonlight"
+ ],
+ "671": [
+  "f59e48a81a",
+  "Jaburo, the Jungle That Devours Souls"
+ ],
+ "672": [
+  "d0370ceef9",
+  "The Road to Hope Is Long and Hard"
+ ],
+ "673": [
+  "fbe8da12f2",
+  "Encounter with the Wandering Wraiths"
+ ],
+ "674": [
+  "478c17cdd7",
+  "Return to Space"
+ ],
+ "675": [
+  "f65c4c7b36",
+  "Marchosias, the Ace Corps"
+ ],
+ "676": [
+  "b597a8c128",
+  "The Sun Sets on Solomon"
+ ],
+ "677": [
+  "c33f13670a",
+  "Escape, and Rose's Awakening"
+ ],
+ "678": [
+  "50244121e1",
+  "Chimera, the Crimson Lightning"
+ ],
+ "679": [
+  "547084b7e2",
+  "Face to Face with Death: Rest, Marchosias"
+ ],
+ "680": [
+  "db346ed532",
+  "Return of the Todesritter"
+ ],
+ "681": [
+  "1652b97834",
+  "Zeta II Races Through Space"
+ ],
+ "682": [
+  "9af4eacbf8",
+  "Lost Area: The Curse Ends"
+ ],
+ "683": [
+  "f39497fc1b",
+  "The One Who Carves Out Fate"
+ ],
+ "684": [
+  "0f58b35951",
+  "Reber the Ripper"
+ ],
+ "685": [
+  "457e5165b9",
+  "The Dreaded Blue"
+ ],
+ "686": [
+  "c04a57363f",
+  "Ace Pilot"
+ ],
+ "687": [
+  "b9f50e5e35",
+  "The Knight of Zeon"
+ ],
+ "688": [
+  "0784326cdd",
+  "Its Name Is Blue"
+ ],
+ "689": [
+  "cd1fb46f43",
+  "The Blue God of Death"
+ ],
+ "690": [
+  "7aa0c1f0e4",
+  "The Fated Showdown"
+ ],
+ "691": [
+  "68fce7a619",
+  "BD-3, Activate!"
+ ],
+ "692": [
+  "60cd4d5b07",
+  "Overture to Pursuit"
+ ],
+ "693": [
+  "9d779d8718",
+  "The Truth of EXAM"
+ ],
+ "694": [
+  "359ee10359",
+  "The One Who Is Judged"
+ ],
+ "695": [
+  "5a79fab966",
+  "The Relentless Pursuer"
+ ],
+ "698": [
+  "54fd758e9f",
+  "Eliminate Chlust"
+ ],
+ "700": [
+  "1eac5719ad",
+  "Delta Team"
+ ],
+ "701": [
+  "dfa3df73c0",
+  "Encounter with Ghoul"
+ ],
+ "702": [
+  "d498074de8",
+  "Trigger"
+ ],
+ "703": [
+  "b499b80af0",
+  "Mop-Up Operation"
+ ],
+ "704": [
+  "e4346e2936",
+  "Where Ideals Lead"
+ ],
+ "705": [
+  "c0b3b4c8af",
+  "Foreign Legion"
+ ],
+ "706": [
+  "6771955dfd",
+  "Rain of Steel"
+ ],
+ "707": [
+  "ca01b12772",
+  "The Front Collapses"
+ ],
+ "708": [
+  "5ec645df96",
+  "Distant Space"
+ ],
+ "709": [
+  "b137b15d33",
+  "Where Battle Ends"
+ ],
+ "710": [
+  "bff5c1d91c",
+  "Strays"
+ ],
+ "711": [
+  "43362deb40",
+  "The Efreet and the Pixy of the Desert"
+ ],
+ "713": [
+  "50de10ffb1",
+  "The Dingoes of War"
+ ],
+ "714": [
+  "a527e38cfd",
+  "Deadly Battle in the Fog"
+ ],
+ "715": [
+  "dcce6b4f24",
+  "City of Ruins"
+ ],
+ "716": [
+  "23f50b5cd6",
+  "Astaroth"
+ ],
+ "717": [
+  "b168249ad9",
+  "Staircase to the Moon"
+ ],
+ "719": [
+  "cbf4cc300f",
+  "Lightning Thoroughbred"
+ ],
+ "720": [
+  "99795b3e32",
+  "First Trap"
+ ],
+ "721": [
+  "cbbcf4db5a",
+  "A Flash in Space"
+ ],
+ "722": [
+  "fc9672a14d",
+  "Fighting Together to End the War"
+ ],
+ "723": [
+  "91eeb4cad0",
+  "Fangs of Fenrir"
+ ],
+ "724": [
+  "287cb93a6d",
+  "Assault Operation"
+ ],
+ "725": [
+  "2adb185125",
+  "Mighty Foe, the Red Gunner"
+ ],
+ "726": [
+  "a8d18c1ac3",
+  "The Odessa Front Line"
+ ],
+ "727": [
+  "bd6af2f523",
+  "Retreat from Odessa"
+ ],
+ "728": [
+  "a29e3247f0",
+  "Operation: Capture Jaburo"
+ ],
+ "729": [
+  "a3b33667a2",
+  "The Trojan Horse and the Gundam"
+ ],
+ "730": [
+  "cbda095ce1",
+  "As Long As We Have Fangs"
+ ],
+ "731": [
+  "a396cae957",
+  "VR Mission 01"
+ ],
+ "732": [
+  "5bce0bc35c",
+  "VR Mission 02"
+ ],
+ "733": [
+  "5edfa8bd8e",
+  "VR Mission 03"
+ ],
+ "734": [
+  "0be42f5788",
+  "VR Mission 04"
+ ],
+ "735": [
+  "325eea826c",
+  "VR Mission 05"
+ ],
+ "736": [
+  "7969a4efd8",
+  "VR Mission 06"
+ ],
+ "737": [
+  "61a0949b7e",
+  "VR Mission 07"
+ ],
+ "738": [
+  "f06d323d75",
+  "VR Mission 08"
+ ],
+ "739": [
+  "d62c2eccff",
+  "VR Mission 09"
+ ],
+ "740": [
+  "b59cd7b281",
+  "VR Mission 10"
+ ],
+ "741": [
+  "6b86c49099",
+  "VR Mission 11"
+ ],
+ "742": [
+  "caa9933115",
+  "VR Mission 12"
+ ],
+ "743": [
+  "5b5ef7c2df",
+  "VR Mission 13"
+ ],
+ "744": [
+  "d583726f4c",
+  "VR Mission 14"
+ ],
+ "745": [
+  "56b996bae9",
+  "VR Mission 15"
+ ],
+ "746": [
+  "fa16cf31a8",
+  "VR Mission 16"
+ ],
+ "747": [
+  "0446e76b50",
+  "VR Mission 17"
+ ],
+ "748": [
+  "9b8c61a195",
+  "VR Mission 18"
+ ],
+ "749": [
+  "0a2cd6cdd9",
+  "VR Mission 19"
+ ],
+ "750": [
+  "39b137c727",
+  "VR Mission 20"
+ ],
+ "751": [
+  "3866020c1b",
+  "VR Mission 21"
+ ],
+ "752": [
+  "e4230bbfaa",
+  "VR Mission 22"
+ ],
+ "753": [
+  "bf5064b5c7",
+  "VR Mission 23"
+ ],
+ "754": [
+  "7a5ed63161",
+  "VR Mission 24"
+ ],
+ "755": [
+  "4881a23312",
+  "VR Mission 25"
+ ],
+ "756": [
+  "2fea050b2f",
+  "VR Mission 26"
+ ],
+ "757": [
+  "d7667bc9fb",
+  "VR Mission 27"
+ ],
+ "758": [
+  "d05ed64e88",
+  "VR Mission 28"
+ ],
+ "759": [
+  "216879f9e5",
+  "VR Mission 29"
+ ],
+ "760": [
+  "b6fc60bbd0",
+  "VR Mission 30"
+ ],
+ "761": [
+  "837dc426f9",
+  "VR Mission 31"
+ ],
+ "762": [
+  "94fa149301",
+  "VR Mission 32"
+ ],
+ "763": [
+  "b531d08ad1",
+  "VR Mission 33"
+ ],
+ "764": [
+  "828427a4bd",
+  "VR Mission 34"
+ ],
+ "765": [
+  "6095964b8c",
+  "VR Mission 35"
+ ],
+ "766": [
+  "a91365f60c",
+  "VR Mission 36"
+ ],
+ "767": [
+  "89f120e712",
+  "VR Mission 37"
+ ],
+ "768": [
+  "f365b78888",
+  "VR Mission 38"
+ ],
+ "769": [
+  "6ca14bef11",
+  "VR Mission 39"
+ ],
+ "770": [
+  "3db3fe1462",
+  "VR Mission 40"
+ ],
+ "771": [
+  "c058a3c143",
+  "VR Mission 41"
+ ],
+ "772": [
+  "b46e7b8c44",
+  "VR Mission 42"
+ ],
+ "773": [
+  "2a95e119ff",
+  "VR Mission 43"
+ ],
+ "774": [
+  "bc48083d81",
+  "VR Mission 44"
+ ],
+ "775": [
+  "ffc8d46418",
+  "VR Mission 45"
+ ],
+ "776": [
+  "5e0739ebed",
+  "VR Mission 46"
+ ],
+ "777": [
+  "22ab358580",
+  "VR Mission 47"
+ ],
+ "778": [
+  "74592d1caf",
+  "VR Mission 48"
+ ],
+ "779": [
+  "1bd45aab68",
+  "VR Mission 49"
+ ],
+ "780": [
+  "364df6a9f1",
+  "VR Mission 50"
+ ],
+ "781": [
+  "dee1174af3",
+  "VR Mission 51"
+ ],
+ "782": [
+  "7ca5464368",
+  "VR Mission 52"
+ ],
+ "783": [
+  "e3792a6dde",
+  "VR Mission 53"
+ ],
+ "784": [
+  "01615b21e6",
+  "VR Mission 54"
+ ],
+ "785": [
+  "fe04530d3d",
+  "VR Mission 55"
+ ],
+ "786": [
+  "70882fae95",
+  "VR Mission 56"
+ ],
+ "787": [
+  "2c556d868e",
+  "VR Mission 57"
+ ],
+ "788": [
+  "64e18b8e9b",
+  "VR Mission 58"
+ ],
+ "789": [
+  "041087b12e",
+  "VR Mission 59"
+ ],
+ "790": [
+  "a893a1fc00",
+  "VR Mission 60"
+ ],
+ "791": [
+  "46874587f6",
+  "VR Mission 61"
+ ],
+ "792": [
+  "ee9b01cb46",
+  "VR Mission 62"
+ ],
+ "793": [
+  "e0f7440aca",
+  "VR Mission 63"
+ ],
+ "794": [
+  "81d94e551c",
+  "VR Mission 64"
+ ],
+ "795": [
+  "4444169664",
+  "VR Mission 65"
+ ],
+ "796": [
+  "afcd76546f",
+  "VR Mission 66"
+ ],
+ "797": [
+  "3695edf511",
+  "VR Mission 67"
+ ],
+ "798": [
+  "a932781201",
+  "VR Mission 68"
+ ],
+ "799": [
+  "98c7555494",
+  "VR Mission 69"
+ ],
+ "800": [
+  "7de3249ff3",
+  "VR Mission 70"
+ ],
+ "801": [
+  "d0fb430b3c",
+  "VR Mission 71"
+ ],
+ "802": [
+  "5d70c00cf3",
+  "VR Mission 72"
+ ],
+ "803": [
+  "216165bf31",
+  "VR Mission 73"
+ ],
+ "804": [
+  "d21a03ed6d",
+  "VR Mission 74"
+ ],
+ "805": [
+  "350140156b",
+  "VR Mission 75"
+ ],
+ "806": [
+  "4ccc4b482f",
+  "VR Mission 76"
+ ],
+ "807": [
+  "c27dd9d6a3",
+  "VR Mission 77"
+ ],
+ "808": [
+  "62c591f13e",
+  "VR Mission 78"
+ ],
+ "809": [
+  "b069cac9be",
+  "VR Mission 79"
+ ],
+ "810": [
+  "b4effedff1",
+  "VR Mission 80"
+ ],
+ "811": [
+  "ac019effe3",
+  "VR Mission 81"
+ ],
+ "812": [
+  "9da64de28f",
+  "VR Mission 82"
+ ],
+ "813": [
+  "c37530fba1",
+  "VR Mission 83"
+ ],
+ "814": [
+  "ada40518c6",
+  "VR Mission 84"
+ ],
+ "815": [
+  "ce283d184d",
+  "VR Mission 85"
+ ],
+ "816": [
+  "83fbd1875b",
+  "VR Mission 86"
+ ],
+ "817": [
+  "ff99724aec",
+  "VR Mission 87"
+ ],
+ "818": [
+  "c6a2ab2ee2",
+  "VR Mission 88"
+ ],
+ "819": [
+  "78d7478f05",
+  "VR Mission 89"
+ ],
+ "820": [
+  "cd7b0f0423",
+  "VR Mission 90"
+ ],
+ "821": [
+  "04f0d5778e",
+  "VR Mission 91"
+ ],
+ "822": [
+  "48fd823a55",
+  "VR Mission 92"
+ ],
+ "823": [
+  "a2d546c6bd",
+  "VR Mission 93"
+ ],
+ "824": [
+  "e79f6bc68b",
+  "VR Mission 94"
+ ],
+ "825": [
+  "482f1e4c25",
+  "VR Mission 95"
+ ],
+ "826": [
+  "dc3b66f402",
+  "VR Mission 96"
+ ],
+ "827": [
+  "4d1621eeb7",
+  "VR Mission 97"
+ ],
+ "828": [
+  "7883b924b9",
+  "VR Mission 98"
+ ],
+ "829": [
+  "97e2593319",
+  "VR Mission 99"
+ ],
+ "830": [
+  "585ba3885d",
+  "VR Mission 100"
+ ],
+ "831": [
+  "88eaf31798",
+  "VR Mission 101"
+ ],
+ "832": [
+  "9ec4cf634b",
+  "VR Mission 102"
+ ],
+ "833": [
+  "d147ea3b63",
+  "VR Mission 103"
+ ],
+ "834": [
+  "aead88c3ac",
+  "Tutorial 1 (Ground)"
+ ],
+ "835": [
+  "923db9d238",
+  "Tutorial 2 (Space)"
+ ],
+ "836": [
+  "458d8d4263",
+  "Tutorial 03"
+ ],
+ "837": [
+  "694f084ffd",
+  "Tutorial 04"
+ ],
+ "838": [
+  "ee283b20df",
+  "Tutorial 05"
+ ],
+ "839": [
+  "e00ce8a10d",
+  "Tutorial 06"
+ ],
+ "840": [
+  "d06fc57c81",
+  "Wipe out all enemies"
+ ],
+ "841": [
+  "fe6302e0f7",
+  "All of your units are destroyed"
+ ],
+ "843": [
+  "5beeef6576",
+  "Wipe out all enemy mobile suits"
+ ],
+ "848": [
+  "f2be5908ba",
+  "Lure the enemy in the target area"
+ ],
+ "849": [
+  "3fdc11579e",
+  "Lure the enemy into the target area"
+ ],
+ "850": [
+  "9f96b0c0b8",
+  "Fight for a set amount of time"
+ ],
+ "851": [
+  "c6f95d79e6",
+  "All of your units are destroyed, or all enemies are destroyed"
+ ],
+ "858": [
+  "274f260176",
+  "Wipe out the enemy ground forces"
+ ],
+ "867": [
+  "10a741ef6e",
+  "Fight for a set amount of time, or destroy the target"
+ ],
+ "871": [
+  "751611465d",
+  "All of your units are destroyed, or the defense target is destroyed"
+ ],
+ "872": [
+  "999ec9d1d7",
+  "Move to the target area"
+ ],
+ "898": [
+  "bd3c92c8b1",
+  "Destroy the target"
+ ],
+ "903": [
+  "7372ec32d3",
+  "Destroy the target"
+ ],
+ "911": [
+  "13003e9d3d",
+  "Wipe out all enemies, or fight for a set amount of time"
+ ],
+ "930": [
+  "176c05d713",
+  "Link up with allied forces"
+ ],
+ "935": [
+  "004a0a498b",
+  "Wipe out all enemies, or move to the target area"
+ ],
+ "950": [
+  "9cf79fb46a",
+  "Wipe out the enemy interceptors"
+ ],
+ "951": [
+  "6b631236bc",
+  "Wipe out all enemy ships and machines"
+ ],
+ "954": [
+  "a92b9f88ce",
+  "Wipe out all enemy ships"
+ ],
+ "955": [
+  "72df44cce2",
+  "Reach the escape point"
+ ],
+ "956": [
+  "bf19ea8745",
+  "Your unit is shot down"
+ ],
+ "959": [
+  "3525ca0dd9",
+  "Wipe out all enemy ships and machines except Annerose's machine"
+ ],
+ "961": [
+  "13ebef47eb",
+  "Annerose's or Chloe's machine is shot down, or all of your units are destroyed"
+ ],
+ "963": [
+  "b49a3f9add",
+  "Wipe out the enemy reinforcements"
+ ],
+ "964": [
+  "9ec1e711a4",
+  "Reach the escape point"
+ ],
+ "968": [
+  "897a2f194f",
+  "Wipe out the enemy garrison and secure the Himalaya class"
+ ],
+ "969": [
+  "fd1296d550",
+  "Wipe out the enemy ambush"
+ ],
+ "970": [
+  "58c722a19f",
+  "Wipe out the enemy ambush, including reinforcements"
+ ],
+ "974": [
+  "a00c6bd995",
+  "Wipe out the enemies inside the base"
+ ],
+ "975": [
+  "7f7ecd4eed",
+  "Repel the mysterious unidentified unit"
+ ],
+ "978": [
+  "fd5f499cc0",
+  "Repel the enemy intruders"
+ ],
+ "980": [
+  "45a8d33df1",
+  "The energy plant is completely destroyed, or all of your units are destroyed"
+ ],
+ "982": [
+  "8f7f4f858a",
+  "Find the crashed allied craft and wipe out the enemies in the area"
+ ],
+ "983": [
+  "e9c71dcf2a",
+  "Wipe out the enemies in the area"
+ ],
+ "984": [
+  "a65822bbed",
+  "Destroy all enemies"
+ ],
+ "986": [
+  "109fa850ee",
+  "The allied craft is destroyed\nAll of your units are destroyed"
+ ],
+ "988": [
+  "ffe1968d90",
+  "Wipe out the ground forces in the enemy's forward base"
+ ],
+ "990": [
+  "154a26d890",
+  "Destroy all missile control facilities"
+ ],
+ "991": [
+  "9a8f1480b0",
+  "Destroy all missile control facilities and the Dobday"
+ ],
+ "994": [
+  "67ad103d6b",
+  "Wipe out the enemy ground forces inside the base"
+ ],
+ "995": [
+  "f544d2324e",
+  "Shoot down all enemies"
+ ],
+ "998": [
+  "dc99fa2099",
+  "Repel the enemy forces with two units"
+ ],
+ "1002": [
+  "d7a73e2557",
+  "Wipe out the enemies defending the base"
+ ],
+ "1003": [
+  "eac5015c8b",
+  "Wipe out the remaining enemies"
+ ],
+ "1005": [
+  "4fe29725a0",
+  "The defense target is destroyed, or all of your units are destroyed"
+ ],
+ "1006": [
+  "cccfcb7e55",
+  "Wipe out the hidden enemies"
+ ],
+ "1011": [
+  "eabe211a5d",
+  "The defense target is destroyed, or your unit is shot down"
+ ],
+ "1012": [
+  "507628a603",
+  "Destroy the enemy escorts"
+ ],
+ "1018": [
+  "36f03a8c46",
+  "Wipe out the enemies inside the base"
+ ],
+ "1023": [
+  "fb93233c41",
+  "All of your units are destroyed, or the defense target is destroyed"
+ ],
+ "1025": [
+  "ba7f3c30c3",
+  "All of your units are destroyed, or all enemy mobile suits leave the battlefield"
+ ],
+ "1026": [
+  "0c20d0e151",
+  "Destroy the Gaw"
+ ],
+ "1034": [
+  "03f0ea2405",
+  "Destroy the Ground Type Gelgoog Commander Type"
+ ],
+ "1036": [
+  "30359196e8",
+  "Destroy the Medea Kai"
+ ],
+ "1037": [
+  "a38e0c0dc8",
+  "Wipe out all enemy mobile suits"
+ ],
+ "1040": [
+  "82842091c5",
+  "Destroy the Big Tray"
+ ],
+ "1043": [
+  "5ff59cec09",
+  "All of your units are destroyed, or the defense target is destroyed"
+ ],
+ "1047": [
+  "b61ee39762",
+  "Destroy the Ground Type Gundam"
+ ],
+ "1052": [
+  "64ca4fb77a",
+  "Survive until time runs out"
+ ],
+ "1056": [
+  "8db8dbdcae",
+  "Destroy the Gundam Pixy"
+ ],
+ "1065": [
+  "18efdfde1e",
+  "Destroy the Gaw and wipe out the enemy ground forces"
+ ],
+ "1067": [
+  "56b60c247f",
+  "All of your units are destroyed, or the target leaves the battlefield"
+ ],
+ "1073": [
+  "d8ef250016",
+  "Destroy the target (Adzam Orga)"
+ ],
+ "1093": [
+  "4bf538bed1",
+  "Destroy the power facility"
+ ],
+ "1096": [
+  "e49c0f8cbf",
+  "All of your units are destroyed, or time runs out"
+ ],
+ "1098": [
+  "3e29346bb5",
+  "Destroy all enemies and link up with allied forces"
+ ],
+ "1099": [
+  "bb80ce7a53",
+  "Wipe out all enemies"
+ ],
+ "1101": [
+  "bca5059ed9",
+  "All of your units are destroyed, or all allied units are destroyed"
+ ],
+ "1128": [
+  "c8e0ac3401",
+  "Protect the defense target and wipe out all enemies"
+ ],
+ "1129": [
+  "3953151941",
+  "The defense target is destroyed\nAll of your units are destroyed"
+ ],
+ "1130": [
+  "289dbd5549",
+  "The defense target reaches its destination"
+ ],
+ "1131": [
+  "f725e257ee",
+  "The defense target is destroyed\nAll of your units are destroyed"
+ ],
+ "1141": [
+  "6a935ebc16",
+  "The defense target is destroyed, or all of your units are destroyed"
+ ],
+ "1148": [
+  "d93b5e3455",
+  "Protect the defense target"
+ ],
+ "1152": [
+  "8219b2e144",
+  "Reach the target area"
+ ],
+ "1156": [
+  "556a42dba3",
+  "Destroy the target (Zaku II S Type)"
+ ],
+ "1157": [
+  "589fdb6325",
+  "The target reaches the escape point, or you attack anything other than the target"
+ ],
+ "1172": [
+  "191e5d5e9d",
+  "Destroy 10 or more enemies within the time limit"
+ ],
+ "1173": [
+  "6b4816a1a6",
+  "All of your units are destroyed, or you destroy 9 or fewer enemies within the time limit"
+ ],
+ "1174": [
+  "13d42b7d62",
+  "Protect the allied units until they reach their destination"
+ ],
+ "1176": [
+  "17a994c4ec",
+  "Destroy the target (Guncannon)"
+ ],
+ "1182": [
+  "25d62d603b",
+  "Wipe out all enemies within the time limit"
+ ],
+ "1183": [
+  "c17fd1e3f5",
+  "All of your units are destroyed, or time runs out"
+ ],
+ "1187": [
+  "fab1c79d1e",
+  "All of your units are destroyed, you get too close to the enemy,\nor you engage the enemy"
+ ],
+ "1188": [
+  "0399cea02e",
+  "The defense target reaches the target area"
+ ],
+ "1204": [
+  "f9265a94df",
+  "Keep your team alive"
+ ],
+ "1213": [
+  "685b3fefbd",
+  "The target reaches the escape point, or you attack anything other than the target"
+ ],
+ "1214": [
+  "97861105d0",
+  "Destroy the target, then reach the target area"
+ ],
+ "1246": [
+  "3c68d34d2f",
+  "Destroy the target and have the defense target reach the target area"
+ ],
+ "1262": [
+  "e2683d66f0",
+  "Destroy the target and protect the defense target"
+ ],
+ "1263": [
+  "50c04bc77e",
+  "All of your units are destroyed, the defense target is destroyed, or anything other than the target is destroyed"
+ ],
+ "1270": [
+  "c9f11f81fa",
+  "Destroy the target within the time limit"
+ ],
+ "1298": [
+  "6ce9ea6236",
+  "Destroy the target\nReach the destination"
+ ],
+ "1302": [
+  "c36e20eab1",
+  "Protect the target"
+ ],
+ "1313": [
+  "2902eed601",
+  "The target reaches the escape point, or all of your units are destroyed"
+ ],
+ "1328": [
+  "9849aec37a",
+  "Clear the tutorial"
+ ],
+ "1329": [
+  "c5ef8dd6f9",
+  "All of your units are destroyed, or time runs out"
+ ],
+ "1333": [
+  "20ad8896dd",
+  "Resume Game"
+ ],
+ "1334": [
+  "8d70c0d7f2",
+  "Retry"
+ ],
+ "1335": [
+  "17f5769be0",
+  "Quit Game"
+ ],
+ "1336": [
+  "7080c96037",
+  "Change Options"
+ ],
+ "1337": [
+  "4ca85b47be",
+  "Resume the mission."
+ ],
+ "1338": [
+  "e13108820f",
+  "Restart the mission from the beginning."
+ ],
+ "1339": [
+  "10e122ec68",
+  "Quit the mission and return to Mission Select."
+ ],
+ "1340": [
+  "0830072429",
+  "Change various game settings."
+ ],
+ "1341": [
+  "e62f2a55a1",
+  "Mission Clear:"
+ ],
+ "1342": [
+  "034468f40c",
+  "Mission Failed:"
+ ],
+ "1343": [
+  "acc471c4e7",
+  "Mission Time"
+ ],
+ "1344": [
+  "5ecc4aea44",
+  "Do you want to retry?"
+ ],
+ "1345": [
+  "d4631f7718",
+  "Do you want to quit the game?"
+ ],
+ "1347": [
+  "81964aaef4",
+  "Base Score"
+ ],
+ "1350": [
+  "607c1ad0de",
+  "Kill Score"
+ ],
+ "1355": [
+  "66f886b7b1",
+  "Battle Bonus"
+ ],
+ "1359": [
+  "a23ae6892a",
+  "Time Bonus"
+ ],
+ "1362": [
+  "f06f6ae580",
+  "A new unit is now available in VR Missions."
+ ],
+ "1363": [
+  "a5a2513405",
+  "Proceed to the next mission?"
+ ],
+ "1364": [
+  "bd8ab43fc5",
+  "There is not enough free space on the system storage.\n\nDo you want to delete existing save data to free up space on the system storage?"
+ ],
+ "1365": [
+  "6368a76943",
+  "This is not your save data."
+ ],
+ "1366": [
+  "99ca4ffe1a",
+  "You have loaded save data that is not yours. From now on, you will not be able to save.\n\nPlease note that you can continue the game, but you cannot save your progress."
+ ],
+ "1367": [
+  "2ba5eabecf",
+  "You cannot save because you have loaded save data that is not yours."
+ ],
+ "1368": [
+  "55a5d31553",
+  "Save data will be created.\nIs this OK?\n\n(You cannot start the game without creating save data.)"
+ ],
+ "1369": [
+  "aca3b19d49",
+  "Saving data."
+ ],
+ "1370": [
+  "201e05d41c",
+  "Save data has been created."
+ ],
+ "1371": [
+  "89106f440a",
+  "Failed to save the data.\n\nDo you want to exit without saving?"
+ ],
+ "1372": [
+  "9a2acf53c2",
+  "Unable to load the save data.\n\nThis is not your save data."
+ ],
+ "1373": [
+  "fb72eb272b",
+  "Unable to save the data.\n\nThis is not your save data."
+ ],
+ "1374": [
+  "70e9b0c345",
+  "Loading save data."
+ ],
+ "1375": [
+  "0e03ed0ceb",
+  "Failed to load the save data."
+ ],
+ "1376": [
+  "c2e6dbd076",
+  "This save data cannot be used.\nPlease delete it."
+ ],
+ "1378": [
+  "1f537ac9b2",
+  "Save data for \"MOBILE SUIT GUNDAM SIDE STORIES.\""
+ ]
+}

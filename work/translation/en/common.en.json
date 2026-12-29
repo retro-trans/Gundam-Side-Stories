@@ -1,0 +1,2674 @@
+{
+ "0": [
+  "dcd61f0cb2",
+  "Roger."
+ ],
+ "1": [
+  "0796fcda7f",
+  "Roger!"
+ ],
+ "3": [
+  "f377fe51bd",
+  "R-roger."
+ ],
+ "4": [
+  "3d3f8a92aa",
+  "R-roger..."
+ ],
+ "10": [
+  "a32b9d75c4",
+  "Message from Operations Command!"
+ ],
+ "11": [
+  "b93e4159fd",
+  "Message from Fleet Command!"
+ ],
+ "12": [
+  "8e167c2c49",
+  "Message from the flagship!"
+ ],
+ "20": [
+  "401f4ff0a5",
+  "We've reached the point. Launch one by one."
+ ],
+ "21": [
+  "4e8a96dbb2",
+  "Launch. Everyone, be careful..."
+ ],
+ "22": [
+  "b45eb253a5",
+  "Beginning the operation."
+ ],
+ "23": [
+  "6ee2cc3931",
+  "We've reached the operation airspace."
+ ],
+ "24": [
+  "e8db411929",
+  "Mobile suit locks released, begin the drop!"
+ ],
+ "33": [
+  "2c01ffd352",
+  "Enemy forces are approaching."
+ ],
+ "34": [
+  "ccfb9e4ca6",
+  "Enemy forces are approaching fast!"
+ ],
+ "35": [
+  "03f78ffa0c",
+  "Enemy forces approaching! It's a large group!"
+ ],
+ "36": [
+  "e860b213db",
+  "Enemy forces are deployed on our route!"
+ ],
+ "37": [
+  "f85b7b4347",
+  "Enemy mobile suits launching! They're deploying!"
+ ],
+ "40": [
+  "c36ca31fd1",
+  "Unidentified object approaching! Stay alert!"
+ ],
+ "41": [
+  "43caea1ebe",
+  "Enemy sighted!"
+ ],
+ "42": [
+  "2fc10acde6",
+  "Enemy MS unit has appeared!"
+ ],
+ "43": [
+  "8b83b7c793",
+  "E-enemy unit sighted!"
+ ],
+ "44": [
+  "b9a0e58d1d",
+  "Enemy MS unit has appeared!"
+ ],
+ "45": [
+  "55b297d2ce",
+  "The enemy has us surrounded!"
+ ],
+ "50": [
+  "8e232a1ae1",
+  "That's the target."
+ ],
+ "51": [
+  "0182773c28",
+  "That's the target!"
+ ],
+ "52": [
+  "531676a8f9",
+  "Th-that's the target!"
+ ],
+ "53": [
+  "fafc2f9370",
+  "That's not the target."
+ ],
+ "54": [
+  "f4da4eff2b",
+  "That's not the target!"
+ ],
+ "55": [
+  "31b0b8dde7",
+  "It's not the target!? What's going on!?"
+ ],
+ "60": [
+  "a12f249ce6",
+  "It's a transport!"
+ ],
+ "61": [
+  "15a08ccc6b",
+  "It's a large transport!"
+ ],
+ "62": [
+  "c97352ee53",
+  "Large ship sighted!"
+ ],
+ "63": [
+  "304d283989",
+  "Multiple large ships sighted!"
+ ],
+ "70": [
+  "bac7ba4c18",
+  "New enemy forces approaching."
+ ],
+ "71": [
+  "231c491499",
+  "Enemy strength is increasing!"
+ ],
+ "72": [
+  "804083fac7",
+  "An enemy detachment!"
+ ],
+ "73": [
+  "342ec9642c",
+  "Enemy strength is increasing further!"
+ ],
+ "74": [
+  "850499083b",
+  "More signals!? Even more enemies are coming!"
+ ],
+ "80": [
+  "af1b97acb3",
+  "Setting it as an attack target."
+ ],
+ "81": [
+  "daa0ecd438",
+  "Attack target sighted!"
+ ],
+ "82": [
+  "9ee1279643",
+  "The attack target is approaching."
+ ],
+ "83": [
+  "2513ce4c3f",
+  "Please make destroying the target your top priority!"
+ ],
+ "84": [
+  "0557315479",
+  "The target has left the operation area!"
+ ],
+ "85": [
+  "c1508412b4",
+  "The target is still intact."
+ ],
+ "86": [
+  "81966da66c",
+  "The target is still intact!"
+ ],
+ "87": [
+  "9802f96698",
+  "The target is... intact!"
+ ],
+ "88": [
+  "32146a1818",
+  "The target is taking off!"
+ ],
+ "89": [
+  "ad6310017b",
+  "The target has entered the area!"
+ ],
+ "90": [
+  "334b9b07ce",
+  "Please continue attacking the target."
+ ],
+ "91": [
+  "868cbd435f",
+  "The target is definitely taking damage."
+ ],
+ "92": [
+  "ed22b1cd7b",
+  "The target is almost destroyed. Just a little more. Hang in there!"
+ ],
+ "93": [
+  "34b7ec3087",
+  "Please destroy the remaining attack targets, too."
+ ],
+ "94": [
+  "6aad1a0848",
+  "All targets confirmed destroyed!"
+ ],
+ "96": [
+  "f060ade949",
+  "The required number of attack targets has been destroyed."
+ ],
+ "97": [
+  "c61c313e00",
+  "Target confirmed destroyed!"
+ ],
+ "100": [
+  "c589218576",
+  "Setting it as a defense target."
+ ],
+ "101": [
+  "a830c6c697",
+  "Defense target sighted!"
+ ],
+ "102": [
+  "862d0ea2a7",
+  "Enemies are approaching the defense target! Please intercept them!"
+ ],
+ "103": [
+  "e3ca8a8e12",
+  "The defense target is under attack!"
+ ],
+ "104": [
+  "915b460d62",
+  "Attacks are concentrating on the defense target!"
+ ],
+ "105": [
+  "2fbe8fb30a",
+  "The defense target can't take any more!"
+ ],
+ "106": [
+  "30f008f576",
+  "The defense target has taken heavy damage! At this rate..."
+ ],
+ "107": [
+  "ddd2b93ec2",
+  "The defense target... has been destroyed...!"
+ ],
+ "108": [
+  "d8854b4882",
+  "The defense target has started to charge into the area."
+ ],
+ "109": [
+  "327b644b22",
+  "The defense target has broken through! We did it!"
+ ],
+ "110": [
+  "7fe8961c9c",
+  "There's still time! Defend it somehow!"
+ ],
+ "111": [
+  "31c9bb38ea",
+  "The damage is spreading. At this rate...!"
+ ],
+ "112": [
+  "8d906cef97",
+  "The defense target... has been wiped out..."
+ ],
+ "120": [
+  "f0eebc4040",
+  "Enemy destroyed! Nicely done."
+ ],
+ "121": [
+  "a883c0c4ea",
+  "Enemies wiped out! We did it!"
+ ],
+ "122": [
+  "2d4a64bb98",
+  "Mission complete!"
+ ],
+ "123": [
+  "17c7ff0eca",
+  "Good work... We did it."
+ ],
+ "124": [
+  "7e3fe678e0",
+  "No signals in the vicinity. Enemies confirmed wiped out."
+ ],
+ "125": [
+  "be14b3a3e0",
+  "All enemies in this area have been eliminated. Good work."
+ ],
+ "130": [
+  "2ebe30d60c",
+  "Hurry to the retreat point!"
+ ],
+ "131": [
+  "6d1228d155",
+  "Your machine's condition is critical! Be careful!"
+ ],
+ "132": [
+  "4a1692230c",
+  "Enemy bombers approaching!"
+ ],
+ "133": [
+  "7bdbea90b0",
+  "The enemy has started bombarding us! Get out of the bombing area!"
+ ],
+ "134": [
+  "50ec70dcb3",
+  "Enemy air unit approaching! They're on a bombing run! Take cover! Take cover!"
+ ],
+ "140": [
+  "8250df7c17",
+  "Please check this."
+ ],
+ "141": [
+  "64a1d729ef",
+  "Please check your machine's condition."
+ ],
+ "142": [
+  "1a0e5b566c",
+  "Please review the mission."
+ ],
+ "143": [
+  "4c9ad017dc",
+  "Moving out."
+ ],
+ "145": [
+  "bec6d85223",
+  "Roger that."
+ ],
+ "146": [
+  "62871bf3c4",
+  "Roger, roger."
+ ],
+ "154": [
+  "f4aae9cd0a",
+  "Message from Command."
+ ],
+ "155": [
+  "5e98750f1b",
+  "Message from Command, coming iiin."
+ ],
+ "156": [
+  "da257237b9",
+  "Message from the flagship."
+ ],
+ "164": [
+  "f4dce6dd5e",
+  "Okay, okay, people, we've reached the point. Get moving!"
+ ],
+ "165": [
+  "14071e776e",
+  "Go on, off you go. Let's get this over with."
+ ],
+ "166": [
+  "14320cfd36",
+  "All right, begin the operation!"
+ ],
+ "167": [
+  "e784467508",
+  "This is the operation area."
+ ],
+ "168": [
+  "391392f021",
+  "MS locks released. Dive, dive, dive!"
+ ],
+ "177": [
+  "8f16ea3045",
+  "Enemy forces approaching."
+ ],
+ "178": [
+  "cc3084cc60",
+  "Hmm, reinforcements. They're approaching. Stay on high alert."
+ ],
+ "179": [
+  "06f02904ca",
+  "Uh-oh. A tour group has just arrived. Show them around, will you?"
+ ],
+ "180": [
+  "cf758d0705",
+  "Oh dear, the enemy's waiting for us. Stay alert."
+ ],
+ "181": [
+  "3c86d69ae2",
+  "Aww, enemy mobile suits are coming out. They're deploying."
+ ],
+ "184": [
+  "93515462a7",
+  "Hm? There's something unidentified out there."
+ ],
+ "185": [
+  "c6e665360a",
+  "Enemy machine sighted!"
+ ],
+ "186": [
+  "c26e0853f1",
+  "An enemy MS unit is out there! Watch out."
+ ],
+ "187": [
+  "2747de3226",
+  "Huh? Enemy unit sighted! What are they doing here!?"
+ ],
+ "188": [
+  "2e7f651030",
+  "Enemy MS unit has appeared!"
+ ],
+ "189": [
+  "17230ad684",
+  "Hey! The enemy has you surrounded!"
+ ],
+ "194": [
+  "f85326f7f4",
+  "That's the target."
+ ],
+ "195": [
+  "aa1eb58028",
+  "Okay, there's your target!"
+ ],
+ "196": [
+  "f39d826848",
+  "Huh? That's the target."
+ ],
+ "197": [
+  "e5a98fe7d0",
+  "That's not the target."
+ ],
+ "198": [
+  "8d44250943",
+  "That's not the target. Wrong an-swer."
+ ],
+ "199": [
+  "e124483b70",
+  "Huh? It's not the target!? Why not!?"
+ ],
+ "204": [
+  "79c88e510e",
+  "It's a transport!"
+ ],
+ "205": [
+  "9fae270e2b",
+  "It's a transport, a big one."
+ ],
+ "206": [
+  "4027510bb8",
+  "It's a large land battleship!"
+ ],
+ "207": [
+  "43c64c3870",
+  "Multiple large ships!"
+ ],
+ "214": [
+  "e31a92fec3",
+  "Ahh, new enemy forces approaching."
+ ],
+ "215": [
+  "014365daa3",
+  "More reinforcements, you know?"
+ ],
+ "216": [
+  "b73c7898f2",
+  "We're so popular. Another party of guests."
+ ],
+ "217": [
+  "08d9cd2863",
+  "Hey, more reinforcements! Isn't that a few too many?"
+ ],
+ "218": [
+  "9d8acd8ebc",
+  "Uh-oh! More reinforcements! What do we do?"
+ ],
+ "224": [
+  "782647aac1",
+  "Setting it as an attack target."
+ ],
+ "225": [
+  "d49719d8b2",
+  "Attack target sighted. It's all yours."
+ ],
+ "226": [
+  "a240f5b932",
+  "The attack target is approaching."
+ ],
+ "227": [
+  "3e459493ae",
+  "Destroying the target is your top priority, people!"
+ ],
+ "228": [
+  "8d7a17a964",
+  "Ah! The target has left the operation area!"
+ ],
+ "229": [
+  "7c317b6d3e",
+  "The target is still intact."
+ ],
+ "230": [
+  "d92160230b",
+  "The target's still alive and kicking! Get it together!"
+ ],
+ "231": [
+  "b48b408dd5",
+  "Oh, come on, the target's intact! Get it done already!"
+ ],
+ "232": [
+  "42478cff1d",
+  "The target is taking off!"
+ ],
+ "233": [
+  "f91a8f98f7",
+  "The target has entered the area!"
+ ],
+ "234": [
+  "c12b53e5ff",
+  "Keep attacking the target."
+ ],
+ "235": [
+  "6abb151955",
+  "The damage is... yeah, I think it's working."
+ ],
+ "236": [
+  "e74418217b",
+  "See, you've nearly got it! Hurry up and finish it!"
+ ],
+ "237": [
+  "4eed7ab246",
+  "Take care of the remaining attack targets, too, okay?"
+ ],
+ "238": [
+  "b4476b8344",
+  "Woo! All targets confirmed destroyed!"
+ ],
+ "239": [
+  "a36eaec491",
+  "Looks like you got all the targets."
+ ],
+ "240": [
+  "2b14ea687a",
+  "The required number has been destroyed."
+ ],
+ "241": [
+  "5cadf499eb",
+  "All right, target confirmed destroyed! You did it!"
+ ],
+ "242": [
+  "abc9dfa53e",
+  "Target confirmed destroyed."
+ ],
+ "244": [
+  "79a200c25b",
+  "Setting it as a defense target."
+ ],
+ "245": [
+  "5129d0e12f",
+  "Defense target sighted."
+ ],
+ "246": [
+  "4659fe0f93",
+  "Enemies are getting close to the defense target. Are you watching?"
+ ],
+ "247": [
+  "7d898a754e",
+  "Oh my, the defense target's getting hit. Look after it!"
+ ],
+ "248": [
+  "0833e53cb4",
+  "Attacks are concentrating on the defense target! Snap out of it!"
+ ],
+ "249": [
+  "bc14b97d42",
+  "Hey, the defense target can't take any more of this!"
+ ],
+ "250": [
+  "27cd5312b7",
+  "The defense target has taken heavy damage! Do something!"
+ ],
+ "251": [
+  "ea1ed79c90",
+  "Hey, what are you people doing!? You failed to defend it."
+ ],
+ "252": [
+  "a04e9ec5ec",
+  "The defense target has started to charge into the area!"
+ ],
+ "253": [
+  "518046dbd5",
+  "The defense target has broken through! You did it!"
+ ],
+ "254": [
+  "c3f1a9a9df",
+  "There's still time, so defend it somehow, okay!?"
+ ],
+ "255": [
+  "bf47ff7710",
+  "The damage is spreading. You're letting them do as they please."
+ ],
+ "256": [
+  "f7943114de",
+  "Haaah. The defense target's been wiped out!"
+ ],
+ "264": [
+  "d72bbac948",
+  "Enemy machine shot down!"
+ ],
+ "265": [
+  "bfb568e145",
+  "Good work!"
+ ],
+ "266": [
+  "177fc666f7",
+  "Phew. No signals in the vicinity! The enemy's wiped out!"
+ ],
+ "267": [
+  "84d67c88ad",
+  "Mission complete."
+ ],
+ "268": [
+  "34dd1e276a",
+  "Enemies confirmed wiped out! Not bad at all!"
+ ],
+ "269": [
+  "80558e7580",
+  "Looks like you've eliminated all the enemies in this area. Good work."
+ ],
+ "275": [
+  "a8acd0a60c",
+  "Um, I don't think your machine can take any more."
+ ],
+ "276": [
+  "4833356e45",
+  "Hm!? Enemy bombers approaching!"
+ ],
+ "277": [
+  "35d7c44905",
+  "The enemy's started bombarding us! Get out of the bombing area!"
+ ],
+ "278": [
+  "8c1b7f69e5",
+  "Enemy air unit approaching! They're on a bombing approach! Take cover!!"
+ ],
+ "284": [
+  "3c631cfd9d",
+  "Check this for me."
+ ],
+ "285": [
+  "43d0ee7700",
+  "Check your machine's condition, all right? It's your life that's at stake, you know?"
+ ],
+ "286": [
+  "710436bcaf",
+  "Review the mission details, please."
+ ],
+ "287": [
+  "7277b0f707",
+  "Move out!"
+ ],
+ "288": [
+  "2fa8bf21c9",
+  "Roger that."
+ ],
+ "289": [
+  "6a2c679405",
+  "A Squad!"
+ ],
+ "290": [
+  "01feb5bc45",
+  "B Squad!"
+ ],
+ "291": [
+  "1b860a3f0f",
+  "F Squad!"
+ ],
+ "292": [
+  "4d173040d4",
+  "G Squad!"
+ ],
+ "298": [
+  "6023257737",
+  "Message from Operations Command!"
+ ],
+ "299": [
+  "29eb85ea8a",
+  "Message from Fleet Command!"
+ ],
+ "308": [
+  "ffe407fdfa",
+  "We've reached the point. Launch one by one."
+ ],
+ "309": [
+  "d97351b1f1",
+  "All units, launch. Don't fall behind!"
+ ],
+ "310": [
+  "be08785d23",
+  "Begin the operation!"
+ ],
+ "311": [
+  "a97906a432",
+  "We've reached the operation area."
+ ],
+ "312": [
+  "767fea38f9",
+  "Mobile suit locks released. Go! Go! Go!"
+ ],
+ "321": [
+  "03e9e918df",
+  "Enemy forces approaching! Stay alert!"
+ ],
+ "322": [
+  "5a81609b7b",
+  "Enemy forces approaching fast! Brace yourselves!"
+ ],
+ "323": [
+  "159e855936",
+  "A large enemy force is approaching! Be careful!"
+ ],
+ "324": [
+  "0ea84a6a21",
+  "Enemy forces are deployed on our route! Prepare for battle!"
+ ],
+ "325": [
+  "8e0261c384",
+  "The enemy has launched mobile suits, and they're deploying! Here they come!"
+ ],
+ "328": [
+  "b1a73901e7",
+  "Unidentified machine sighted!"
+ ],
+ "329": [
+  "7d0f284c72",
+  "Enemy machine sighted!"
+ ],
+ "330": [
+  "3def53667f",
+  "Enemy MS unit has appeared!"
+ ],
+ "331": [
+  "f0b6827d7f",
+  "It's an enemy ambush! Be careful!"
+ ],
+ "333": [
+  "92fc7b1fb4",
+  "The enemy has us surrounded! All units, stay together!"
+ ],
+ "338": [
+  "6bfebbe680",
+  "That's the target."
+ ],
+ "339": [
+  "bf082ad483",
+  "That's the target!"
+ ],
+ "340": [
+  "ac971fa1ff",
+  "Mm! This one's the target!"
+ ],
+ "341": [
+  "b0a88f5ddb",
+  "That's not the target."
+ ],
+ "342": [
+  "f275a15b95",
+  "That's not the target!"
+ ],
+ "343": [
+  "981881fbbf",
+  "What!? It's not the target!?"
+ ],
+ "348": [
+  "2d14d18303",
+  "It's a transport!"
+ ],
+ "349": [
+  "8cc3d79a50",
+  "It's a large transport!"
+ ],
+ "350": [
+  "ec9b26face",
+  "It's a land battleship!"
+ ],
+ "358": [
+  "c12386638a",
+  "New enemy forces are approaching."
+ ],
+ "359": [
+  "e415120807",
+  "Enemy strength is increasing! Brace yourselves!"
+ ],
+ "360": [
+  "f933eba39d",
+  "Enemy detachment sighted! Is everyone ready!?"
+ ],
+ "361": [
+  "333c108cfa",
+  "Enemy strength is increasing further! We can't hold out like this!"
+ ],
+ "362": [
+  "206d270b37",
+  "The enemy's still coming! This is bad..."
+ ],
+ "368": [
+  "25166d9df5",
+  "I'm setting it as an attack target."
+ ],
+ "369": [
+  "50610b68a7",
+  "Attack target sighted!"
+ ],
+ "370": [
+  "d6ec51b0cc",
+  "The attack target is approaching!"
+ ],
+ "371": [
+  "8b4cca3d7b",
+  "Make destroying the target your top priority!"
+ ],
+ "377": [
+  "b16178c2f1",
+  "The target has entered the area!"
+ ],
+ "378": [
+  "4386040933",
+  "Attack! Continue the attack!"
+ ],
+ "379": [
+  "87da2c0108",
+  "Hit it harder! The attack's working!"
+ ],
+ "380": [
+  "85483ca6a4",
+  "All right! Finish it off!"
+ ],
+ "381": [
+  "de88c844b9",
+  "Destroy the remaining attack targets, too."
+ ],
+ "382": [
+  "606cfb8581",
+  "All targets confirmed destroyed. Well done!"
+ ],
+ "384": [
+  "bfdbd8e744",
+  "All right, the required number has been destroyed!"
+ ],
+ "385": [
+  "29218322ba",
+  "Target confirmed destroyed! Good!"
+ ],
+ "388": [
+  "766f089a22",
+  "Setting it as a defense target."
+ ],
+ "389": [
+  "1679eaa499",
+  "Defense target sighted."
+ ],
+ "390": [
+  "8d151a0dc1",
+  "Enemies approaching the defense target! Intercept them!"
+ ],
+ "391": [
+  "a54c8f0bda",
+  "The defense target is under attack!"
+ ],
+ "393": [
+  "5513c03e8b",
+  "The defense target can't take any more!"
+ ],
+ "395": [
+  "d2cdc62461",
+  "The defense target has been destroyed...! Dammit!"
+ ],
+ "397": [
+  "26772c82b3",
+  "The defense target has broken through! Well done!"
+ ],
+ "398": [
+  "d5a9170f2b",
+  "There's still time! Defend it somehow!"
+ ],
+ "399": [
+  "afed91dbcc",
+  "The damage is spreading! We can't go on like this!"
+ ],
+ "400": [
+  "528b5b78c0",
+  "The defense target... has been wiped out."
+ ],
+ "408": [
+  "965b5c444b",
+  "Enemy machine shot down!"
+ ],
+ "409": [
+  "3da6d8f30d",
+  "Well done, all of you."
+ ],
+ "410": [
+  "1811d38d1a",
+  "No signals in the vicinity. The enemy has been wiped out."
+ ],
+ "411": [
+  "b7cd87e5c9",
+  "Mission complete."
+ ],
+ "412": [
+  "d147a46530",
+  "Enemies confirmed wiped out! We did it."
+ ],
+ "418": [
+  "6195529582",
+  "Hurry to the retreat point!"
+ ],
+ "419": [
+  "877aa98433",
+  "Your machine is in an extremely dangerous state!"
+ ],
+ "421": [
+  "db2f192f8e",
+  "The enemy has started bombarding us! Get out of the bombing area!"
+ ],
+ "422": [
+  "d7d7ce6876",
+  "Enemy air unit approaching! It's a bombing run! Take cover! Take cover! Take cover!"
+ ],
+ "428": [
+  "19a18659b4",
+  "Check this."
+ ],
+ "429": [
+  "6488e83d2f",
+  "Check your machine's condition."
+ ],
+ "430": [
+  "033462ca3c",
+  "Review the mission details."
+ ],
+ "431": [
+  "f60148b982",
+  "Very well. All units, move out!"
+ ],
+ "432": [
+  "e3168b8883",
+  "Roger that."
+ ],
+ "442": [
+  "be11a3ef1d",
+  "New orders, huh?"
+ ],
+ "452": [
+  "9511e50f67",
+  "We've reached the point. Let's go, then."
+ ],
+ "453": [
+  "51a0add799",
+  "We're moving out. Don't go dying too easily, guys."
+ ],
+ "465": [
+  "5ab9f6c9ca",
+  "So enemy forces are approaching."
+ ],
+ "466": [
+  "4133b5b208",
+  "Enemy forces approaching fast."
+ ],
+ "467": [
+  "a088fdcb1b",
+  "Enemy forces approaching... It's a big group."
+ ],
+ "472": [
+  "da19848462",
+  "An unidentified machine?"
+ ],
+ "473": [
+  "e16e4d692e",
+  "Enemy machine sighted."
+ ],
+ "474": [
+  "2be3897830",
+  "Enemy MS unit! There they are!"
+ ],
+ "477": [
+  "bfaaace514",
+  "Tch! They've surrounded us!"
+ ],
+ "482": [
+  "8ae2cecb63",
+  "That's the target..."
+ ],
+ "485": [
+  "3a25bf890c",
+  "That's not the target."
+ ],
+ "492": [
+  "cfeb490028",
+  "It's a transport."
+ ],
+ "493": [
+  "447db7a55e",
+  "It's a large transport!"
+ ],
+ "494": [
+  "5d926c6aa2",
+  "Large ship sighted! Is it a battleship!?"
+ ],
+ "495": [
+  "132e24c1fb",
+  "Multiple large ships! Here they come!"
+ ],
+ "502": [
+  "ae1d870e25",
+  "So their reinforcements are here..."
+ ],
+ "503": [
+  "5239149cfb",
+  "Reinforcements on top of reinforcements, huh...?"
+ ],
+ "504": [
+  "7f3c8c5d8e",
+  "Tch! A detachment!"
+ ],
+ "505": [
+  "6986baa5f7",
+  "Enemy strength is increasing! They're being awfully generous, aren't they?"
+ ],
+ "506": [
+  "b39d35c1a9",
+  "Tch, there are even more of them!?"
+ ],
+ "513": [
+  "362c45e68f",
+  "Attack target sighted. That's the one, huh...?"
+ ],
+ "514": [
+  "901042bc00",
+  "The attack target is approaching. Come on."
+ ],
+ "515": [
+  "3c96577d0e",
+  "Destroying the target comes first here!"
+ ],
+ "516": [
+  "8f92e6da23",
+  "Dammit, it's left the operation area!"
+ ],
+ "520": [
+  "ce29f8800f",
+  "The target's taking off! Son of a bitch!"
+ ],
+ "521": [
+  "a222b9b176",
+  "The target has entered the area! Let's go!"
+ ],
+ "523": [
+  "5864b6ea2a",
+  "All right, it's working!"
+ ],
+ "524": [
+  "27b1ead1a0",
+  "Just a little more!"
+ ],
+ "526": [
+  "cced0cc044",
+  "All targets destroyed."
+ ],
+ "528": [
+  "0972b62b0c",
+  "We've cleaned up quite a few. That ought to do it."
+ ],
+ "529": [
+  "92811056b2",
+  "Target destroyed."
+ ],
+ "532": [
+  "52d485b8a6",
+  "Setting it as a defense target. We've got to protect that thing?"
+ ],
+ "535": [
+  "46215ae85c",
+  "Dammit, they got it!"
+ ],
+ "537": [
+  "ef020cf393",
+  "It can't hold out any longer!"
+ ],
+ "540": [
+  "18ea546c1e",
+  "All right, it's started its charge."
+ ],
+ "541": [
+  "862bcc22d7",
+  "It broke through! All right."
+ ],
+ "552": [
+  "fe8e3fff64",
+  "Enemy machine shot down."
+ ],
+ "555": [
+  "1f028c6571",
+  "Mission complete, huh...?"
+ ],
+ "557": [
+  "74ee586bc8",
+  "That's all the enemies around here."
+ ],
+ "562": [
+  "826053122f",
+  "Dammit! To the retreat point!"
+ ],
+ "564": [
+  "1a8a48aae0",
+  "What!? Bombers!?"
+ ],
+ "566": [
+  "ef0642423a",
+  "They've started bombing! We've got to take cover!!"
+ ],
+ "572": [
+  "4143813440",
+  "Check this, will you?"
+ ],
+ "573": [
+  "afdeba35a0",
+  "Better check on my machine, too."
+ ],
+ "574": [
+  "1361e5a873",
+  "Time to check the operation details."
+ ],
+ "575": [
+  "a4f2a0a5fb",
+  "Let's go, then."
+ ],
+ "586": [
+  "09fba67166",
+  "It's a transmission from Operations Command."
+ ],
+ "587": [
+  "44512892f9",
+  "Message from Fleet Command."
+ ],
+ "588": [
+  "8d44ace62c",
+  "Message from the flagship."
+ ],
+ "596": [
+  "ee82f91788",
+  "We've reached the point. Launch one by one."
+ ],
+ "597": [
+  "3bb6a8786c",
+  "Launch. Don't die..."
+ ],
+ "598": [
+  "5fc71ea90d",
+  "We will now begin the operation!"
+ ],
+ "599": [
+  "8a392b7772",
+  "We've reached the operation airspace."
+ ],
+ "600": [
+  "279e936b32",
+  "Mobile suit locks released, begin the drop."
+ ],
+ "609": [
+  "adeea83807",
+  "Enemy forces sighted."
+ ],
+ "611": [
+  "e77d3d5d7e",
+  "Enemy forces approaching! It's a large group, be careful."
+ ],
+ "612": [
+  "5de987d10b",
+  "Enemy forces are deployed on our route."
+ ],
+ "613": [
+  "dec597c972",
+  "The enemy has launched mobile suits. They're deploying."
+ ],
+ "616": [
+  "6d23c50005",
+  "Unidentified machine sighted."
+ ],
+ "617": [
+  "c827ffbbe6",
+  "Enemy machine sighted."
+ ],
+ "618": [
+  "4dfbae5783",
+  "I've spotted an enemy MS unit."
+ ],
+ "619": [
+  "a9959b42d9",
+  "Enemy forces sighted. A surprise attack!?"
+ ],
+ "620": [
+  "ab9522d72d",
+  "An enemy MS unit has appeared."
+ ],
+ "621": [
+  "3c27fa9418",
+  "The enemy has us surrounded."
+ ],
+ "626": [
+  "6978af3280",
+  "That's the target. Get it!"
+ ],
+ "627": [
+  "e476ad9a57",
+  "That's the target."
+ ],
+ "628": [
+  "1d98310a3f",
+  "Th-that's the target!? Deal with it!"
+ ],
+ "629": [
+  "d7ee05855e",
+  "That's not the target."
+ ],
+ "630": [
+  "bbecc5d4e9",
+  "Dammit, that's not the target!"
+ ],
+ "631": [
+  "c50a08a54d",
+  "What, it's not the target!?"
+ ],
+ "636": [
+  "9da38f8f39",
+  "Transport sighted."
+ ],
+ "637": [
+  "f4606f0584",
+  "Large transport sighted."
+ ],
+ "638": [
+  "3e28a27a96",
+  "I've sighted a large ship."
+ ],
+ "639": [
+  "d38b5fb7ce",
+  "Multiple large ships sighted. Stay alert!"
+ ],
+ "647": [
+  "83abd5ff54",
+  "Enemy strength is increasing! Reinforcements!?"
+ ],
+ "648": [
+  "de02077c7d",
+  "Enemy detachment sighted."
+ ],
+ "650": [
+  "d69cff00cf",
+  "Dammit, there are still more enemies coming!"
+ ],
+ "656": [
+  "6bba54cd65",
+  "I'm setting it as an attack target."
+ ],
+ "657": [
+  "f209f7a7cc",
+  "Attack target sighted."
+ ],
+ "658": [
+  "50e38753bb",
+  "The attack target is approaching."
+ ],
+ "659": [
+  "8272d3451d",
+  "Make destroying the target your top priority."
+ ],
+ "660": [
+  "d10d7cda09",
+  "The target has left the operation area!"
+ ],
+ "661": [
+  "4d06ba7ee0",
+  "The target is intact."
+ ],
+ "662": [
+  "058eb32a7d",
+  "The target is still intact."
+ ],
+ "663": [
+  "9729e691fa",
+  "The target is still intact... Concentrate."
+ ],
+ "664": [
+  "6d57de1996",
+  "The target has taken off."
+ ],
+ "665": [
+  "1eee91b6e0",
+  "The target has entered the area."
+ ],
+ "666": [
+  "3c34d7f157",
+  "Continue attacking the target."
+ ],
+ "667": [
+  "b76657568f",
+  "The attack on the target is working."
+ ],
+ "668": [
+  "03666498ed",
+  "The target is almost destroyed. Don't let your guard down until the end!"
+ ],
+ "669": [
+  "de99981299",
+  "Destroy the remaining attack targets, too."
+ ],
+ "670": [
+  "4707a829fd",
+  "All targets confirmed destroyed!"
+ ],
+ "671": [
+  "39963186b1",
+  "All targets confirmed destroyed!"
+ ],
+ "673": [
+  "359f252892",
+  "Target confirmed destroyed. Well done!"
+ ],
+ "674": [
+  "f0ae69f57d",
+  "Target destroyed!"
+ ],
+ "676": [
+  "a9fd293acb",
+  "I'm setting it as a defense target."
+ ],
+ "679": [
+  "76eeb773ec",
+  "The defense target is under attack."
+ ],
+ "680": [
+  "dab7a405ca",
+  "Attacks are concentrating on the defense target. Deal with it."
+ ],
+ "681": [
+  "15e5ddc501",
+  "What are you doing!? The defense target can't take any more!"
+ ],
+ "682": [
+  "161702690e",
+  "The defense target has taken heavy damage! This is bad..."
+ ],
+ "683": [
+  "4d4af713e7",
+  "The defense target has been destroyed... Dammit!"
+ ],
+ "684": [
+  "8272ffcaab",
+  "The defense target has begun its charge into the area. I repeat, it has begun its charge."
+ ],
+ "685": [
+  "2fce4d2719",
+  "The defense target has broken through. Well done, everyone!"
+ ],
+ "686": [
+  "95ec174eba",
+  "Defend it at any cost! I know you can do it."
+ ],
+ "687": [
+  "7d0d365bb2",
+  "The damage is spreading. This is bad!"
+ ],
+ "688": [
+  "7ed91ce0ea",
+  "The defense target... wiped out... Dammit..."
+ ],
+ "696": [
+  "316f261c31",
+  "Enemy machine shot down."
+ ],
+ "697": [
+  "3c981905c6",
+  "All right, mission accomplished. Well done."
+ ],
+ "698": [
+  "cdab7863f8",
+  "No signals in the vicinity. The enemy has been wiped out."
+ ],
+ "699": [
+  "3e650385e6",
+  "Mission complete. We're withdrawing."
+ ],
+ "700": [
+  "75e3e50426",
+  "Enemies confirmed wiped out. Well done!"
+ ],
+ "701": [
+  "3e6d1651c3",
+  "All enemies in this area have been eliminated. Well done. We're withdrawing."
+ ],
+ "706": [
+  "c1a08d9dfa",
+  "Hurry to the retreat point!"
+ ],
+ "707": [
+  "aca2c06df4",
+  "The damage to your machine is critical. Proceed with caution!"
+ ],
+ "709": [
+  "01693ee830",
+  "The enemy has started bombarding us! Get out of the bombing area!"
+ ],
+ "710": [
+  "676a6defba",
+  "Enemy air unit approaching! They're on a bombing run. Take cover!!"
+ ],
+ "716": [
+  "eb2d5c43cc",
+  "Make sure you check this."
+ ],
+ "717": [
+  "c003503f2a",
+  "Check your machine's condition."
+ ],
+ "718": [
+  "eccca4f1f4",
+  "Review the mission details."
+ ],
+ "719": [
+  "57b3bab8ce",
+  "All units, move out!"
+ ],
+ "730": [
+  "fdad36b276",
+  "Message from Operations Command!"
+ ],
+ "731": [
+  "787e3f19fd",
+  "Message from Fleet Command!"
+ ],
+ "732": [
+  "f733f33ad2",
+  "Message from the flagship!"
+ ],
+ "740": [
+  "1260c56920",
+  "We've reached the point. Please launch one by one."
+ ],
+ "741": [
+  "7d25d22463",
+  "Please launch. I believe in you..."
+ ],
+ "756": [
+  "2fc0c33f9b",
+  "Enemy forces are deployed on our route!"
+ ],
+ "757": [
+  "3c555bf24e",
+  "The enemy has launched mobile suits! They're deploying!"
+ ],
+ "760": [
+  "70da769d92",
+  "Unidentified signal approaching!"
+ ],
+ "762": [
+  "4124f635fa",
+  "An enemy MS unit has appeared!"
+ ],
+ "765": [
+  "ada043ee36",
+  "The enemy has us surrounded!"
+ ],
+ "774": [
+  "7099970790",
+  "That's not the target!"
+ ],
+ "775": [
+  "b8d1ebbb03",
+  "It's not the target!? No!"
+ ],
+ "782": [
+  "587791425e",
+  "It's a large ship!"
+ ],
+ "792": [
+  "22c3863dbc",
+  "Enemy detachment sighted!"
+ ],
+ "794": [
+  "486a4c9b15",
+  "E-even more enemies have appeared! No..."
+ ],
+ "803": [
+  "3b05f875d9",
+  "Please make destroying the target your top priority!"
+ ],
+ "807": [
+  "16008199d0",
+  "The target is... intact!"
+ ],
+ "809": [
+  "9b04d136c7",
+  "The target has entered the area!"
+ ],
+ "810": [
+  "c3ac1236a7",
+  "Please continue attacking the target."
+ ],
+ "811": [
+  "a44aa183f5",
+  "The target is definitely taking damage."
+ ],
+ "812": [
+  "3b9b385fe1",
+  "The target is almost destroyed. Please hang in there!"
+ ],
+ "826": [
+  "502ed23613",
+  "The damage to the defense target... At this rate..."
+ ],
+ "828": [
+  "16be4e0c20",
+  "The defense target has begun its charge into the area."
+ ],
+ "829": [
+  "7b3eb06121",
+  "The defense target has broken through! We did it!"
+ ],
+ "830": [
+  "5ecbe39af6",
+  "There's still time. Please defend it somehow!"
+ ],
+ "832": [
+  "5747e7dbcc",
+  "The defense target... has been wiped out...!"
+ ],
+ "840": [
+  "a07abec0fb",
+  "Enemy machine shot down!"
+ ],
+ "841": [
+  "352c3a5c71",
+  "Good work."
+ ],
+ "842": [
+  "a12db6b975",
+  "No signals in the vicinity. The enemy has been wiped out."
+ ],
+ "843": [
+  "8960f006b4",
+  "Mission complete..."
+ ],
+ "844": [
+  "b2402b707d",
+  "Enemies wiped out! Impressive as always!"
+ ],
+ "845": [
+  "d4b0056a5d",
+  "All enemies in the area eliminated. Good work."
+ ],
+ "851": [
+  "38a6a37cf7",
+  "The damage to your machine is critical!"
+ ],
+ "853": [
+  "d67087892b",
+  "The enemy has started bombarding us! Please get out of the bombing area!"
+ ],
+ "854": [
+  "9ea585c525",
+  "Enemy air unit approaching! They're on a bombing run. Take cover!!"
+ ],
+ "861": [
+  "e289b8b54a",
+  "Please check your machine."
+ ],
+ "862": [
+  "e150de5b0f",
+  "Please review the mission details."
+ ],
+ "863": [
+  "6a1d1c36c9",
+  "Moving out."
+ ],
+ "866": [
+  "01a3ec0a08",
+  "Roger."
+ ],
+ "867": [
+  "37cee825e4",
+  "Roger... that."
+ ],
+ "876": [
+  "65c2ab36e1",
+  "Message from one of our units!"
+ ],
+ "884": [
+  "e6d1ad8482",
+  "MS team, please launch!"
+ ],
+ "885": [
+  "df7375fbfc",
+  "Believe in your machine... and your own strength."
+ ],
+ "886": [
+  "4d52f97089",
+  "Begin the operation."
+ ],
+ "887": [
+  "673775ff40",
+  "We've reached the operation area."
+ ],
+ "897": [
+  "b59360ca66",
+  "Enemy forces approaching!"
+ ],
+ "898": [
+  "85002d40e0",
+  "Enemy forces approaching fast!"
+ ],
+ "899": [
+  "e8bc2cb865",
+  "A large enemy force is approaching!!"
+ ],
+ "900": [
+  "292cb91350",
+  "Enemy forces are deployed on our route!"
+ ],
+ "901": [
+  "a4ce8b2d7e",
+  "Enemy MS unit launch confirmed!"
+ ],
+ "904": [
+  "5754754ea8",
+  "I've picked up an unidentified machine!"
+ ],
+ "908": [
+  "3760433a58",
+  "Enemy forces have appeared!"
+ ],
+ "909": [
+  "5cc29c6dc6",
+  "The enemy has you surrounded!"
+ ],
+ "914": [
+  "e6d2ced1f5",
+  "Target sighted."
+ ],
+ "917": [
+  "e0423dca0a",
+  "That doesn't seem to be the target."
+ ],
+ "918": [
+  "3dc8536044",
+  "That is not the target!"
+ ],
+ "919": [
+  "89dfc3121e",
+  "It's not the target!? Why...!?"
+ ],
+ "926": [
+  "5673bacb2d",
+  "It's a large ship!"
+ ],
+ "938": [
+  "a4c02314ac",
+  "The enemy's still coming! This can't be..."
+ ],
+ "946": [
+  "6a353c6979",
+  "The attack target is approaching!"
+ ],
+ "947": [
+  "06264cba54",
+  "Hurry and destroy the target!"
+ ],
+ "950": [
+  "99f6bdbe95",
+  "The target is still intact!"
+ ],
+ "951": [
+  "555a18c203",
+  "The target is... intact!"
+ ],
+ "954": [
+  "dba375c4d8",
+  "Please continue attacking the target."
+ ],
+ "956": [
+  "303a2a994e",
+  "The target is almost destroyed!"
+ ],
+ "958": [
+  "d832813ffa",
+  "All targets successfully destroyed!"
+ ],
+ "959": [
+  "613d4c25d2",
+  "All targets confirmed destroyed!"
+ ],
+ "961": [
+  "10f7fe8669",
+  "The target is confirmed destroyed!"
+ ],
+ "962": [
+  "510bdcd287",
+  "Target confirmed destroyed!"
+ ],
+ "964": [
+  "4cd4a59498",
+  "I'm setting a defense target."
+ ],
+ "966": [
+  "3e3e2341d5",
+  "Enemies approaching the defense target! Intercept them!"
+ ],
+ "970": [
+  "e758aa64c8",
+  "The defense target has taken heavy damage! At this rate..."
+ ],
+ "971": [
+  "25d64f2630",
+  "The defense target... has been destroyed..."
+ ],
+ "972": [
+  "168f213471",
+  "The defense target has entered the area!"
+ ],
+ "973": [
+  "f5da8a6346",
+  "The defense target has broken through!!"
+ ],
+ "974": [
+  "10db6abbcc",
+  "There's still time! Defend it somehow!"
+ ],
+ "976": [
+  "298cd88008",
+  "We failed... to defend it..."
+ ],
+ "984": [
+  "76cee8e688",
+  "Enemy machine destroyed!"
+ ],
+ "986": [
+  "ebdcff22c5",
+  "No signals in the vicinity. Enemies confirmed wiped out."
+ ],
+ "987": [
+  "b465e9f158",
+  "Mission complete..."
+ ],
+ "988": [
+  "13053d0b1c",
+  "Enemies successfully wiped out!"
+ ],
+ "989": [
+  "37a8506ef1",
+  "All enemies in this area have been eliminated. Good work."
+ ],
+ "994": [
+  "2f081a090a",
+  "Hurry and move to the point!"
+ ],
+ "995": [
+  "1f028c93ef",
+  "That machine is in a dangerous state! Be careful!"
+ ],
+ "997": [
+  "b311ca5b1d",
+  "The enemy has started bombarding us! Be careful!"
+ ],
+ "998": [
+  "9844accb8f",
+  "Enemy air unit approaching! They're making a bombing run! Take cover!!"
+ ],
+ "1009": [
+  "31a6bd5e58",
+  "Roger!"
+ ],
+ "1028": [
+  "f865240a1a",
+  "We've reached the point. Please launch one by one."
+ ],
+ "1029": [
+  "392e81a121",
+  "Combat has begun! Hang in there, everyone."
+ ],
+ "1030": [
+  "eea17caffb",
+  "Moving out! Please come back safely!"
+ ],
+ "1031": [
+  "e037533676",
+  "We've entered the combat area. Please be on full alert."
+ ],
+ "1032": [
+  "28f771c805",
+  "Mobile suit locks released. Please begin the drop!"
+ ],
+ "1042": [
+  "7a478d88ec",
+  "Enemy forces approaching fast! Please intercept them!"
+ ],
+ "1048": [
+  "809d0458c2",
+  "Unidentified machine approaching! Please be on alert!"
+ ],
+ "1049": [
+  "a156343c83",
+  "Enemy sighted!"
+ ],
+ "1063": [
+  "b15c3d10c2",
+  "It's not the target!? Why not!?"
+ ],
+ "1071": [
+  "9d8e0dd373",
+  "Multiple large ships!"
+ ],
+ "1079": [
+  "7f1b644e2f",
+  "Enemy strength is increasing! Please stay alert!"
+ ],
+ "1080": [
+  "34f0586b0b",
+  "Enemy detachment sighted! Be careful!"
+ ],
+ "1081": [
+  "4745d3c1dd",
+  "Enemy strength is increasing further! Don't let your guard down!"
+ ],
+ "1082": [
+  "8e00d63966",
+  "No!? The enemy's still coming! At this rate..."
+ ],
+ "1099": [
+  "2ca3cbab7c",
+  "The target is weakening. Keep it up!"
+ ],
+ "1100": [
+  "b5b81394bf",
+  "The target is almost destroyed. Hang in there!"
+ ],
+ "1105": [
+  "814d75859c",
+  "The target is confirmed destroyed! We did it!"
+ ],
+ "1106": [
+  "536f53ee4a",
+  "The target is confirmed destroyed!"
+ ],
+ "1129": [
+  "5d33228322",
+  "I'm so glad you're safe."
+ ],
+ "1131": [
+  "66f233b182",
+  "The operation is a success!"
+ ],
+ "1132": [
+  "c8d1287236",
+  "Enemies confirmed wiped out! We did it!"
+ ],
+ "1133": [
+  "e6c5de02fb",
+  "All enemies in this area have been eliminated. Good work."
+ ],
+ "1139": [
+  "d4141fc90e",
+  "Your machine's in a dangerous state! Be careful!"
+ ],
+ "1142": [
+  "4a4bd2c941",
+  "Enemy air unit approaching! They're starting a bombing run! Please run!"
+ ],
+ "1149": [
+  "c3d359c52e",
+  "Please check your machine's condition."
+ ],
+ "1173": [
+  "fbe8cc7d0d",
+  "Begin the launch! Please be careful."
+ ],
+ "1189": [
+  "46667e8bd6",
+  "Enemy mobile suits have been launched! They're deploying!"
+ ],
+ "1192": [
+  "f9f34020bb",
+  "I've spotted an unidentified machine!"
+ ],
+ "1196": [
+  "a6181e98bf",
+  "Enemy MS unit has appeared!"
+ ],
+ "1197": [
+  "e65987aded",
+  "The enemy has us surrounded!!"
+ ],
+ "1207": [
+  "8003595f30",
+  "It's not the target!? Was the information wrong again!?"
+ ],
+ "1213": [
+  "8e2f62c559",
+  "It's a large transport!"
+ ],
+ "1224": [
+  "2fef652d58",
+  "Enemy detachment sighted!"
+ ],
+ "1225": [
+  "92d388adc1",
+  "Enemy strength is increasing further!"
+ ],
+ "1226": [
+  "22bc412366",
+  "No!? More enemy reinforcements! Not like this!"
+ ],
+ "1249": [
+  "1a99a29e4e",
+  "The target has been silenced!"
+ ],
+ "1258": [
+  "5edc2e3fd5",
+  "The defense target has taken heavy damage! At this rate...!"
+ ],
+ "1260": [
+  "4cdd8ed3c7",
+  "The defense target has begun its charge into the area."
+ ],
+ "1261": [
+  "3ac3802e15",
+  "The defense target has broken through!"
+ ],
+ "1262": [
+  "8cf3ed4c3e",
+  "There's still time. Protect the target!"
+ ],
+ "1272": [
+  "a2ed8ddf2c",
+  "Enemy machine confirmed shot down!"
+ ],
+ "1274": [
+  "11cbbfafc5",
+  "No signals in the vicinity. The enemy has been wiped out."
+ ],
+ "1275": [
+  "360865be22",
+  "Mission complete."
+ ],
+ "1276": [
+  "dd1b494e36",
+  "Enemies confirmed wiped out!"
+ ],
+ "1277": [
+  "aa9c6811a4",
+  "The area is clear of enemies. Mission complete."
+ ],
+ "1283": [
+  "0407daf8e6",
+  "Your machine can't take any more! Please be careful!"
+ ],
+ "1284": [
+  "8d5a27ee82",
+  "Enemy bombers approaching!"
+ ],
+ "1286": [
+  "0050d6982f",
+  "Enemy air unit approaching! They're making a bombing run! Take cover!!"
+ ],
+ "1316": [
+  "e68c3f9781",
+  "Well, time to get going."
+ ],
+ "1329": [
+  "39323ec578",
+  "Whoa! Enemy forces approaching."
+ ],
+ "1330": [
+  "da590f9fef",
+  "Oh, enemy forces, approaching fast."
+ ],
+ "1331": [
+  "a43c695fe3",
+  "Hey, hey, we've got a tour group on the way."
+ ],
+ "1336": [
+  "a5795dfb32",
+  "Hmm? There's something there."
+ ],
+ "1337": [
+  "dd1f9840e8",
+  "Enemy machine sighted!"
+ ],
+ "1338": [
+  "12fba4ad05",
+  "An MS unit!?"
+ ],
+ "1341": [
+  "45224f194e",
+  "Uh-oh, they've got us surrounded."
+ ],
+ "1346": [
+  "b2d2e7a5e1",
+  "All right, bingo. Target found!"
+ ],
+ "1349": [
+  "feecc9d95e",
+  "Aww, that's a miss."
+ ],
+ "1358": [
+  "b2f7cdfbb3",
+  "Large ship sighted!"
+ ],
+ "1359": [
+  "15e3258d64",
+  "Large ships... It's a whole tour group."
+ ],
+ "1366": [
+  "5c3c574644",
+  "Here come some new ones."
+ ],
+ "1367": [
+  "4cfc15eb05",
+  "Whoa, more enemy forces."
+ ],
+ "1368": [
+  "74912c903e",
+  "This one's a detachment."
+ ],
+ "1369": [
+  "c065d5d20c",
+  "Hey, hey, there are still more of you?"
+ ],
+ "1370": [
+  "527979c321",
+  "Hey, wait a second. Aren't there too many of them?"
+ ],
+ "1376": [
+  "4c4a95b440",
+  "Setting it as an attack target."
+ ],
+ "1378": [
+  "06ef8ed837",
+  "Attack target, approaching."
+ ],
+ "1379": [
+  "e87cdab108",
+  "Destroying the target comes first."
+ ],
+ "1389": [
+  "5f4d66e243",
+  "All right, let's crush the remaining targets, too."
+ ],
+ "1390": [
+  "23d36b5b82",
+  "All targets destroyed. We did it."
+ ],
+ "1392": [
+  "09b1b7823a",
+  "Well, we've crushed most of them. That ought to do it."
+ ],
+ "1393": [
+  "44b5619b7a",
+  "Target, destroyed."
+ ],
+ "1418": [
+  "cfff4cf338",
+  "No signals in the vicinity. The enemy's wiped out."
+ ],
+ "1419": [
+  "40f67ce7e1",
+  "Mission complete."
+ ],
+ "1426": [
+  "e0136c6dd9",
+  "Tch! Let's hurry to the retreat point!"
+ ],
+ "1428": [
+  "ef49991330",
+  "At this rate, the enemy's attack will start."
+ ],
+ "1429": [
+  "a498d37152",
+  "They've started the bombardment. We've got to get out of the bombing area!"
+ ],
+ "1436": [
+  "6c4c582682",
+  "Check this, will you?"
+ ],
+ "1437": [
+  "484b3a6e64",
+  "I wonder what shape my machine's in."
+ ],
+ "1438": [
+  "54c3b7e4a8",
+  "Better double-check the operation plan, just in case."
+ ],
+ "1439": [
+  "99d0574067",
+  "Let's go, then. Just you wait."
+ ],
+ "1460": [
+  "4edeaa85a0",
+  "We've reached the designated point. Let's go!"
+ ],
+ "1462": [
+  "6675784aad",
+  "Combat start!"
+ ],
+ "1474": [
+  "d679fd5e51",
+  "Enemy forces approaching fast! It's going to be a melee! Stay alert!"
+ ],
+ "1475": [
+  "c0b16a27d5",
+  "A large enemy force is approaching! We'll get through this on our own! All right, Chloe?"
+ ],
+ "1476": [
+  "e522428fce",
+  "Enemy forces on our route! Chloe, be careful!"
+ ],
+ "1485": [
+  "352ded5a8a",
+  "Dammit, they've surrounded us!"
+ ],
+ "1490": [
+  "1daf7e9f22",
+  "That's the target! Let's go, Chloe!"
+ ],
+ "1510": [
+  "a34c2339d1",
+  "New enemy forces approaching. Are you ready?"
+ ],
+ "1512": [
+  "da82abae3e",
+  "It's an enemy detachment! Be careful!"
+ ],
+ "1513": [
+  "c6a4156e55",
+  "This is bad. Enemy strength is increasing further!"
+ ],
+ "1520": [
+  "1c0b57864b",
+  "I'm setting it as an attack target!"
+ ],
+ "1522": [
+  "8218804797",
+  "Target approaching!"
+ ],
+ "1523": [
+  "b3f237c0db",
+  "We destroy the target first!"
+ ],
+ "1533": [
+  "62c06d2f43",
+  "We destroy the remaining attack targets, too!"
+ ],
+ "1536": [
+  "e66a903dfc",
+  "The required number of attack targets has been destroyed."
+ ],
+ "1540": [
+  "426b84869c",
+  "Setting it as a defense target!"
+ ],
+ "1542": [
+  "a601eda307",
+  "Enemies approaching the defense target! Let's intercept them!"
+ ],
+ "1547": [
+  "b4a3f74064",
+  "So the defense target's been destroyed...!"
+ ],
+ "1552": [
+  "71e2639e76",
+  "The defense target... has been wiped out!"
+ ],
+ "1563": [
+  "bea185e472",
+  "Mission complete."
+ ],
+ "1564": [
+  "1c8798ae59",
+  "Enemies wiped out! We did it!"
+ ],
+ "1573": [
+  "975a82dcb3",
+  "It's naval gunfire, a saturation attack! We're leaving the picket line!"
+ ],
+ "1580": [
+  "58b273a203",
+  "Please check this."
+ ],
+ "1581": [
+  "095bed230c",
+  "Don't forget to check your machine's condition, too."
+ ],
+ "1582": [
+  "2de463cf52",
+  "Review the mission details."
+ ],
+ "1583": [
+  "9fc200b969",
+  "Let's go, then."
+ ],
+ "1604": [
+  "c1a9b4eee0",
+  "We've reached the point. Launch one by one."
+ ],
+ "1619": [
+  "dc640fe8c9",
+  "Enemy forces approaching! It's a large group!"
+ ],
+ "1621": [
+  "9a24bf05fb",
+  "The enemy has launched mobile suits! They're deploying!"
+ ],
+ "1627": [
+  "71f4c22ac3",
+  "Enemy forces sighted!"
+ ],
+ "1629": [
+  "757a1c4458",
+  "Dammit, the enemy has us surrounded!"
+ ],
+ "1637": [
+  "57db54675f",
+  "The target... No, that's not it."
+ ],
+ "1658": [
+  "5b2bab5efc",
+  "Ngh, the enemy's still coming! At this rate..."
+ ],
+ "1667": [
+  "18335861a4",
+  "Destroying the target is our top priority!"
+ ],
+ "1674": [
+  "26e940c59e",
+  "Continue attacking the target!"
+ ],
+ "1678": [
+  "80aa66fc2f",
+  "All targets destroyed!"
+ ],
+ "1680": [
+  "b3bea5d3e8",
+  "All right! The required number of attack targets has been destroyed."
+ ],
+ "1686": [
+  "10823afd60",
+  "Enemies approaching the defense target! Intercept them!"
+ ],
+ "1691": [
+  "5a5ebd282b",
+  "Dammit, the defense target's been destroyed...!"
+ ],
+ "1693": [
+  "9827bb7c81",
+  "The defense target has broken through!"
+ ],
+ "1714": [
+  "62b10a3735",
+  "Hurry! To the retreat point!"
+ ],
+ "1724": [
+  "c9a83bcdf9",
+  "Please check this."
+ ],
+ "1725": [
+  "bfb9a16de5",
+  "Please check your machine's condition."
+ ],
+ "1726": [
+  "78268246ad",
+  "Please review the mission details."
+ ],
+ "1727": [
+  "c9b2378321",
+  "Move out!"
+ ],
+ "1729": [
+  "63be95f1d3",
+  "Roger!"
+ ],
+ "1748": [
+  "b7ba7273c5",
+  "We've reached the point... Please, be careful..."
+ ],
+ "1749": [
+  "36ae048ff3",
+  "Combat has begun! Good luck!"
+ ],
+ "1750": [
+  "7114c47e96",
+  "Beginning the operation. I'm praying for your safety."
+ ],
+ "1751": [
+  "5a3918feb3",
+  "We've reached the operation airspace. Please don't push yourself, okay?"
+ ],
+ "1761": [
+  "829538aa7f",
+  "Enemies have appeared!"
+ ],
+ "1769": [
+  "6ce17be0c5",
+  "Enemy machine sighted! Please stay alert!"
+ ],
+ "1779": [
+  "fdb6b2f020",
+  "That's the target! Stay focused!"
+ ],
+ "1783": [
+  "4ff9bbc566",
+  "It's not the target!? Why not!?"
+ ],
+ "1788": [
+  "573edc9182",
+  "Confirmed as a transport!"
+ ],
+ "1789": [
+  "f12c0280ab",
+  "Confirmed as a large transport!"
+ ],
+ "1790": [
+  "f11367f550",
+  "Large ship sighted!"
+ ],
+ "1791": [
+  "7d514a03df",
+  "Multiple large ships sighted!"
+ ],
+ "1802": [
+  "5c4b4eebfa",
+  "The enemy's still coming! How could this...?"
+ ],
+ "1814": [
+  "1fe1f1ef1c",
+  "The target is still intact! Hang in there!"
+ ],
+ "1815": [
+  "ef7e1b8abb",
+  "The target is... intact! Please hang in there!"
+ ],
+ "1825": [
+  "7f302103a3",
+  "Target confirmed destroyed! We did it!"
+ ],
+ "1835": [
+  "cd146e8981",
+  "I'm sorry to say... the defense target has been destroyed..."
+ ],
+ "1837": [
+  "d37bb991ab",
+  "The defense target has broken through! We did it!"
+ ],
+ "1849": [
+  "127b085f37",
+  "I'm so glad you're safe... Good work out there."
+ ],
+ "1850": [
+  "814725aaa9",
+  "Enemies confirmed wiped out. Good work."
+ ],
+ "1851": [
+  "7834348669",
+  "Operation complete! Impressive as always."
+ ],
+ "1852": [
+  "67c79d6685",
+  "Enemies confirmed wiped out! We did it!"
+ ],
+ "1853": [
+  "bc632d07a6",
+  "It's a success. That was splendid."
+ ],
+ "1859": [
+  "98aeae0b9c",
+  "The damage to your machine is rising! Be careful!"
+ ],
+ "1872": [
+  "0d243a98b4",
+  "Roger that!"
+ ],
+ "1892": [
+  "d70f8b23fa",
+  "All right, begin the operation."
+ ],
+ "1893": [
+  "4e44e1636e",
+  "All units, launch. Let's go!"
+ ],
+ "1905": [
+  "bcd31de0fb",
+  "Whoa, enemy forces approaching."
+ ],
+ "1906": [
+  "ead5e3bad2",
+  "Tch! Enemy forces approaching fast!"
+ ],
+ "1907": [
+  "1a324e4094",
+  "Enemy forces approaching, and it's a whole crowd!"
+ ],
+ "1912": [
+  "08b98e6cbf",
+  "A machine? There's something there."
+ ],
+ "1913": [
+  "9fc7559f87",
+  "Enemy sighted!"
+ ],
+ "1914": [
+  "752a84a5a4",
+  "An MS unit!? What a pain..."
+ ],
+ "1917": [
+  "2ec87f454f",
+  "Hey, they've got us surrounded!"
+ ],
+ "1922": [
+  "16c71470f5",
+  "Yeah, that's the target."
+ ],
+ "1925": [
+  "9fee0e93eb",
+  "It's not the target?"
+ ],
+ "1932": [
+  "650e15cc1c",
+  "It's a transport."
+ ],
+ "1934": [
+  "82f3ab92d9",
+  "Whoa, that's a land battleship."
+ ],
+ "1942": [
+  "875f9a3f5e",
+  "More enemies."
+ ],
+ "1943": [
+  "f83cb621f3",
+  "Enemy forces? There are still more of them?"
+ ],
+ "1944": [
+  "2bf5eafd39",
+  "So they had a detachment, huh? What a pain..."
+ ],
+ "1945": [
+  "da135f2a6b",
+  "Hey, hey, there are even more?"
+ ],
+ "1946": [
+  "0f04251e6e",
+  "Wait a second, this isn't normal. Look how many there are!"
+ ],
+ "1952": [
+  "b065e9a1fd",
+  "Setting it as an attack target."
+ ],
+ "1953": [
+  "9b8399ee5e",
+  "Attack target sighted."
+ ],
+ "1954": [
+  "8cadc8ddd6",
+  "Attack target approaching."
+ ],
+ "1955": [
+  "b8ae526475",
+  "Hey, destroy the target first!"
+ ],
+ "1956": [
+  "8e395d8253",
+  "Tch, the target's getting away!"
+ ],
+ "1961": [
+  "be8f89e804",
+  "Argh, the target has entered the area! Do something!"
+ ],
+ "1962": [
+  "1fd28ea518",
+  "Continue attacking the target."
+ ],
+ "1965": [
+  "0bd0daa1f1",
+  "We destroy the remaining attack targets, too."
+ ],
+ "1966": [
+  "8f3c0f0f20",
+  "All targets destroyed. We're done."
+ ],
+ "1968": [
+  "92eac9cdc2",
+  "All right, that ought to be enough."
+ ],
+ "2002": [
+  "a088c4af8a",
+  "Hey, hurry to the retreat point!"
+ ],
+ "2004": [
+  "60bafebce5",
+  "Tch! Enemy bombers approaching!"
+ ],
+ "2005": [
+  "962090bd0b",
+  "Hey! Get out of the bombing area! Take cover!"
+ ],
+ "2012": [
+  "54b6f162f9",
+  "Make sure you check this."
+ ],
+ "2013": [
+  "190107d80f",
+  "Take a look at your machine's condition."
+ ],
+ "2014": [
+  "ad9243f836",
+  "Get the mission details into your head."
+ ],
+ "2015": [
+  "aa28304955",
+  "Move out."
+ ],
+ "2036": [
+  "4bccbc4e84",
+  "Now then, let us race across the battlefield!"
+ ],
+ "2038": [
+  "e85fba6802",
+  "Then let us go!"
+ ],
+ "2049": [
+  "94c5c9f8a9",
+  "Hmph, so enemy forces are approaching..."
+ ],
+ "2050": [
+  "0d5d67ac01",
+  "Hm? Enemies approaching at high speed?"
+ ],
+ "2051": [
+  "a2716ae907",
+  "Heh, a large force. It makes no difference how many of them come."
+ ],
+ "2056": [
+  "500a99f9c5",
+  "Mm! A machine...?"
+ ],
+ "2058": [
+  "7bf0a3a1e4",
+  "An MS unit! How interesting!"
+ ],
+ "2061": [
+  "cc02b6fc10",
+  "Tch! The enemy has me surrounded!?"
+ ],
+ "2066": [
+  "022249ca3b",
+  "That's the target."
+ ],
+ "2069": [
+  "f6ed872537",
+  "That's not the target..."
+ ],
+ "2076": [
+  "763a68a16e",
+  "A transport."
+ ],
+ "2078": [
+  "73f478dd59",
+  "A large... ship."
+ ],
+ "2086": [
+  "d5502382ee",
+  "Hmph, reinforcements. What a rabble."
+ ],
+ "2087": [
+  "5df8deb428",
+  "How persistent. Reinforcements upon reinforcements."
+ ],
+ "2088": [
+  "1eb1f305d2",
+  "More reinforcements!"
+ ],
+ "2089": [
+  "79a0aaf0f7",
+  "Tch, this is too many, even for reinforcements!"
+ ],
+ "2090": [
+  "d6e988ea20",
+  "There are still more!? Argh, there are too many of them!"
+ ],
+ "2098": [
+  "77251603b3",
+  "The attack target is close."
+ ],
+ "2099": [
+  "77f37543d3",
+  "I must destroy the target first."
+ ],
+ "2100": [
+  "d8b6429400",
+  "The target has gotten away!?"
+ ],
+ "2105": [
+  "2ea957556f",
+  "Mm! It has entered the area!"
+ ],
+ "2110": [
+  "0aa4f8e619",
+  "All targets destroyed. It's over."
+ ],
+ "2112": [
+  "fef6383a3d",
+  "This should do. I've slaughtered most of them."
+ ],
+ "2116": [
+  "219b1d1af4",
+  "I must protect the Gallop. Setting it as a defense target."
+ ],
+ "2118": [
+  "c1300d2f54",
+  "The enemy is approaching the Gallop!?"
+ ],
+ "2119": [
+  "712a246931",
+  "The Gallop is being hit! Tch!"
+ ],
+ "2120": [
+  "b2073092b4",
+  "I must protect the Gallop!"
+ ],
+ "2138": [
+  "8fa197a086",
+  "No signals in the vicinity. Hmph, the enemy is wiped out."
+ ],
+ "2140": [
+  "ed95b4048c",
+  "I've wiped out the enemy. It's over."
+ ],
+ "2146": [
+  "6061d8a9d2",
+  "Gnnh! I must hurry to the retreat point!"
+ ],
+ "2148": [
+  "c64b7d0b6b",
+  "Bombers approaching!?"
+ ],
+ "2150": [
+  "52dfc7041c",
+  "They're on a bombing run! I must take cover!"
+ ],
+ "2156": [
+  "a45f76b04a",
+  "I must check this..."
+ ],
+ "2157": [
+  "0f0914fc55",
+  "How is the machine?"
+ ],
+ "2158": [
+  "a1350a020a",
+  "I must review the operation details..."
+ ],
+ "2159": [
+  "c0810329f3",
+  "Now, to battle."
+ ]
+}

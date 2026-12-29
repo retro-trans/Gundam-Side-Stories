@@ -1,0 +1,234 @@
+{
+ "main_menu": [
+  {
+   "label": "menu items",
+   "x": 170,
+   "y": 115,
+   "width": 240,
+   "height": 275
+  },
+  {
+   "label": "help line",
+   "x": 450,
+   "y": 40,
+   "width": 760,
+   "height": 34,
+   "area": "help",
+   "font": "chikugo20",
+   "line_px": 760,
+   "lines": 1,
+   "balanced": false
+  },
+  {
+   "label": "button guide",
+   "x": 820,
+   "y": 640,
+   "width": 330,
+   "height": 34
+  }
+ ],
+ "mission_select": [
+  {
+   "label": "mission name",
+   "x": 170,
+   "y": 130,
+   "width": 580,
+   "height": 34
+  },
+  {
+   "label": "mission text",
+   "x": 804,
+   "y": 380,
+   "width": 372,
+   "height": 200,
+   "area": "mission",
+   "font": "chikugo20",
+   "line_px": 372,
+   "lines": 6,
+   "balanced": false
+  }
+ ],
+ "briefing": [
+  {
+   "label": "briefing text",
+   "x": 178,
+   "y": 498,
+   "width": 1000,
+   "height": 110,
+   "area": "brief",
+   "font": "chikugo24",
+   "line_px": 1000,
+   "lines": 3,
+   "balanced": false
+  }
+ ],
+ "conditions": [
+  {
+   "label": "clear / fail conditions",
+   "x": 205,
+   "y": 200,
+   "width": 400,
+   "height": 190,
+   "area": "condition",
+   "font": "chikugo20",
+   "line_px": 400,
+   "lines": 4,
+   "balanced": false
+  }
+ ],
+ "formation": [
+  {
+   "label": "unit names",
+   "x": 320,
+   "y": 90,
+   "width": 900,
+   "height": 28
+  },
+  {
+   "label": "unit stats",
+   "x": 320,
+   "y": 350,
+   "width": 900,
+   "height": 270
+  }
+ ],
+ "weapons": [
+  {
+   "label": "weapon names",
+   "x": 325,
+   "y": 330,
+   "width": 900,
+   "height": 170
+  }
+ ],
+ "dialog": [
+  {
+   "label": "INFORMATION window",
+   "x": 250,
+   "y": 295,
+   "width": 700,
+   "height": 65,
+   "area": "dialog",
+   "font": "chikugo24",
+   "line_px": 700,
+   "lines": 7,
+   "balanced": true
+  }
+ ],
+ "prologue": [
+  {
+   "label": "prologue",
+   "x": 96,
+   "y": 60,
+   "width": 640,
+   "height": 640,
+   "area": "prologue",
+   "font": "newcine32",
+   "line_px": 640,
+   "lines": "scrolls",
+   "balanced": false
+  }
+ ],
+ "caption": [
+  {
+   "label": "cutscene caption, two lines at a time",
+   "x": 100,
+   "y": 555,
+   "width": 1080,
+   "height": 80,
+   "area": "subtitle",
+   "font": "subtitle",
+   "line_px": 1080,
+   "lines": 2,
+   "balanced": true
+  }
+ ],
+ "movie_caption": [
+  {
+   "label": "movie caption",
+   "x": 100,
+   "y": 580,
+   "width": 1080,
+   "height": 62,
+   "area": "movie",
+   "font": "newcine32",
+   "line_px": 1080,
+   "lines": 2,
+   "balanced": true
+  }
+ ],
+ "radio": [
+  {
+   "label": "pilot window: name + two lines",
+   "x": 970,
+   "y": 182,
+   "width": 240,
+   "height": 66,
+   "area": "radio",
+   "font": "chikugo16",
+   "line_px": 236,
+   "lines": "scrolls",
+   "balanced": false,
+   "line_characters": 28
+  }
+ ],
+ "tutorial": [
+  {
+   "label": "tutorial window: name + two lines",
+   "x": 400,
+   "y": 400,
+   "width": 530,
+   "height": 118,
+   "area": "tutorial",
+   "font": "chikugo20",
+   "line_px": 530,
+   "lines": "scrolls",
+   "balanced": false,
+   "line_characters": 40
+  }
+ ],
+ "gallery_text": [
+  {
+   "label": "gallery text",
+   "x": 112,
+   "y": 145,
+   "width": 405,
+   "height": 340,
+   "area": "unit",
+   "font": "chikugo20",
+   "line_px": 405,
+   "lines": "scrolls",
+   "balanced": false
+  }
+ ],
+ "result": [
+  {
+   "label": "result rows",
+   "x": 80,
+   "y": 55,
+   "width": 480,
+   "height": 640
+  }
+ ],
+ "pause": [
+  {
+   "label": "menu",
+   "x": 85,
+   "y": 115,
+   "width": 440,
+   "height": 160
+  },
+  {
+   "label": "conditions",
+   "x": 95,
+   "y": 305,
+   "width": 400,
+   "height": 260,
+   "area": "condition",
+   "font": "chikugo20",
+   "line_px": 400,
+   "lines": 4,
+   "balanced": false
+  }
+ ]
+}

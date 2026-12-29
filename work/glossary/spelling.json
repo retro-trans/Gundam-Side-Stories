@@ -1,0 +1,15 @@
+[
+ ["\\b(Kurst|Clust)\\b", "Chlust"],
+ ["\\bFyris\\b", "Furis"],
+ ["\\bEfreet Kai\\b", "Efreet Custom"],
+ ["\\bDag\\b", "Doug"],
+ ["\\bGarret\\b", "Gerrat"],
+ ["\\bSynn Matsunaga", "Shin Matsunaga"],
+ ["\\bMega Particle Gun", "Mega Particle Cannon"],
+ ["\\bmega particle gun", "mega particle cannon"],
+ ["\\bCold Climate Type", "Cold Districts Type"],
+ ["\\bMagella Top Gun", "Magella Top Cannon"],
+ ["\\bMS special raiding unit", "MS Special Unit"],
+ ["\\bTakaya Sasanuma", "Akira Sasanuma"],
+ ["\\bspecial mobile MS platoon", "special roving MS platoon"]
+]

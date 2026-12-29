@@ -1,0 +1,902 @@
+{
+ "0": [
+  "18e255bec7",
+  "Approaching the target!"
+ ],
+ "1": [
+  "04552cb932",
+  "Fang 1, Rayer, to all units. After we drop, we charge straight into the city! Listen, do not take any risks!"
+ ],
+ "2": [
+  "3dc544123b",
+  "Fang 2, Leung, roger."
+ ],
+ "3": [
+  "6f849ab3d6",
+  "Fang 3, Mike, roger that, too."
+ ],
+ "4": [
+  "ccfd1d7fb3",
+  "Oasis, Anita, roger."
+ ],
+ "5": [
+  "ed90110171",
+  "White Dingo, moving out!"
+ ],
+ "6": [
+  "1a23d4ed0d",
+  "Oasis will stand by in the rear and provide information support."
+ ],
+ "7": [
+  "7ab3d0ccc3",
+  "There aren't many interceptors...?"
+ ],
+ "8": [
+  "45960d9e26",
+  "All right, we take these ones out first, then the gun batteries! Oasis, watch the enemy's movements!"
+ ],
+ "9": [
+  "b32daa34bb",
+  "Fang 3, keep damage to the city to an absolute minimum."
+ ],
+ "10": [
+  "030772230f",
+  "I know that... Hey, why are you only telling me?"
+ ],
+ "11": [
+  "928b2f66b0",
+  "Because you're the one I'm most worried about!"
+ ],
+ "12": [
+  "4da908a102",
+  "Our air support is about to begin. Don't get caught in it!"
+ ],
+ "13": [
+  "9859d5b245",
+  "Captain... doesn't the enemy's resistance seem weak to you?"
+ ],
+ "14": [
+  "55791d8fcf",
+  "It does... After we destroy the target, we'll scout around as much as we can."
+ ],
+ "15": [
+  "73cd7f2ad7",
+  "You can't be serious! This mission was crazy to begin with. Let's leave it to the guys behind us and pull out."
+ ],
+ "16": [
+  "6fe0ea2c6f",
+  "Fang 3, and what happens if there's a trap and the main force is wiped out?"
+ ],
+ "17": [
+  "839a8d7a24",
+  "If I decide it's too dangerous, we'll withdraw at once. For now, do your best, Fang 3."
+ ],
+ "18": [
+  "a239b48aa4",
+  "Yeah, yeah. I get it. Fang 3, roger that!"
+ ],
+ "19": [
+  "96b5ce0060",
+  "The enemy's on the move! A new MS! There's... just one!?"
+ ],
+ "20": [
+  "01c3d92134",
+  "One? All right, we'll intercept it!"
+ ],
+ "21": [
+  "c7e954710a",
+  "Attacking this stronghold with just three mobile suits... It seems we have an opponent with some backbone."
+ ],
+ "22": [
+  "c0b3664651",
+  "Lieutenant, we need a little more time to get the transport train ready."
+ ],
+ "23": [
+  "2718480d1d",
+  "I didn't count on the garrison being beaten this easily. I'll buy you time. Hurry with those preparations."
+ ],
+ "24": [
+  "34989ccabd",
+  "Roger. There are still operations ahead of us, so please don't push yourself too hard!"
+ ],
+ "25": [
+  "f72da6a38c",
+  "Yeah, I know. Now then, let's see what these Federation mobile suits can do."
+ ],
+ "26": [
+  "1acda25c5b",
+  "Here it comes! Be careful! This one's tough!"
+ ],
+ "27": [
+  "6631d2048f",
+  "This one's formidable..."
+ ],
+ "28": [
+  "6a6224a826",
+  "Attention, Federation soldiers. I am First Lieutenant Vish Donahue, in command of this city."
+ ],
+ "29": [
+  "58a0e54fd8",
+  "Vish Donahue... I see. The \"Lightning of the Wilderness.\""
+ ],
+ "30": [
+  "09a09e44fc",
+  "As you know, there are many civilians in this city. Fighting here will only lead to tragedy."
+ ],
+ "31": [
+  "f48264e3b6",
+  "You bastard! You're going to use civilians as a shield!?"
+ ],
+ "32": [
+  "9a13f5b8fe",
+  "Now, don't be so hasty. That's not it. We are prepared to hand this city over to you."
+ ],
+ "33": [
+  "626df5b5d0",
+  "...What?"
+ ],
+ "34": [
+  "ca5269a8f4",
+  "In exchange, you will turn a blind eye to our retreat. Let the transport train and the garrison withdraw, and this city is yours. Of course, if you intend to keep fighting, we will take you on with all we have. Well? Will you accept this proposal?"
+ ],
+ "35": [
+  "22738ff703",
+  "That's way too good to be true! It's got to be a trap!"
+ ],
+ "36": [
+  "e131159b92",
+  "But if the main force charges in and there's a battle, civilians are bound to get hurt..."
+ ],
+ "37": [
+  "f79b08e08a",
+  "And of course, the main force would take losses, too... If he means it, it's not a bad deal."
+ ],
+ "38": [
+  "e2ea92acf8",
+  "This is First Lieutenant Rayer, leader of the White Dingo Team. ...I accept your proposal."
+ ],
+ "39": [
+  "585249a5cf",
+  "First Lieutenant Rayer... I salute your decision."
+ ],
+ "40": [
+  "5c5cb60192",
+  "The enemy unit has left the combat area. Captain, are you sure about this?"
+ ],
+ "41": [
+  "37190cee12",
+  "Yeah. They haven't admitted defeat. I don't know what they're up to, but neither of us wanted to turn this city into a battlefield."
+ ],
+ "42": [
+  "3578693fee",
+  "Retaking a stronghold in the middle of the continent is a big deal. There shouldn't be any downside for the Federation. I think you made the right decision, Captain."
+ ],
+ "43": [
+  "7d03b27237",
+  "Well, Commander Stanley will rework the strategy from here on."
+ ],
+ "44": [
+  "6995bae208",
+  "Mike... Just how easygoing can you get...?"
+ ],
+ "45": [
+  "105c30d8e5",
+  "No, Mike's right. We do our best with what's within reach. The main force will be here soon. We'll brief them, then withdraw."
+ ],
+ "46": [
+  "9a368d1f72",
+  "This is some thick fog..."
+ ],
+ "47": [
+  "758082f628",
+  "That makes it perfect for an ambush, doesn't it?"
+ ],
+ "48": [
+  "908ae1a1a8",
+  "It makes sniping harder, though..."
+ ],
+ "49": [
+  "ec4c26c715",
+  "Mike, your sniping is the key to this operation, you know? Do you get that?"
+ ],
+ "50": [
+  "afea514f27",
+  "Hey, just trust in my skills! You make sure you find me the enemy, okay, Anita?"
+ ],
+ "51": [
+  "0e5cd8d33f",
+  "I'm so worried. Captain, are you really sure about leaving this to him? Wouldn't Leung be a better fit?"
+ ],
+ "52": [
+  "637d4f35e9",
+  "I'm fairly confident at close combat, but long range isn't really my thing..."
+ ],
+ "53": [
+  "29b1d9e722",
+  "When it comes to shooting, Mike's the best on this team. You have my word."
+ ],
+ "54": [
+  "4d9653adf1",
+  "A sniper's supposed to be cool-headed, with precise calculations and delicate handling... ...What a surprise."
+ ],
+ "55": [
+  "b9516314d8",
+  "What do you mean, \"surprise\"!? It's perfect for a delicate guy like me."
+ ],
+ "56": [
+  "0f8371912c",
+  "That's enough, you two. Honestly."
+ ],
+ "57": [
+  "3ff4c0793d",
+  "We're almost at our hiding place. Everyone, take your posi..."
+ ],
+ "58": [
+  "62df6964b2",
+  "Wait a second... Captain, enemies! They must've been hiding with their power off!"
+ ],
+ "59": [
+  "d94756820a",
+  "Dammit! To beat our sonar!? We'll finish them before the Gaw passes by!"
+ ],
+ "60": [
+  "e11bd35b65",
+  "I want to keep Fang 3 in reserve. Fang 2 and I will handle this!"
+ ],
+ "61": [
+  "5112fb017d",
+  "Take them out one by one before they surround you!"
+ ],
+ "62": [
+  "7a3f15ab77",
+  "Dammit! The unit below's been wiped out! Couldn't they stay hidden? ...We're abandoning this point!"
+ ],
+ "63": [
+  "edb8f4c1ea",
+  "Wait, I can't face Lieutenant Vish if we leave the operation in doubt. We'll wipe out the enemy! We're dropping in!"
+ ],
+ "64": [
+  "af191279a8",
+  "Don't be ridiculous! Our mission is to preserve our strength!"
+ ],
+ "65": [
+  "084e0f64aa",
+  "The Gaw is approaching! That sound... Captain, more mobile suits are dropping from the Gaw!"
+ ],
+ "66": [
+  "3cbf02daec",
+  "They got us... Take out the mobile suits, but give priority to shooting down the Gaw! Oasis, keep me posted on the Gaw at all times!"
+ ],
+ "67": [
+  "722e0eb532",
+  "Heat and acoustic scans are both clear. The enemy unit and the target have been destroyed."
+ ],
+ "68": [
+  "917796ddb5",
+  "Well done, everyone."
+ ],
+ "69": [
+  "5bb590347d",
+  "Phew. With all those surprises, I was on edge the whole time."
+ ],
+ "70": [
+  "72575f022a",
+  "But why was there such a large force in a place with no strategic value...?"
+ ],
+ "71": [
+  "bf983f9fdc",
+  "It looked like that Gaw was planning to drop its mobile suits here from the start, too."
+ ],
+ "72": [
+  "9c1a9242ed",
+  "And it's not like the trap was aimed at us from the start, either..."
+ ],
+ "73": [
+  "4f977f4859",
+  "Now, now, the mission was a success. Let's hurry up and get out of here."
+ ],
+ "74": [
+  "25327255e5",
+  "...Mike, what are you so fidgety about?"
+ ],
+ "75": [
+  "99153fa39d",
+  "No! It's nothing! It's not like I'm thinking that if we head back right away, I might be in time for Jacqueline's radio show or anything! ...Ah."
+ ],
+ "76": [
+  "de2db82302",
+  "You... I had no idea you were that much of an idiot. It's a real miracle that this operation succeeded."
+ ],
+ "77": [
+  "ed610fed10",
+  "Don't say that, Anita. Everybody needs to unwind. All right, we're pulling out."
+ ],
+ "78": [
+  "73e4c6bf34",
+  "Hey, White Dingo! I feel awful for dumping such a dinky mission on battle-hardened heroes like you, but we've got orders from above to join the attack on Melbourne."
+ ],
+ "79": [
+  "04ec31f27f",
+  "Yeah, yeah. We're just the handymen. Go right ahead, and don't you worry about us."
+ ],
+ "80": [
+  "4a94930c1f",
+  "You guys really drew the short straw, too. Well, let's all take good care of our lives, at least. Oh, right. The Minovsky particles are weirdly dense up ahead, so be careful."
+ ],
+ "81": [
+  "1d97fe4c77",
+  "Roger that. You guys take care, too!"
+ ],
+ "82": [
+  "890f5382ce",
+  "It's awful, isn't it...?"
+ ],
+ "83": [
+  "b90112c56d",
+  "It's better than Sydney, which got wiped off the map... Once the war's over, they can rebuild."
+ ],
+ "84": [
+  "735aa6f86a",
+  "That's not the point! Neither the people nor the city will ever be the same again. Being able to start over is one thing, and this horror is another."
+ ],
+ "85": [
+  "237117ed1f",
+  "It'll never be the same... That's true. But if we let our emotions color everything that happens in war, it turns the war into an endless chain of killing and revenge. As soldiers, all we can do is burn this sight into our memories, and do our best at what we can do now."
+ ],
+ "86": [
+  "2c169f3760",
+  "Man, this heavy armor puts my mind at ease... New models really are the best!"
+ ],
+ "87": [
+  "a7cbdfe9bc",
+  "But it's slower because of it. Stay sharp, okay, Fang 3?"
+ ],
+ "88": [
+  "8e3f40a33d",
+  "This is Oasis. I'm picking up the rotor sounds of two helicopters, probably the enemy's."
+ ],
+ "89": [
+  "8e65796d25",
+  "And this sound... A submarine...? There seems to be a submarine moored at the coast."
+ ],
+ "90": [
+  "aa76ab0990",
+  "Captain, if they're a unit that was driven out of California Base, they may have important information or supplies!"
+ ],
+ "91": [
+  "c8bac5970f",
+  "All right, helicopters first, and then we sink the submarine, too!"
+ ],
+ "92": [
+  "8f7689e478",
+  "I hear multiple screws. I think they're amphibious mobile suits!"
+ ],
+ "93": [
+  "c83fad4268",
+  "Look at this thing... That's some heavy armor! It makes my new model look like junk!"
+ ],
+ "94": [
+  "c3cd4a5563",
+  "Captain, I'd like to request a survey team, and join the investigation myself."
+ ],
+ "95": [
+  "6fa2cf5e3f",
+  "Hey, hey, Leung. Why not just leave it to them?"
+ ],
+ "96": [
+  "d2f7a0a6c5",
+  "No, there's something that's bothering me."
+ ],
+ "97": [
+  "cf9e9b7d76",
+  "...I see. All right. Fang 2, stay here and help the survey team."
+ ],
+ "98": [
+  "7861f51c65",
+  "Thank you, Captain."
+ ],
+ "99": [
+  "5976beacbe",
+  "It's fine. I've got no reason to stop a man who wants to do his best."
+ ],
+ "100": [
+  "3c4c861ca1",
+  "Then we're heading out, okay? Don't push yourself too hard, Leung."
+ ],
+ "101": [
+  "c15863e65f",
+  "Leung. They ought to keep dangerous stuff like nukes in a base with tighter security."
+ ],
+ "102": [
+  "59e682da4f",
+  "It wasn't my decision. They're not storing them with the intention of using them in the first place."
+ ],
+ "103": [
+  "5ac41ee818",
+  "This place has no strategic value. As long as no information leaks, it's ideal for sealing them away."
+ ],
+ "104": [
+  "3cd535bcf9",
+  "During the Odessa operation, a Zeon informant was found among the top brass. That's probably where the information came from."
+ ],
+ "105": [
+  "3696ddf36f",
+  "It'd be awful if your own superior turned out to be a traitor... Wait, isn't that classified?"
+ ],
+ "106": [
+  "41198fb7f8",
+  "It's only a rumor... Leave it at that. The top brass has fishier stories than we could imagine, with all their factional infighting."
+ ],
+ "107": [
+  "ca01f3344d",
+  "No thanks. Smiling and feeling each other out in a comfy office... It gives me the creeps."
+ ],
+ "108": [
+  "b30dcf30e6",
+  "Well, whatever the top brass is like, we just do our best at what we can do. That's all."
+ ],
+ "109": [
+  "8d06371020",
+  "This is Four Knives. I've pretty much cleaned up the garrison."
+ ],
+ "110": [
+  "5bb863bffe",
+  "Gray Eye. Can you unlock it?"
+ ],
+ "111": [
+  "1ffb133a40",
+  "Security's tight, as you'd expect. Well, with me on the job, it'll hold out eight hours, tops."
+ ],
+ "112": [
+  "ca313c17c6",
+  "Make it five. I can't wait any longer than that. Now that Walter has refused to cooperate with us, we have to escape to space while there are still HLVs left, even if we have to steal one!"
+ ],
+ "113": [
+  "b2a1ea2041",
+  "Roger! I'll get it done, sir!"
+ ],
+ "114": [
+  "2d79533ea6",
+  "Hey, Captain, we've got company."
+ ],
+ "115": [
+  "343d54fd2c",
+  "Dammit, everyone's always getting in my way...! Gray Eye, keep working. Rot Head, Four Knives, you two get rid of them. I'll support you with the Gallop."
+ ],
+ "116": [
+  "eb3ece3f92",
+  "Heheh, roger. Next to this Dom, Federation mobile suits are just toys."
+ ],
+ "117": [
+  "952d72c0f9",
+  "I've got two Doms... no, make that three, and a Gallop-class land battleship. That's our target, no doubt about it!"
+ ],
+ "118": [
+  "34029d2629",
+  "Please destroy the Doms and the Gallop. We'll investigate after that."
+ ],
+ "119": [
+  "d1469a68c3",
+  "Avoid fighting near the nuclear storage facility!"
+ ],
+ "120": [
+  "a52e11080b",
+  "It's designed to withstand explosions, but you never know. Be careful!"
+ ],
+ "121": [
+  "0c356a455a",
+  "How dare a mere MS platoon get in my way!"
+ ],
+ "122": [
+  "13da73d880",
+  "Gray Eye, stop what you're doing! You join the fight, too!"
+ ],
+ "123": [
+  "0a3f2d77f0",
+  "My precious Doms! You idiots let your guard down!"
+ ],
+ "124": [
+  "1c099ba7e7",
+  "I can't... be finished in a place like this...!"
+ ],
+ "125": [
+  "e2f0bde5da",
+  "Captain! I've intercepted a Zeon broadcast. The sender is Walter Curtis, commander of their Australian forces. There's no mistake."
+ ],
+ "126": [
+  "4941424d97",
+  "What does it say?"
+ ],
+ "127": [
+  "6dedf9d4ec",
+  "\"We have achieved our objective. We will now carry out Staircase to the Moon\"... That's it."
+ ],
+ "128": [
+  "2f3e9c3592",
+  "Staircase to the Moon? Walter, what are you plotting...?"
+ ],
+ "129": [
+  "e9c1f5a579",
+  "Don't think about it now. First, we clean up here."
+ ],
+ "130": [
+  "7d73aa95b2",
+  "The enemy reinforcements are retreating."
+ ],
+ "131": [
+  "2eb1b481f2",
+  "Is it because of the broadcast? There's no need to go after them."
+ ],
+ "132": [
+  "9282485897",
+  "Fang 2, begin the investigation."
+ ],
+ "133": [
+  "a200bd198a",
+  "If they find the rest of the samples now, we'll be off the hook!"
+ ],
+ "134": [
+  "da4b05919e",
+  "Hm? A Jet Core Booster is moving onto the runway. It's not responding!"
+ ],
+ "135": [
+  "407ed3dda3",
+  "This is bad! Shoot it down!"
+ ],
+ "136": [
+  "c43109b1b1",
+  "Sieg... Zeon...!"
+ ],
+ "137": [
+  "4558408212",
+  "Anita, contact Command and have them track it."
+ ],
+ "138": [
+  "53f796be37",
+  "Dammit... They just won't give up...!"
+ ],
+ "139": [
+  "a3aba7d373",
+  "Our allies have already engaged the enemy."
+ ],
+ "140": [
+  "7c64b05d95",
+  "Hey, hey, aren't they ahead of schedule? Well, the star of the show always arrives late!"
+ ],
+ "141": [
+  "ea1eb37209",
+  "What's that!?"
+ ],
+ "142": [
+  "9509f9bc6d",
+  "No... Our allies' signals have disappeared!"
+ ],
+ "143": [
+  "8d49f508a5",
+  "Oasis, check for survivors! Fang 2, Fang 3, we're charging in!"
+ ],
+ "144": [
+  "776fa5dc5e",
+  "Dammit, they were too impatient!"
+ ],
+ "145": [
+  "7d1c8beccd",
+  "Please eliminate all the anti-air guns for the air unit that's following."
+ ],
+ "146": [
+  "db899dc03c",
+  "Whoa! They're shooting from all over the place!"
+ ],
+ "147": [
+  "e46a98161b",
+  "Don't stop moving! Use cover!"
+ ],
+ "148": [
+  "8972f724ff",
+  "No survivors in the advance unit! I'm concerned about the abnormal state of the wrecked mobile suits."
+ ],
+ "149": [
+  "404b26f9fe",
+  "Take out the mega particle cannons first! They're trouble."
+ ],
+ "150": [
+  "b4769c6b51",
+  "Resupply complete! We can move out!"
+ ],
+ "151": [
+  "ac647fa4cf",
+  "We can't let you through here yet! We are here to lighten the burden on Lieutenant Vish!"
+ ],
+ "152": [
+  "eeb3a40cd3",
+  "Minovsky craft, starting units one through four!"
+ ],
+ "153": [
+  "3b51a8aecf",
+  "For the success of Staircase to the Moon!"
+ ],
+ "154": [
+  "adfc27b526",
+  "Adzam Orga, launch!"
+ ],
+ "155": [
+  "4af8081c91",
+  "A large enemy mobile weapon has appeared! Cross-checking data... It's a giant floating battery called the Adzam!"
+ ],
+ "156": [
+  "955cc3edf8",
+  "Add that to our targets, too! It's not fast. We're bringing it down!"
+ ],
+ "157": [
+  "10063167cf",
+  "Something came out of its underside! Be careful!"
+ ],
+ "158": [
+  "60557f0a0c",
+  "Microwaves!? So that's what got our allies!"
+ ],
+ "159": [
+  "1ed1f7a83f",
+  "Nuking mobile suits like frozen turkeys? That's just insane!"
+ ],
+ "160": [
+  "32aaad5c88",
+  "Quit joking and concentrate!"
+ ],
+ "161": [
+  "b9cb13457b",
+  "The remaining enemies say they'll disarm and surrender."
+ ],
+ "162": [
+  "29febb328f",
+  "I see. Contact the follow-up unit."
+ ],
+ "163": [
+  "df6a47ae90",
+  "But in this state, we can't go on to fight at the HLV base, can we?"
+ ],
+ "164": [
+  "ea8c31258f",
+  "No, it looks like something special has arrived for us."
+ ],
+ "165": [
+  "868fd6b429",
+  "A Medea? All the way out here?"
+ ],
+ "166": [
+  "ddb59bb560",
+  "It's only good manners to wear your Sunday best for the final big stage."
+ ],
+ "167": [
+  "e8f19f58c0",
+  "Enemy MS unit has entered the alert area."
+ ],
+ "168": [
+  "67895e3c15",
+  "Launch HLV No. 1 with top priority."
+ ],
+ "169": [
+  "d77ef6b186",
+  "10, 9, 8, 7, 6, 5, 4, 3... Here's to the success of Staircase to the Moon!"
+ ],
+ "170": [
+  "d3be4b602a",
+  "Sieg Zeon! Sieg Zeon! Sieg Zeon!"
+ ],
+ "173": [
+  "a50163c6bb",
+  "This is bad! One of them's going up!!"
+ ],
+ "174": [
+  "607f87dd9a",
+  "Leave it to me!"
+ ],
+ "175": [
+  "d5a336b969",
+  "High-energy heat source from the base!"
+ ],
+ "176": [
+  "e88e65422d",
+  "Dammit!"
+ ],
+ "177": [
+  "b26bbc240b",
+  "Are you two all right!?"
+ ],
+ "178": [
+  "dd48aad2fe",
+  "I can keep fighting!"
+ ],
+ "179": [
+  "6973851ddf",
+  "The real one has gone up... The rest may be difficult, but we were prepared for that from the start."
+ ],
+ "180": [
+  "f81ba79eee",
+  "Lieutenant Vish, I can't believe the defense line's been broken so soon..."
+ ],
+ "181": [
+  "8522842d33",
+  "No, given who we're up against, there was no helping it."
+ ],
+ "182": [
+  "12e055385a",
+  "I thought an unexpected intruder would make a good diversion, but it backfired in the end..."
+ ],
+ "183": [
+  "574c9a71c0",
+  "Y-you! What's the meaning of this!? I'm taking supplies vital to Zeon's victory back to the homeland!"
+ ],
+ "184": [
+  "e1c2fac50f",
+  "How foolish. We had already lost this war when we let the Zabi family become dictators."
+ ],
+ "185": [
+  "c4d6adc3b4",
+  "You traitoooor!!! Somebody! Kill that rebel!!"
+ ],
+ "186": [
+  "3e7a16bd40",
+  "How pitiful... To keep this war going with a ridiculous thing like that is an insult to every soldier who died in it...!!"
+ ],
+ "187": [
+  "44c0e0ed41",
+  "Now, this is our last battle. Let us give our lives for future victory!"
+ ],
+ "188": [
+  "2c069085e7",
+  "We'll go with you! Let's make it as flashy as we can!"
+ ],
+ "189": [
+  "0daada7c41",
+  "I don't know what's going on, but if it's just one HLV, Luna II's interceptor fleet will shoot it down! Let's make sure of the last one!"
+ ],
+ "190": [
+  "2d52cac90a",
+  "Leaving everything to that fleet... Yeah, that's not happening!"
+ ],
+ "191": [
+  "58d1d26489",
+  "A new MS equipped with beam weapons, and an unidentified large mobile weapon!"
+ ],
+ "192": [
+  "47c4fab750",
+  "That shield... The Lightning of the Wilderness, Vish Donahue...!"
+ ],
+ "193": [
+  "b598cf18d2",
+  "Rayer, wasn't it!? So we meet in battle once again!"
+ ],
+ "194": [
+  "474ba01f4c",
+  "Our air unit is approaching. If you just take out the anti-air guns, they can destroy it by bombing!"
+ ],
+ "195": [
+  "a0d5f22f0b",
+  "Our allies are about to start bombing the HLV!"
+ ],
+ "196": [
+  "7c64a80706",
+  "The last HLV has been destroyed!"
+ ],
+ "197": [
+  "5993e88852",
+  "All guns, fire at will, and don't worry about saving ammo!!"
+ ],
+ "198": [
+  "eda7cb87fb",
+  "Bastliner cannon, fire!!"
+ ],
+ "199": [
+  "108a9cdec0",
+  "Ngh! You won't get through this heavy armor that easily!"
+ ],
+ "200": [
+  "2e6a83aac1",
+  "Not yet, I can't go down yet!"
+ ],
+ "201": [
+  "acce4022bc",
+  "Lieutenant!! Damn Federation! Behold our resolve!"
+ ],
+ "202": [
+  "9291dd6376",
+  "Lieutenant... I'm so sorry..."
+ ],
+ "203": [
+  "63dfcffaf4",
+  "You, why aren't you shooting back more!? Are you buying time!?"
+ ],
+ "204": [
+  "bb1a7924d2",
+  "This battle is my own way of settling things. I was ready to die from the start!"
+ ],
+ "205": [
+  "fa262fd6c3",
+  "Settling things!? What about Zeon's beliefs...? What about its justice!?"
+ ],
+ "206": [
+  "149a9fa445",
+  "From the moment we dropped that colony, there was no justice in this war!"
+ ],
+ "207": [
+  "1dbd7aa0b9",
+  "Then why do you fight!?"
+ ],
+ "208": [
+  "d4f436ab53",
+  "For the true victory, in the future!"
+ ],
+ "209": [
+  "9e45b2b6d4",
+  "Don't talk of the future if you want to die! The future belongs to the living!"
+ ],
+ "210": [
+  "45b2c4aa3a",
+  "Heh heh heh, you ask the impossible. It is an honor to fight you at the end!"
+ ],
+ "211": [
+  "f107ef04ae",
+  "Say, Lieutenant Rayer. With my death, my men will surrender. Please, see to it that they don't die for nothing... If it weren't for the war, you and I... might've... shared a good drink..."
+ ],
+ "212": [
+  "5e26a807ce",
+  "To the brave soldiers of the Federation Forces. And to the valiant soldiers of Zeon. This long and painful battle is over for us all. Yesterday, January 1, Universal Century 0080, at 15:00, an armistice was signed between the Earth Federation Government and the Republic of Zeon...\n\n\n\n\n"
+ ],
+ "213": [
+  "b5159561a7",
+  "Why... Why couldn't it have been sooner...!!"
+ ],
+ "214": [
+  "3079606fea",
+  "A report from the survey team. Astaroth has been recovered from the HLV that Vish destroyed."
+ ],
+ "215": [
+  "748b1aba3f",
+  "...I see."
+ ],
+ "216": [
+  "d398d6dc85",
+  "They say the first HLV re-entered Earth's atmosphere before the fleet arrived."
+ ],
+ "217": [
+  "caec534704",
+  "It came down in Africa, right? Command contacted us earlier. They say the enemy forces in Darwin to the north and Melbourne to the south surrendered at the same time. And... right before that, in the middle of the continent, which we were supposed to have taken early on, a large number of hidden units all moved east at once and were confirmed to have escaped toward Africa."
+ ],
+ "218": [
+  "706dc468a3",
+  "So you're saying we fell right into the enemy's diversion? What was that Staircase to the Moon, then?"
+ ],
+ "219": [
+  "1b41359904",
+  "East... I see, the escaping units were gathering in the Broome area... On the coast there, they say there's a natural phenomenon on moonlit nights, where the light is reflected like a staircase to the moon. My mom told me about it once... I'd completely forgotten."
+ ],
+ "220": [
+  "bb9464bf0a",
+  "In other words, Astaroth had nothing whatsoever to do with the Zeon soldiers here..."
+ ],
+ "221": [
+  "6856128237",
+  "Luck played a part, but enemy or not, I've got to hand it to them."
+ ],
+ "222": [
+  "443fb5df1e",
+  "Yeah... They knew this land far better than we did..."
+ ],
+ "223": [
+  "e48f928262",
+  "But it's true that Astaroth was a threat, and now that threat's gone! Zeon's gone, too! This is definitely our victory!"
+ ],
+ "224": [
+  "fd7e0fc35f",
+  "That's right. We did win, and we've taken this land back. Now, everyone, let's go home and raise a toast!"
+ ],
+ "225": [
+  "5b496fdbc8",
+  "Hey, Vish. Let me buy you a drink, too..."
+ ],
+ "226": [
+  "c94a6a2195",
+  "Now then, please review the details of the operation."
+ ]
+}

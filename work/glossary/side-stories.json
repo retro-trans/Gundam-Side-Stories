@@ -1,0 +1,1848 @@
+{
+ "schema": 1,
+ "sources": {
+  "jawiki": "https://ja.wikipedia.org/wiki/機動戦士ガンダム_サイドストーリーズ",
+  "acdb": "https://www.animecharactersdatabase.com/source.php?id=109633",
+  "battlefield-record": "https://github.com/retro-trans/Gundam-Battlefield-Record",
+  "zf": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Zeonic_Front",
+  "lwc": "https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_Lost_War_Chronicles",
+  "bd": "https://gundam.fandom.com/wiki/Mobile_Suit_Gundam_Side_Story:_The_Blue_Destiny_(2015_Manga)",
+  "stf": "https://gundam.fandom.com/wiki/File:Iieye0149-40348.JPG",
+  "initials": "BLJS10270 custom-unit initials in lang_00 (e.g. LL, GH, MH)"
+ },
+ "characters": [
+  {
+   "jp": "トラヴィス・カークランド",
+   "en": "Travis Kirkland",
+   "gender": "male",
+   "role": "First Lieutenant, Slave Wraith leader, codename Fixer",
+   "voice": "Easygoing, wry, very capable, protective of subordinates",
+   "confirmed": true,
+   "sources": [
+    "jawiki",
+    "acdb"
+   ]
+  },
+  {
+   "jp": "フレッド・リーバー",
+   "en": "Fred Reber",
+   "gender": null,
+   "role": "Sergeant, Slave Wraith, codename Ripper",
+   "voice": "Aggressive, eager for close combat",
+   "confirmed": true,
+   "sources": [
+    "jawiki",
+    "acdb"
+   ]
+  },
+  {
+   "jp": "マーヴィン・ヘリオット",
+   "en": "Marvin Heriot",
+   "gender": null,
+   "role": "Second Lieutenant, Slave Wraith, codename Bomber",
+   "voice": "Sniper and explosives expert, mentally fragile",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "エドワード・リー",
+   "en": "Edward Lee",
+   "gender": null,
+   "role": "Corporal, Slave Wraith, codename Hire",
+   "voice": "Big reactions, expert with vehicles",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "ドリス・ブラント",
+   "en": "Doris Brandt",
+   "gender": "female",
+   "role": "Sergeant Major, Slave Wraith, codename Diver",
+   "voice": "Hacker and forger",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "グレイヴ",
+   "en": "Grave",
+   "gender": null,
+   "role": "Federation commander over Slave Wraith",
+   "voice": "Cold, ruthless",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "クロエ・クローチェ",
+   "en": "Chloe Croce",
+   "gender": "female",
+   "role": "Pale Rider pilot",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "jawiki",
+    "acdb"
+   ]
+  },
+  {
+   "jp": "ヴィンセント・グライスナー",
+   "en": "Vincent Gleissner",
+   "gender": null,
+   "role": "Sergeant Major, later Second Lieutenant, Marchosias G Platoon",
+   "voice": "Earnest and balanced",
+   "confirmed": true,
+   "sources": [
+    "jawiki",
+    "acdb"
+   ]
+  },
+  {
+   "jp": "ダグ・シュナイド",
+   "en": "Doug Schneid",
+   "gender": null,
+   "role": "Captain, Marchosias commander and instructor",
+   "voice": "Father figure of the squad",
+   "confirmed": true,
+   "sources": [
+    "jawiki",
+    "acdb"
+   ]
+  },
+  {
+   "jp": "リベリオ・リンケ",
+   "en": "Liberio Linke",
+   "gender": null,
+   "role": "Corporal, Marchosias G Platoon",
+   "voice": "Light-hearted joker with a cold side",
+   "confirmed": false,
+   "sources": [
+    "jawiki",
+    "initials"
+   ]
+  },
+  {
+   "jp": "ギー・ヘルムート",
+   "en": "Guy Helmut",
+   "gender": null,
+   "role": "Sergeant, Marchosias F Platoon leader",
+   "voice": "Self-serving, later proud of the unit",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "セベロ・オズワルド",
+   "en": "Severo Oswald",
+   "gender": null,
+   "role": "Sergeant Major, Marchosias A Platoon leader",
+   "voice": "Proud and narrow-minded",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "アルバート・ベル",
+   "en": "Albert Bell",
+   "gender": null,
+   "role": "Corporal, Marchosias",
+   "voice": "Timid, looks up to Vincent",
+   "confirmed": false,
+   "sources": [
+    "jawiki"
+   ]
+  },
+  {
+   "jp": "アンネローゼ・ローゼンハイン",
+   "en": "Annerose Rosenheim",
+   "gender": null,
+   "role": "Sergeant, Marchosias, Newtype potential",
+   "voice": "Sharp intuition",
+   "confirmed": true,
+   "sources": [
+    "jawiki",
+    "acdb"
+   ]
+  },
+  {
+   "jp": "マスター・Ｐ・レイヤー",
+   "en": "Master P. Rayer",
+   "gender": "male",
+   "role": "White Dingo leader",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "アニタ・ジュリアン",
+   "en": "Anita Julian",
+   "gender": "female",
+   "role": "White Dingo operator",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "レオン・リーフェイ",
+   "en": "Leung Lee-Fei",
+   "gender": "male",
+   "role": "White Dingo pilot",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "マクシミリアン・バーガー",
+   "en": "Maximillian Berger",
+   "gender": "male",
+   "role": "White Dingo pilot, \"Mike\"",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "ヴィッシュ・ドナヒュー",
+   "en": "Vish Donahue",
+   "gender": "male",
+   "role": "Zeon ace in Australia",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "エイガー",
+   "en": "Agar",
+   "gender": "male",
+   "role": "Federation gunner, Mudrock pilot",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "マニング",
+   "en": "Manning",
+   "gender": "male",
+   "role": "Midnight Fenrir",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "ル・ローア",
+   "en": "Lou Roher",
+   "gender": "male",
+   "role": "Midnight Fenrir second-in-command",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "ニッキ・ロベルト",
+   "en": "Nikki Roberto",
+   "gender": "male",
+   "role": "Midnight Fenrir rookie",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "シャルロッテ・ヘープナー",
+   "en": "Charlotte Hepner",
+   "gender": "female",
+   "role": "Midnight Fenrir operator",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "マット・オースティン",
+   "en": "Matt Austin",
+   "gender": "male",
+   "role": "Midnight Fenrir",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "ゲラート・シュマイザー",
+   "en": "Gerrat Schmitzer",
+   "gender": "male",
+   "role": "Midnight Fenrir commander",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "zf"
+   ]
+  },
+  {
+   "jp": "ジョニー・ライデン",
+   "en": "Johnny Ridden",
+   "gender": "male",
+   "role": "Chimera Corps ace, Crimson Lightning",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "ドズル・ザビ",
+   "en": "Dozle Zabi",
+   "gender": "male",
+   "role": "Zeon Vice Admiral",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "アナベル・ガトー",
+   "en": "Anavel Gato",
+   "gender": "male",
+   "role": "Zeon ace",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "jp": "ユウ・カジマ",
+   "en": "Yuu Kajima",
+   "gender": "male",
+   "role": "Blue Destiny Unit 1 pilot",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "bd"
+   ]
+  },
+  {
+   "jp": "サマナ・フュリス",
+   "en": "Samana Furis",
+   "gender": "male",
+   "role": "Guinea Pig Team",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "フィリップ・ヒューズ",
+   "en": "Philip Hughes",
+   "gender": "male",
+   "role": "Guinea Pig Team",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "bd"
+   ]
+  },
+  {
+   "jp": "モーリン・キタムラ",
+   "en": "Maureen Kitamura",
+   "gender": "female",
+   "role": "Guinea Pig Team operator",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "bd"
+   ]
+  },
+  {
+   "jp": "アルフ・カムラ",
+   "en": "Alph Kamura",
+   "gender": "male",
+   "role": "EXAM engineer",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "クルスト・モーゼス",
+   "en": "Chlust Moses",
+   "gender": "male",
+   "role": "EXAM creator",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "bd"
+   ]
+  },
+  {
+   "jp": "マリオン・ウェルチ",
+   "en": "Marion Welch",
+   "gender": "female",
+   "role": "Newtype in EXAM",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "bd"
+   ]
+  },
+  {
+   "jp": "ニムバス・シュターゼン",
+   "en": "Nimbus Schterzen",
+   "gender": "male",
+   "role": "Zeon knight, EXAM pilot",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "bd"
+   ]
+  },
+  {
+   "jp": "ヘンリー・ブーン",
+   "en": "Henry Boon",
+   "gender": null,
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "ボルク・クライ",
+   "en": "Bork Cry",
+   "gender": null,
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "マーチン・ハガー",
+   "en": "Martin Hagar",
+   "gender": null,
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "サキ・グラハム",
+   "en": "Saki Graham",
+   "gender": "female",
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "セルジュ・ラウ",
+   "en": "Serge Lau",
+   "gender": null,
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "トリスタン・トレーダー",
+   "en": "Tristan Trader",
+   "gender": null,
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "ミユ・タキザワ",
+   "en": "Miyu Takizawa",
+   "gender": "female",
+   "role": "Thoroughbred operator",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "stf"
+   ]
+  },
+  {
+   "jp": "ルース・カッセル",
+   "en": "Luce Kassel",
+   "gender": "male",
+   "role": "Thoroughbred pilot",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "フォルド・ロムフェロー",
+   "en": "Ford Romfellow",
+   "gender": "male",
+   "role": "Thoroughbred pilot",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "stf"
+   ]
+  },
+  {
+   "jp": "マレット・サンギーヌ",
+   "en": "Mallet Sanguine",
+   "gender": "male",
+   "role": "Zeon commander",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "リリア・フローベール",
+   "en": "Lilia Flaubert",
+   "gender": "female",
+   "role": "Zeon pilot",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "stf"
+   ]
+  },
+  {
+   "jp": "ユイマン・カーライル",
+   "en": "Yuiman Carlyle",
+   "gender": "male",
+   "role": "Thoroughbred team",
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "マット・ヒーリィ",
+   "en": "Matt Healy",
+   "gender": "male",
+   "role": "Delta Team leader",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "ラリー・ラドリー",
+   "en": "Larry Radley",
+   "gender": "male",
+   "role": "Delta Team",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "アニッシュ・ロフマン",
+   "en": "Anish Roffman",
+   "gender": "male",
+   "role": "Delta Team",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "ノエル・アンダーソン",
+   "en": "Noel Anderson",
+   "gender": "female",
+   "role": "Delta Team operator",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "クロード",
+   "en": "Claude",
+   "gender": null,
+   "role": null,
+   "voice": null,
+   "confirmed": false,
+   "sources": []
+  },
+  {
+   "jp": "ケン・ビーダーシュタット",
+   "en": "Ken Bederstadt",
+   "gender": "male",
+   "role": "Zeon foreign legion leader",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "ガースキー・ジノビエフ",
+   "en": "Garsky Zinobiev",
+   "gender": "male",
+   "role": "Zeon foreign legion",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "ジェイク・ガンス",
+   "en": "Jake Gunns",
+   "gender": "male",
+   "role": "Zeon foreign legion",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  },
+  {
+   "jp": "ユウキ・ナカサト",
+   "en": "Yuki Nakasato",
+   "gender": "female",
+   "role": "Zeon foreign legion operator",
+   "voice": null,
+   "confirmed": true,
+   "sources": [
+    "lwc"
+   ]
+  }
+ ],
+ "terms": [
+  {
+   "kind": "organization",
+   "jp": "地球連邦軍",
+   "en": "Earth Federation Forces",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "organization",
+   "jp": "ジオン公国",
+   "en": "Principality of Zeon",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "faction",
+   "jp": "ジオンの残党",
+   "en": "Zeon remnants",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "nickname",
+   "jp": "トゲ付き",
+   "en": "spiked suit",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "nickname",
+   "jp": "ハイエナ",
+   "en": "hyenas",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "nickname",
+   "jp": "木馬",
+   "en": "Trojan Horse",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "nickname",
+   "jp": "赤い彗星",
+   "en": "Red Comet",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "calendar",
+   "jp": "宇宙世紀",
+   "en": "Universal Century",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "conflict",
+   "jp": "一年戦争",
+   "en": "One Year War",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "サイド３",
+   "en": "Side 3",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "グラナダ",
+   "en": "Granada",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "オデッサ",
+   "en": "Odessa",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "オーガスタ基地",
+   "en": "Augusta Base",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "ア・バオア・クー",
+   "en": "A Baoa Qu",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "ベルファスト",
+   "en": "Belfast",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "ニューヤーク",
+   "en": "New Yark",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "アラビア半島北部",
+   "en": "Northern Arabian Peninsula",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "地球連邦軍アラビア方面軍駐屯基地",
+   "en": "Earth Federation Forces' Arabian Theater Base",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "アデン",
+   "en": "Aden",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "ハイバル峠",
+   "en": "Khyber Pass",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "ケーン断裂帯",
+   "en": "Kane Fracture Zone",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "月面（丘陵地帯）",
+   "en": "Lunar Hills",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "location",
+   "jp": "月面（山岳地帯）",
+   "en": "Lunar Mountains",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "イフリート",
+   "en": "Efreet",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "イフリート・ナハト",
+   "en": "Efreet Nacht",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ガンダム７号機",
+   "en": "7th Gundam",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ＦＡガンダム７号機",
+   "en": "7th Gundam (Full Armor)",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "重装ＦＡガンダム",
+   "en": "7th Gundam (Heavy Full Armor)",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム寒冷地仕様",
+   "en": "GM Cold Districts Type",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・クゥエル",
+   "en": "GM Quel",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ザクⅠ・エリク仕様",
+   "en": "Zaku I (Erik Custom)",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ゲルググ・エリク仕様",
+   "en": "Gelgoog (Erik Custom)",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジーライン",
+   "en": "G-Line",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ゴッグ",
+   "en": "Gogg",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "アッガイ",
+   "en": "Acguy",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ズゴック",
+   "en": "Z'Gok",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "アクア・ジム",
+   "en": "Aqua GM",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・スナイパー",
+   "en": "GM Sniper",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ザクスナイパー",
+   "en": "Zaku I Sniper Type",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "陸戦型ジム",
+   "en": "Ground Type GM",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "陸戦型ガンダム",
+   "en": "Ground Type Gundam",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "量産型ガンキャノン",
+   "en": "Mass Production Guncannon",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム砂漠仕様",
+   "en": "GM Desert Type",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "高機動型ゲルググ",
+   "en": "High Mobility Gelgoog",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ゲルググキャノン",
+   "en": "Gelgoog Cannon",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_armor",
+   "jp": "ビグ・ザム",
+   "en": "Big Zam",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_armor",
+   "jp": "グラブロ",
+   "en": "Grublo",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "mobile_armor",
+   "jp": "ビグロ",
+   "en": "Bigro",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "weapon",
+   "jp": "メガ粒子砲",
+   "en": "mega particle cannon",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "weapon",
+   "jp": "ヒートホーク",
+   "en": "Heat Hawk",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "weapon",
+   "jp": "ビームソード",
+   "en": "Beam Sword",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "weapon",
+   "jp": "ナハト・ブレード",
+   "en": "Nacht Blade",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "weapon",
+   "jp": "３連装ガトリング",
+   "en": "Triple Gatling",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "weapon",
+   "jp": "マゼラトップ砲",
+   "en": "Magella Top Cannon",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "マゼラ・アタック",
+   "en": "Magella Attack",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "マゼラ・ベース",
+   "en": "Magella Base",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "マゼラ・トップ",
+   "en": "Magella Top",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "person",
+   "jp": "マ・クベ",
+   "en": "M'Quve",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "person",
+   "jp": "エギーユ・デラーズ",
+   "en": "Aiguille Delaz",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "person",
+   "jp": "アナベル・ガトー",
+   "en": "Anavel Gato",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "technology",
+   "jp": "ミノフスキー粒子",
+   "en": "Minovsky particles",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "サラブレッド",
+   "en": "Thoroughbred",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "サムソントレーラー",
+   "en": "Samson Trailer",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ガウ攻撃空母",
+   "en": "Gaw attack carrier",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ＨＬＶ",
+   "en": "HLV",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ムサイ",
+   "en": "Musai",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "technology",
+   "jp": "マスドライバー",
+   "en": "mass driver",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "二等兵",
+   "en": "Private",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "一等兵",
+   "en": "Private First Class",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "兵長",
+   "en": "Lance Corporal",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "伍長",
+   "en": "Corporal",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "軍曹",
+   "en": "Sergeant",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "曹長",
+   "en": "Sergeant Major",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "准尉",
+   "en": "Warrant Officer",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "少尉",
+   "en": "Second Lieutenant",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "中尉",
+   "en": "First Lieutenant",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "大尉",
+   "en": "Captain",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "少佐",
+   "en": "Major",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "中佐",
+   "en": "Lieutenant Colonel",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "大佐",
+   "en": "Colonel",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "准将",
+   "en": "Brigadier General",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "少将",
+   "en": "Major General",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "中将",
+   "en": "Lieutenant General",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "rank",
+   "jp": "大将",
+   "en": "General",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "identity",
+   "jp": "スペースノイド",
+   "en": "Spacenoid",
+   "sources": [
+    "battlefield-record"
+   ]
+  },
+  {
+   "kind": "organization",
+   "jp": "スレイヴ・レイス",
+   "en": "Slave Wraith",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "マルコシアス",
+   "en": "Marchosias",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "ホワイト・ディンゴ",
+   "en": "White Dingo",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "キマイラ",
+   "en": "Chimera Corps",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "グール",
+   "en": "Ghoul",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "ミッドナイト・フェンリル隊",
+   "en": "Midnight Fenrir Corps",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "モルモット隊",
+   "en": "Guinea Pig Team",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "デルタチーム",
+   "en": "Delta Team",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "外人部隊",
+   "en": "Foreign Legion",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "ネオ・ジオン",
+   "en": "Neo Zeon",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "第20機械化混成部隊",
+   "en": "20th Mechanized Mixed Unit",
+   "sources": []
+  },
+  {
+   "kind": "location",
+   "jp": "ソロモン",
+   "en": "Solomon",
+   "sources": []
+  },
+  {
+   "kind": "location",
+   "jp": "ジャブロー",
+   "en": "Jaburo",
+   "sources": []
+  },
+  {
+   "kind": "location",
+   "jp": "ペズン",
+   "en": "Pezun",
+   "sources": []
+  },
+  {
+   "kind": "location",
+   "jp": "キャリフォルニア・ベース",
+   "en": "California Base",
+   "sources": []
+  },
+  {
+   "kind": "location",
+   "jp": "トリントン",
+   "en": "Torrington",
+   "sources": []
+  },
+  {
+   "kind": "technology",
+   "jp": "ニュータイプ",
+   "en": "Newtype",
+   "sources": []
+  },
+  {
+   "kind": "technology",
+   "jp": "ＥＸＡＭ",
+   "en": "EXAM",
+   "sources": []
+  },
+  {
+   "kind": "technology",
+   "jp": "ＨＡＤＥＳ",
+   "en": "HADES",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ミデア",
+   "en": "Medea",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ガウ",
+   "en": "Gaw",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ダブデ",
+   "en": "Dobday",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ビッグ・トレー",
+   "en": "Big Tray",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ヒマラヤ級",
+   "en": "Himalaya class",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ザンジバル",
+   "en": "Zanzibar",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "サラミス",
+   "en": "Salamis",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "マゼラン",
+   "en": "Magellan",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ユーコン",
+   "en": "Jukon",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ブラン・リヴァル",
+   "en": "Blanc Rival",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ドップ",
+   "en": "Dopp",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "フライ・マンタ",
+   "en": "Fly Manta",
+   "sources": []
+  },
+  {
+   "kind": "vehicle",
+   "jp": "ドダイ",
+   "en": "Dodai",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム",
+   "en": "GM",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・キャノン",
+   "en": "GM Cannon",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・ナイトシーカーⅡ",
+   "en": "GM Night Seeker II",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・スナイパーⅡ",
+   "en": "GM Sniper II",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・スナイパーカスタム",
+   "en": "GM Sniper Custom",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・ストライカー",
+   "en": "GM Striker",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジム・コマンド",
+   "en": "GM Command",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ガンダム・ピクシー",
+   "en": "Gundam Pixy",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "マドロック",
+   "en": "Mudrock",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ペイルライダー",
+   "en": "Pale Rider",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "トーリスリッター",
+   "en": "Todesritter",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ブルーディスティニー１号機",
+   "en": "Blue Destiny Unit 1",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ガンタンク",
+   "en": "Guntank",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ガンキャノン",
+   "en": "Guncannon",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ボール",
+   "en": "Ball",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ザクⅡ改",
+   "en": "Zaku II Kai",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ビショップ",
+   "en": "Bishop",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "グフ・カスタム",
+   "en": "Gouf Custom",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ドム・トローペン",
+   "en": "Dom Tropen",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ドワッジ",
+   "en": "Dowadge",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "リック・ドムⅡ",
+   "en": "Rick Dom II",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ゲルググＪ",
+   "en": "Gelgoog J",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ハイゴッグ",
+   "en": "Hygogg",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ズゴックＥ",
+   "en": "Z'Gok E",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジュアッグ",
+   "en": "Juaggu",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "アクト・ザク",
+   "en": "Act Zaku",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ガルバルディα",
+   "en": "Galbaldy Alpha",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジオング",
+   "en": "Zeong",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ライノサラス",
+   "en": "Rhinosaurus",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "スキウレ",
+   "en": "Skiure",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ＺⅡ",
+   "en": "Zeta II",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ジェガン",
+   "en": "Jegan",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ガザＤ",
+   "en": "Gaza-D",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ドーベン・ウルフ",
+   "en": "Doven Wolf",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ギラ・ドーガ",
+   "en": "Geara Doga",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "クィン・マンサ",
+   "en": "Queen Mansa",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "イフリート・シュナイド",
+   "en": "Efreet Schneid",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "イフリート改",
+   "en": "Efreet Custom",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "ザク・タンク",
+   "en": "Zaku Tank",
+   "sources": []
+  },
+  {
+   "kind": "mobile_suit",
+   "jp": "アッザム・オルガ",
+   "en": "Adzam Orga",
+   "sources": []
+  },
+  {
+   "kind": "organization",
+   "jp": "ＭＳ特務遊撃隊",
+   "en": "MS Special Unit",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "nickname",
+   "jp": "荒野の迅雷",
+   "en": "Lightning of the Wilderness",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "リィ・スワガー",
+   "en": "Lee Swagger",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "ソフィ・フラン",
+   "en": "Sophie Fran",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "サンドラ",
+   "en": "Sandra",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "レンチェフ",
+   "en": "Renchev",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "カークス",
+   "en": "Kirks",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "レビル",
+   "en": "Revil",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "シン・マツナガ",
+   "en": "Shin Matsunaga",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "system",
+   "jp": "オルタ",
+   "en": "Alter",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "organization",
+   "jp": "ウルフ・ガー隊",
+   "en": "Wolf Gar Team",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "ノクト・ガディッシュ",
+   "en": "Noct Gadish",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "レイ",
+   "en": "Ray",
+   "sources": [
+    "translation"
+   ]
+  },
+  {
+   "kind": "character",
+   "jp": "レスタ",
+   "en": "Resta",
+   "sources": [
+    "translation"
+   ]
+  }
+ ]
+}

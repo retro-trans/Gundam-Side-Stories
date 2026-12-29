@@ -14,11 +14,10 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.1 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Gundam-Side-Stories/releases) page. Until then you can [build it](#translate-it) from your
-own disc.
+The latest release is **[v0.8.0](https://github.com/retro-trans/Gundam-Side-Stories/releases/tag/v0.8.0)**, the first public one.
+Expect rough edges: only the opening missions have been played in English so far.
 
-Version 0.1.1 covers:
+Version 0.8.0 covers:
 
 - The story, briefings, radio lines, and captions of cutscenes and movies.
 - Menus, gallery, tutorials, VR missions and staff roll.
@@ -29,9 +28,12 @@ Voices stay in Japanese. Trophy names do too, because Sony's signature protects 
 
 ### Apply
 
+Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), choose **Automatic**, select your disc image, and
+choose **Latest**. For manual installation, use the patch below.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PS3 | Japanese disc (BLJS10270, 01.00) | Decrypted ISO | `Gundam-Side-Stories-EN-0.1.1.xdelta` (not published yet) |
+| PS3 | Japanese disc (BLJS10270, 01.00) | Decrypted ISO | [Gundam-Side-Stories-English-v0.8.0.xdelta](https://github.com/retro-trans/Gundam-Side-Stories/releases/download/v0.8.0/Gundam-Side-Stories-English-v0.8.0.xdelta) |
 
 Your ISO must match these values:
 
@@ -41,17 +43,17 @@ Your ISO must match these values:
 | MD5 | `8a433429b66ba03e9a9f049dd2c997fd` |
 | SHA-1 | `4251877401e98b15953e12f498030d4f7a3912ec` |
 
-Use Delta Patcher, or xdelta3 on the command line:
+To patch by hand, use Delta Patcher, or xdelta3 on the command line:
 
 ```powershell
-xdelta3 -d -s "original.iso" Gundam-Side-Stories-EN-0.1.1.xdelta "patched.iso"
+xdelta3 -d -s "original.iso" Gundam-Side-Stories-English-v0.8.0.xdelta "patched.iso"
 ```
 
 The result has 13,825,998,848 bytes and the MD5 `9fc6bc4acc73e929b075ce24f3d9dc66`.
 
 **Delete the game's installed data before you start the patched game.** The game copies its files to the hard disk once and then reads
 only that copy, so an earlier Japanese install stays Japanese. Delete `dev_hdd0/game/BLJS10270` in RPCS3, or use *Game Data Utility* on
-the console. Save data is separate and can stay. Saves from 0.1.0 load in 0.1.1. Saves from the Japanese version have not been tested.
+the console. Save data is separate and can stay. Saves from the Japanese version have not been tested with the patch.
 
 ### On a real console
 
@@ -147,7 +149,7 @@ The cover in the preview image comes from [GameTDB](https://www.gametdb.com/).
 | Playtesting | early, in RPCS3 only |
 
 **Played in English:** MISSING LINK Federation episodes 1 and 2 and Zeon episode 1, both tutorials, saving and loading, and every menu
-open at that point. The three missions were played in 0.1.0; 0.1.1 fixes the seven text defects found there.
+open at that point. The three missions were played in test build 0.1.0. Release 0.8.0 is test build 0.1.1, which fixes the seven text defects found there.
 
 **Not played yet:** all later missions, the other eight stories, most VR missions, the endings, the staff roll, the music player, and
 anything on a real console.

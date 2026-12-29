@@ -1,6 +1,11 @@
 # Changelog
 
-## 0.1.1 (local test build, not released)
+## 0.8.0 (first public release, 2026-12-29)
+
+- Local build 0.1.1 under its release number. The patched image is the same, byte for byte.
+- The patch is a full patch from the original BLJS10270 01.00 image.
+
+## 0.1.1 (local test build, released as 0.8.0)
 
 Fixes from the playtest of 0.1.0 (three story missions, the tutorials and every menu open at that point).
 

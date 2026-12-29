@@ -1,5 +1,7 @@
 # Translation and test coverage, build 0.1.1
 
+Build 0.1.1 is published as release 0.8.0.
+
 Translation and playtesting are counted separately. "Translated" means the record was read back from the finished
 build by `tools/verify_build.py` and matches the English text. "Seen" means it was looked at in the running game.
 
